@@ -1,0 +1,7573 @@
+﻿#tzinpehua
+
+
+#Index
+1. Huehuei Nahuatl #clasicoutah
+   1. University of Utah, spring `25 semester (Nahuatl Clasico) 
+   2. University of Utah, fall `25 semester (Nahuatl Clasico
+   3. University of Utah, Spring `26 semester (Nahuatl Clasico - #4Spring26)
+   4. Xopantla_pan_Idiez_2026
+   5. Fall_2026 - Utah
+   6. Yale_Fall_2026
+   7. tlahtoltecpaniliztli
+   8. tlahtolxitlauhcayotl
+
+
+
+
+
+
+________________
+
+
+
+
+
+
+1. Links
+   1. Drive
+   2. Zoomlink
+2. Colloquies of the Twelve
+   1. link
+
+
+
+
+2nd Semester 2024
+1. Amacuahuitl patimetl
+2. Chimalpopoca map
+3. Amaxtlan 1561
+4. Bula 
+
+
+
+
+	1st Semester 2025
+5. Ocotelolco
+	
+
+	
+
+
+
+
+
+1/7/2025
+
+
+
+
+* 5. Ocotelolco Docs
+* Google doc Ocotelolco
+* Original doc 
+
+
+
+
+
+
+
+
+
+
+Classes
+1. 01 Amacuahuitl patimetl
+   1. Doc
+   2. Drive
+
+
+Grammar
+
+
+
+
+
+
+	Modern huasteca
+	Verb form
+	Patientive noun
+	
+
+	
+
+	xipetza
+	Xixipetza (to peel a fruit)
+	ni-c-xipetza
+	xipeztli
+	xipetzi
+
+
+	xipetz-ti-c
+	
+
+	
+
+	“I peel it”
+	Something peeled
+	To become something peeled
+	‘A peeled thing”
+	
+
+Conjugations of verb
+
+
+
+
+	
+
+	
+
+	
+
+	Coyoni - to be perforated
+	Coyonia - to peforate something
+	Cocoyoca - to be repeatedly perforated
+	Cocoyotza - to perforate something
+	Tzotlani - 
+	Tzotlania - 
+	Tzototlaca - 
+	Tzotzotlatza -
+	
+
+quiltic 
+Quilitl-ti-c: it is a green thing
+* Quilitl -edible green
+
+
+Non-active suffixes: -lo, -hua, -o, -lohua, -hualo, -ohua
+1. Transitive > passive: Freddy qui in neuctli > ihua in neuctli
+2. Intransitive > impersonal: Freddy choca > chocalo ‘there is crying going on’
+3. Transitive > impersonal: ni-c-cua in etl > nitlacua > tlacualo ‘eating is going on’
+4. Ninotlaloa ‘I’m running’ > ne-tlalo-lo ‘there is running going on’
+
+
+Tla- ‘general non-specific object’
+Te- ‘human on-specific object’
+Ne- ‘non-specific reciprocal object’
+
+
+Verbs II 
+Ni-c-chihua > ni-tla-chihua
+        Chihualoni                 ‘it is makeable’
+        Tlachihualoni         ‘it is an instrument for making things’
+Ni-c-chihua in tilmahtli ‘I made the cloak’
+Ni-tilmah-chihua ‘I make cloaks’
+        Tilmah-chihualoni ‘it is cloak-makeable’
+        Tilmah-tlachihualoni ‘it is an instrument for cloak-making’
+
+
+Question: when is non-active (-o, -lo, -hua, etc.) + -ni a) -ible/-able vs b) instrument?
+a) transitive verb + non-active + -ni > the verb’s object is lost (passive route) = -able/-ible
+        ni-tla-cima ‘I prepare the maguey fiber’ > cimaloni ‘it is (maguey fiber) preparable’
+b) transitive verb + -non-active + -ni > the verb’s object remains (impersonal route) = instrument
+        ni-tla-cima ‘I prepare the maguey fiber’ > tlacimaloni ‘it is an instrument for preparing maguey fiber’’
+ANDREWS 2003: 344-47)
+
+
+
+
+Yapaloni (note see structure above chihualoni)
+* Yapalli -> black
+* Yapal-lo-ni: ‘It is black dyeable’
+   * Lo:
+   * Ni:  
+
+
+Verbs III - WS: very interesting variation in meaning
+ni-c-teca in metl ‘I lay out [this specific] maguey.’
+ni-me-teca ‘I lay out maguey (as part of my job)’
+ni-c-me-teca ‘I lay it out like maguey’
+ni-tla-me-teca ‘I lay things out like maguey’
+
+
+mo-nel-hua-yo-tia ‘roots itself’
+* mo (reflexive) + nelhuayotia ‘to take root’
+   * nelhuatl ‘root’ 
+   * -yo (abstractor, inherent possession) 
+   * -ti2 ‘to have’ + -a (caus)
+      * -ti-a ‘to provide sth to sb’
+
+
+Mahci: mo-ahci Note: example of word ellison
+* Both short a and short o → here the “o” elides: m(o)-ahci; although both vowels are short, the “a” is “protected” by the h of ahci
+
+
+[8 José] folio 200v, line 20, beginning with “nitlatlapana”, to line 23, ending with “qui”
+
+
+[20]                          nitlatlapana, nimetla
+[21] pana; nitlaiolloixili, nitlaquio
+[22] xili, nitlaixochpana, nitlachi
+[23] qui,
+ 
+nitlatlapana, 
+nimetlapana; 
+nitlayolloihxili, 
+nitlaquiyohxili, 
+nitlaixochpana,
+nitlahchiqui
+ 
+I break [the maguey] open, 
+I split the maguey open. 
+I stab [the maguey]  at the center/core, 
+I stab [the maguey] in the stalk 
+I sweep [the maguey] on the surface [¿remove the leaves from the piña?]
+I scrape [the maguey, inside the piña]
+
+
+________________
+
+
+2. Chimalpopoca Map
+* Doc
+* Drive
+
+
+Huehcauh, ‘long time’
+* huecahua ‘to take a long time’
+   * Pret: huehcauh ‘it took a long time’ = pret. agentive ‘a long time’
+   * oc huehcauh ‘a long time from now’
+   * ye huehcauh ‘a long time ago’ = huahcauh-qui-ya
+* huahcahua “”””
+
+
+Auxiliary verbs: 
+a) -t(i)- -o- ‘to lay’ -c (pret)         = -toc ‘state: right now and here’ niyolpactoc ‘I’m happy (right here and now)
+b) -ti-   -cah ‘to be’                    = -ticah ‘state: moderately expanded time and place
+c) -ti-   -nemi ‘to be out about’= -tinemi ‘state: no limits to space and time ‘I shop all over the place
+________________
+
+
+3. Amaxtlan 1561
+* Drive
+* Google doc
+
+
+
+
+ -huah (pret agentives of possession)
+* conehuah ‘pregnant woman’
+* michhuah ‘poss of fish’ > michhuahcan
+
+
+Yetzticah: to be (formal variant) (see Karttunen)
+
+
+[2 Rong] folio 32r, line 04, beginning with "ca" to line 09, ending with "xoconochco"
+
+
+1. ca ixquichcapa 
+2. mixpatzinco 
+3. tontotlancuacoloah 
+4. tontopechtecah
+5. 6. Tocontennamiquih 
+7. in motlazohmatzin 
+8. in motlazohicxitzin
+9. 10. in tehhuantin 
+11. in timotlacahuan 
+12. in timomacehualhuan                        
+13. in nican tochan
+14. altepetl amaxtlan 
+15. anahuac xoconochco.
+	1. Until the time
+2. [ ]
+3. we bend ourselves at our knees
+4. we humble ourselves
+5. [ ]
+6. We kiss you
+7. In your precious hands
+8. In your precious eyes
+9. [ ]
+10. Them
+11. The generous
+12. the deseververs
+13. Here at our home
+14. The city where water is forked
+15. Anahuac, Soconusco
+	
+
+
+
+* Timitztlazohtlatlauhtiah
+   * ti-mitz-tlazoh-tlatlauhtia-h ‘we preciously implore you’
+
+
+Mohuellittiliz
+Mo-huellittiliz
+Hueliti – to be able to do something, to be sufficient for something (86)
+Mo + lia = rev.
+Will be able to
+mo-                hueli-ti                                -liz
+your                power-vr (to have)
+                                huelittiliztli    nominalizer huelitti < huelitta
+mohuelitiliz ‘your authority’
+1. hueli ‘power’
+2. hueli-ti (vr) ‘to have power’ ‘to be capable….’
+3. hueli-ti-liztli (AAN2) ‘capability’ ‘ejercicio del poder’ ‘decisive intervention’ ‘order’
+
+
+
+
+[8 Cindy] folio 32v, line 05, beginning with "ahui", to line 09, ending with "mitzmotlaçochicahuilli"
+
+
+1. auh in nican, 
+2. ca in tomacehuallatol 
+3. ca zan ic                 
+4. moyollo pachihui 
+5. totlazohtecuiyoé 
+6. tlacatlé 
+7. tlatoanié rey don Felipe emperador         Castillan 
+8. nohuiyan cemanahuac   
+9. tlahtoani
+10. ca zan ixquich in ticmocaquitia, 
+11. “Ma totecuiyo dios mitzmotlazohchicahuili.”
+	1. Here
+2. In our indigenous language,
+3. for just in this way
+4. “My heart falls” -> you are content
+5. oh, our precious lord
+6. Oh personage
+7. Our ruler, king
+8. everywhere in the world 
+9. Ruler
+10. for this is all that you will hear
+11. “May our lord god preciously strengthen you.”
+	nictennamiqui in momatzin in mocxitzin > nimitztennamiquilia in momatzin in mocxitzin
+* I-you-”on” directional away from speaker-lip-meet (i.e. kiss)-applicative your hands (rev), your feet (rev)
+
+
+Jesus quinpohpolhuia in tlacah in tlahtlacolli ‘Jesus erases sins for people’
+> passive: quimopohpolhuilia ‘sins are erased for them’
+
+
+2. Jesus quincaxahuilia in tlacah in tlaihiyohuiliztli ‘Jesus diminishes suffering for people’
+> passive: quimocaxahuilia ‘suffering is diminished for them’
+
+
+
+
+________________
+
+
+4. Bula
+https://nahuatl.wired-humanities.org/
+
+
+* Drive
+* Google
+
+
+tecentlahtacolpopolhuiliztli
+te-cen-tlahtlacol-popolhui-liz-tli ‘the complete erasing of sins for people’
+        te : nonspecific human object prefix (someone, people)
+        tlahtlacol(li) : object ‘sins’
+        cen : combining form, adverb, ‘entirely/completely’ 
+        pohpolhui
+                pohpolhuia (benefactive)
+                        poloa ‘to destroy sth’ > applicative popolhuia ‘to destroy sth for sb’
+                        in Karttunen, ‘to pardon’
+        -liztli : AAN, makes a verb into a noun
+
+
+nicentlahtlacolpohpoloa
+ni-cen-tlahtlacol-pohpoloa ‘I completely pardon sins’
+ni-c-cen-tlahtlacol-pohpolhuia in Freddy ‘I completely pardon sins for Freddy’
+    te-cen-tlahtlacol-pohpolhui-liz-tli ‘the complete pardoning of sins for people’
+
+
+centlaihiyohuilizcaxahualiztli
+cen-tlaihiyohuiliz-caxahua-liztli  ‘the complete diminishing of suffering’
+        cen ‘one’ but here, an adverb, ‘entirely/wholy’
+        tlahiyohuiliz ’suffering’ 
+        caxahua ‘allieviate’ ‘pardon’ ‘diminish’
+        -liztli : marks AAN, makes noun out of a verb
+qui
+
+
+nicentlaihiyohuilizcaxahua
+ni-cen-tlaihiyohuiliz-caxahua ‘I completely diminish suffering’
+cen-tlaihiyohuiliz-caxahua-liz-tli ‘the complete diminishing of suffering’
+
+
+quicnopilhuiz
+qui-c-nopilhui-z ‘it will be attained’
+        icnopilhuia ‘to deserve, acqure, obtain, get something’
+
+
+
+
+ihuan qui-mo-mahcehui-z ‘and he will deserve it’
+        mahcehua ‘deserve/attaining sth’ 
+
+
+in aquin iyollotica 
+        quin ‘whoever’
+i-yollo-ti-ca ? 
+        i : possessor 
+        yollo ‘heart’
+        ti- ligature
+-ca ‘by means of’ [relational word]
+
+
+quimoyehuacaquitiz
+qui-mo-yehua-caqui-ti-z ‘will pay attention’  [REV}
+        mo : reverential
+        yehua ‘before hand, sometime ago’
+        caqui ‘to hear/understand/listen’ 
+                yehuacaqui ‘to pay attention’ 
+        -tia
+qui-yehua-caqui-z
+
+
+in i-melahua-lo-ca ‘that which is his explanation’ 
+        melahua ’to explain’ ‘to be true’ ’to straighten’
+        ca : preterite ending
+                with lo > passive verb being turned into a noun
+nicmelahua in tlahtolli  ‘I explain the words’
+        passive:  melahualo in tlahtolli ‘the words are explained’
+                i-melahualoca ‘its being explained’
+
+
+in i-ten-quix-ti-lo-ca ‘its being pronounced’
+        i : possessor
+        ten > tentli ‘lips, edge’ > ‘speech’
+        quix- > quiza ‘to exit’ 
+        tia (causative)
+        > quixtia ‘remove sth, expel sth’
+                ni-c-ten-quixtia in tlahtolli ‘I pronounce the words’
+                        in tlahtolli tenquixtilo ‘the words are pronounced’
+                                tenquixtiloca ‘they had been pronounced’
+                i-tenquixtiloca ‘its being pronounced’
+        lo-ca : passive verb being turned into a noun
+
+
+in teotlahtolli ‘that which are the divine words’
+
+
+tetlaocoliliz[tli]-cahuitl (mercy, compassion-time): time of mercy
+
+
+teopix[qui]-ca-tzi~tzin-tin: priests (rev)
+        piya ‘to care for sth’
+        teo-
+        teopiya ‘to care for deities’
+        pret: teopix, teopixqui, teopixquetl > pret agentive noun; priest
+        teopix-ca- (combining form)
+        teopix-ca-tzin-tli ‘priest (rev) > pl; teopix-ca-tzi~tzin-tin ‘priests’
+
+
+Yexpa (yeyi + -pa)– three times
+
+
+[9 Vero] folio 1r, lines 20-22, ending with ‘ôtlatlaliloc’
+Inic centetl -> inic, makes the number a cardina number -> “the first thing”
+zan niman ic -> for this reason
+
+
+[10 Chase] folio 1r, line 22, beginning with “Inic”, to line 24, ending with “tlaceliz”
+Inic ontetl -> a second thing
+
+
+Imiquiztempan -> WS: should it be imiquiztenpan?
+I-miquiz-tempan → his-death-at the time of (at the time of his death)
+        I → third person possessor singular
+        Miquiz-tli → death
+        Tem → from ten-tli (lips) → spatially referring to the edge of something
+        Pan → relational word (at/in/on etc)
+
+
+Zan no iuhqui → likewise
+
+
+Rebecca lowery - feather work? U of Pittsburgh
+
+
+
+
+[16 Aysha] folio 1v, line 12 to line 15, ending with “Roma”
+Transcription
+12. Noiuhqui in aquin quimocaquitia ini[n] melahualoca in Teotlatolli
+13. in ompa teopan, in  [20250107] otlatlaliloc yehuatl in quicnopilhuia mochi
+14. inon tlatlacolpopolhuiliztli, in oncatqui in ipan inon 
+15. Ilhuitl inompa huei altepepan Roma;
+
+
+Xahcalpan Ni-c-tlalia in cintli -> I place the corn in the shed
+How to say “the corn is placed in the shed”? 
+* Tlalilo in cintli
+
+
+But what is when “tlatlaliloc”? - creating an instrumenting noun
+* “There was placing going on”
+* Tlatlali-lo-ya -”instrument for placing -n (relational word) ‘place, an instrument for placing  
+
+
+Tlatequi “she cuts things”
+* Tlateco -> “things are cut”
+* Tlateconi -> “instrument for cutting” (knife)  (absolutive)
+* Tlategui-ya -> she was cutting things
+   * No-tlatequiya -> my knife
+
+
+
+
+Mo-teuc-zoma -> “frowns like a boss”
+
+
+Frances Karttunen, An Analytical Dictionary of Nahuatl (Norman: University of Oklahoma Press, 1992), 25.
+Also AALFA
+
+
+Oncatqui -> oncah? + past
+________________
+
+
+[17 Cindy] folio 1v, line 15, beginning with “ihuan”, to line 17
+
+
+ihuan quicnopilhuia, in aquin quimotlâpal[-]
+16 huia, ihuã tlateomatiliztica quimotlatlauhtilia in totecuiyotzin D.s
+17 in ompa Teteopantzinco in çã nô yehuatl in huei Altepetl Roma.
+
+
+
+
+
+
+Tlahpalhuia, to greet, saludar
+        nimitz-tlahpal-oa ‘te saludo’
+                tlahpalli ‘strength’ > tlahpal-ihui ‘to become strong’ > tlahpal-oa ‘to cause sb to become strong’
+
+
+Tlapalhuia: - to greet, saludar
+Tlatlauhtilia: rogar
+
+
+Tlateomatiliztica 
+* Teomati -> tener por dios, adorar algo por dio
+   * Mati -> 
+   * Why ‘tica”?
+
+
+Quimotlatlauhtilia
+* Tlatlauhtia -> prayer, supplication
+
+
+[18 Vero] folio 1v, lines 18 to 21 
+
+
+
+
+ihuan          quicnopilhuia,                 in aquin                                                 quimotlahpalhuia, 
+ihuan tlateomatiliztica         quimotlatlauhtilia         in totecuiyotzin Dios 
+in ompa tehteopantzinco 
+in zan no yehhuatl in huei Altepetl
+
+
+
+
+Huampo - amigo, buddy (only for men)
+* Nohuampo 
+   * nocihuampo
+________________
+
+
+
+
+5. Ocotelolco
+
+
+* Googledoc
+* Drive
+
+
+Notes: manuscript that originally 
+Ocotelolco 1566 (Testamento de Julián de la Rosa)
+Archivo Histórico del Estado de Tlaxcala, Caja 9, exp. 12, fol. 1r-2r
+Anderson, Arthur J. O., Frances Berdan, and James Lockhart 1976. Beyond the Codices. The Nahua View of Colonial Mexico. Berkeley: University of California Press: 44-53.
+
+
+
+
+[01 José] folio 1r, lines 01 to 06, ending with “ocotelulco”
+
+
+-techpa -> concerning
+What is the difference between teotl and dios?
+* “Jim “ wrote book on teotl or tonalli?
+   * John thinks that energy is tonalli and not teotl
+
+
+Nahuatl does not have articles
+
+
+“Ma” -> need it for indirect commands (3rd person)
+
+
+-can plural ending of all commands
+* -ca + n
+   * -ca 
+Ma quimatican -> may they know
+
+
+Concept: direct vs indirect speech
+* I told them I am going to the store (direct)
+* I told them that I am going to store (indrect)
+* Apparently very few examples of indirect speech before, mostly after, due to Spanish influence
+
+
+Ixquich -> all
+
+
+Concept: nouns can be adverbs, adjectives 
+
+
+Ma quimatican In ixquichimeh quittazqueh in notestamento -> they all will see it 
+
+
+Notestamento -> it is my testamento
+In notestamento -> makes the testamento, NO longer a complete sentence
+
+
+Questions: who is going to be doing the knowing?-lo
+
+
+Nichane -> 
+* No chan?
+* -e / -eh -> posessor
+   * Nichane ->owner of a home / i am a resident -> chanehqueh (plural)
+* To-pil-eh -> staff of mando -> topil-ehque (plural)
+
+
+Machice -> possessor of knowledge
+
+
+Nehhuatl Don Julian Rosa -> “I am Don Julian” (importance concept)
+
+
+Vocabulary: relational words (?)
+
+
+Concept: “in” -> can turn a phrase into a subject or an object -> it is a subordinator
+
+
+
+
+[02 Vianne] folio 1r, line 06, beginning with “yq͠c”, to line 10, ending with “ychpochtli”
+
+
+[06] yq͠c y maço yni nimococoua ica motlalnacayo / auh y
+[07] noceyaliztica ual nipactica niqleuiya ynic uel niccecaua / y noyoliya
+[08] y naia / y mactzico nictlaliya / y notlatocans in Jhu x° / no itech nipoui y
+[09] notepa[?]to catzi y tlaçoh natzi ciuapilli sancta maría muchipauel nelli 
+[10] ychpochtli
+
+
+
+
+Ihcuac -> “when”
+* Mazo ihui -> even though
+
+
+No Tlalnacayo -> no naca-yo  “it is my flesh” > no tlal-naca-yo “it is my earthly flesh”
+
+
+Auh in -> beginning new sentence / new idea
+
+
+No-ceya-liz-ti-ca
+* Ceya -> to acquiesce > 
+      * “celia”: to receive something (to acquiesce with respect to something)
+      * Ceyaliztli -> acquiescence / voluntad/ free will 
+   * “Cecec” cold 
+Huasteca: niyolpaqui / niyolpactoc
+
+
+Elehuia -> “to desire something”
+* Ehua -> to raise
+Huel -> older nahuatl, “poder” non conjugated 
+
+
+Ni-c-cen-cahua 
+* -Cen when added to verb, completely
+* -cahua: to leave something 
+Rules of disfrazismo:
+
+
+Bilingual disfrazismo, bilingual doublet
+In yo-liya
+In n-animan
+
+
+Yoli -> to live; life incepetion 
+* Yoli -ya > “was living” (all verb tenses can be made into a noun)
+   * Noyoliya -> my instrument of being 
+Nemi -> to live; life in movement
+Yolli “seed”> no-yol-yo > no-yollo “my inherently posessed seed”=> my heart 
+
+
+Notlalnacayo
+* No-tlal-naca-yo
+   * No ->mine
+   * Tlal -> tlalli
+   * Naca -> nacatl
+   * -yo -> possessive, inherit quality 
+
+
+
+
+Paqui: to be content, happy
+* Niyolpactoc > state of being happy
+
+
+Nic-cen-cahua
+* -cen completely
+* cahua : leave
+
+
+yoli ‘to live (inception)
+* yoli-ya (imperfect tense): ‘was living’ -> ya vivi? Ou estaba viviendo?
+* no-yoli-ya: ‘my instrument of living’ (instrumentive noun)
+
+
+Ixquichiueli
+* Ixquich -> all, everything
+   * Ø-ixquich ‘it is everything’
+   * Ø-i-hueli  ‘it is his power’
+* -hueli -> poder
+
+
+
+
+[04 Chase] folio 1r, line 15, beginning with “intla”, to line 19, ending with “q̓tozq̃”
+
+
+Making objects passive
+* Ni-c-ana in tlaxcalli -> I grab a tortilla
+   * M-ana in tlaxcalli -”the tortillas are grabbed” (passive)
+   * An-o in tlaxcalli -”the tortillas are grabbed” (passive)
+
+
+Ana-lo tlaxcalli -> “the tortilla is taken” > making into a noun > analli tlaxcalli (a grabbed tortilla)
+Ana--o tlaxcalli -> “the tortilla is taken” > making into a noun > antli tlaxcalli (a grabbed tortilla)
+(impersonal) Tla-ana-lo tlaxcalli -> there is grabbing of tortillas going on
+        > tlaanalli ( a grabbed tortilla)
+(impersonal) tla-an-o tlaxcalli -> there is grabbing of tortillas going on
+        > tlaanatli ( a grabbed tortilla)
+Note: this is how nahuatl creates new words
+
+
+Xixa -> to defecate 
+Axixa -> to pee (atl)
+Ni-c-axixa in cuahuitl _> i pee {othank yon} the treet
+Ni-mo-axixa (reflexive) ->I pee on myself
+Ni-m-axixa -> I pee
+
+
+Freddy nechtocaz “Freddy will bury me”
+* Ninotocaz zo nitocoz -> I will be buried
+
+
+huehue nahuatl tlahtoltecpanaliztli ->
+
+
+Cocolizti in -> “this sickness”
+
+
+Cocotl -> sore (nahuatl version of sickness- -> sickness wants to come out, and creates sores, but if sickness comes back in, then you will die”)
+* Coco-ahui/ihui -> to become like a sore -> to become sick
+   * Causative (-oa) -> cocoa (to make someone sick) -> to hurt someone
+* Coco-ya -> to become gravely ill
+   * -lia (causative / neo cognitive) -> cocolia: to cause someone to become gravelly ill -> to hate someone
+
+
+Praeterite agentive >?
+
+
+Piya ->
+* Pi -> to grab
+* -ya -> (durative ya)
+
+
+[05 Hailee] folio 1r, line 19, beginning with “ỹ notlama”, to line 24, ending with “mochiuaz”
+Mana -> to lay
+Tlamanalli -> offering
+* Tlamana -> to lay offering
+   * Patientive noun -> tlamanalli “offering”
+
+
+Zan ya nopa / zanyanopa -> “already, done”
+
+
+Aochtleh:
+* -tleh: what, something
+* Aoc - ya no, no longer
+   * Nothing: ahmo tleh, ahtleh
+   * Aoctleh: nothing, no longer
+* Ayactleh: noone / without
+   * Ayactleh noconehuan -> my children are nobody -> I have no children
+      * Ahtleh noconehuan -> same
+
+
+Silla, ca noaxcauh “the saddle, for its my property”
+Oncah nosilla, “hay mi silla”
+
+
+                                monamacaz
+In notlamal yezqui,                                         nocaballo
+                                Zan yauh aoctleh silla
+=> 
+My horse, which will be my offering, will be sold (and), it will go without the saddle
+IMPORTANT Note: how the “in” reverses translation
+
+
+O-i-patiuh caballo => it is the the price
+ In ipatiuh yezqui caballo -> “[the amount] that will be the horse’s price
+
+
+Nochi ipan polihuiz inic misa mochihuaz
+All that/over spent/lost/used in the missa that/para will be done, 
+
+
+Nepaniuhqui -> 
+* Nepan: interwoven, mutually on each other
+* ne-pan-hui -> nepanihui _> to be interlaced, interwoven
+
+
+Write John about the translation of these two sentences and why the order seems to be different:
+In notlamanal yezqui monamacaz nocaballo zan yauh aoctleh silla. 
+In ipatiuh yezqui caballo, nochi ipan polihuiz inic misa mochihuaz. 
+
+
+
+
+[06 Caroline] folio 1r, line 24, beginning with “yuã”, to line 29, ending with “xochiyo”
+
+
+Ichcacoztli 
+* icha[tl] - cotton
+* Coztli - yellow or necklace
+Chil-poctli -> chipotle
+* Chil[li]
+* Poctli -> smoke
+
+
+Huahcal-xochi-yoh -> covered with design of huahcalxochi
+* Huahcalxochi -> type of flower
+* Yoh -> covered with or containing
+
+
+Zoquiyoh -> 
+* Zoqui-yoh -> covered with mud -> dirty
+
+
+[07 Verónica] folio 1r, line 29, beginning with “auh”, to line 32
+WS translation:
+
+
+Auh in -> concerning
+Ihcuac -> then
+* In ihcuac -> when
+
+
+Inoc: mientras que        
+Oc quexquich: lo tanto que resta, however much is left
+
+
+Quim-ilnamiqui-z-queh
+* Ilnamiqui
+________________
+
+
+Natalio Hernández, El despertar de nuestras lenguas / Queman tlachixque totlahtolhuan (México: Fondo Editorial de Culturas Indígenas; Editorial Diana, 2002 [1994]), 31.
+
+
+Traduccion Diplomatica
+[29] Auh Ỹ nochi o monamaca y nixjch
+[30] ipatiuh y nignar o jzj macuiltetl misa Ỹ oc
+[31]  ĵxqich mocauaz tomines. Ỹ oĉgnma jmilna
+[32] migq teopix 
+	Traduccion [   ]
+[29] Auh in nochi omonamaca in nixquich
+[30] ipatiuh in [icuac] [oquizqui] macuiltetl misa in oc 
+[31] quexquich mocauaz tomines. In oc quenman quimilaminiquizque teopixque tlaocolilozoque 
+	
+
+
+
+[08 Rong] folio 1r, line 33 to line 38, ending with “tlahmah”
+
+
+Nochayo -> a quality of home that is with me -> family
+* -yotl -> abstract quality
+* -yo “inherently possessed” quality of things 
+
+
+Historical - pre-hispanic:
+Certain name if person was not baptized
+women
+Nocel - “ I am alone”
+Tlacayapan - “eldest daughter” 
+xoco : “youngest daughter”
+Middle daughter: “tlahco”
+Teiuc: “next to youngest daughter” 
+
+
+Names would change depending on when you are born. Even in Nahua societies today this happens and people call you by this relative name
+Today => Maria Tlahco
+Men
+They would have “sardonic” names - Lockhart
+
+
+Niccauhtizin -> younger brother
+* n[o]+iccauh[tli]+-tzin
+* Iccauhtli -> younger brother
+* Baptista _> name of younger brother
+
+
+Inic -> how, como para
+
+
+Tlahmah -> NOT: this derivation is really clever
+        Ihmati (also imati) ‘to be knowledgeable about sth’ 
+        tla-hmati ‘to be knowledeable’ ‘to be prudent/wise’
+        > pret: class 2: tlahmat > tlahmah ‘she was wise, was knowledgeable’
+                > pret agentive: tlahmah ‘she is a wise, prudent person’
+
+
+[09 Rebecca L] folio 1r, line 38, beginning with “in tepãtli”, to folio 1v, line 01
+
+
+transcription: 
+38         in tepãtli xochitecochtéco ýno 
+39        namic ohtéco ahciz / auh ý nicmaca cuemítl
+40        ss
+41        tlíloaoáqiz catqui / amo noyeh ss tlatzaláca / ica / noyeh // ss
+01        nonamic tecpatepec napoualpatlauac cétzótli ýcueyac
+
+
+Napohual -> na[hui]-pohual[li]
+Patlahuac -> amplio
+Centzontli > 400
+Hueyac: long, a measure of length; when a parcel of land is a rectangle with two dimensions, the "hueyac" (or "huiyac") is the longer of the two measurements
+
+
+Comment from John: “there are no adjectives in Nahuatl there are nouns that can serve as adjectives” 
+
+
+Units -> cuauhitl OR Matl
+* Unit of measure
+
+
+Tlihuahuana ->
+* Huahuana -> dividir / scratch
+
+
+Derivational afixes
+Start at the extremes and work your ways towards the middle
+* Closest to the root
+* 
+
+
+
+[11 Wilbert] folio 1v, line 06, beginning with “oq̓xoxocoq̃”, to line 10, ending with “teixuiuã”
+
+
+  
+
+Basic Latin
+* Diacritic
+
+
+Q̃ -> qui / que
+Ã -> an
+Ỹ -> in
+
+
+Traduccion Diplomatica
+06 oq̃xoxocoq̃ [ypatlatoz ỹ]
+07 noyeq̃piaz ỹ no namic  auh inic oq̃xoxocoq̃ ipã
+08 tlatoz y baptijta y xpã Justa /// Ocĉêtetl mani nepa 
+09 ual ohtla maxalco panotecatl ixpã cã cuêmatica [chi]
+10 [In / chi]co calactica intepã co teixuiuã
+	Traduccion [   ]
+Oquixoxocoqui [ipan tlatoz in]
+Noye quipiaz in nonamic auh inic oquixoxocoqui ipan
+Tlahtoz in baptista in ixpan Justa /// Oc centetl mani nepa
+hual ohtla maxalco panotecatl ixpan can cuenmatica chi
+Chico calactica intepanco teixuian
+	
+
+o  => antecessive prefix
+* Signals an action that occurs before another action occurs
+
+
+
+
+Oquixoxocoqui [ipan tlatoz in]
+* O-qui-xoxoco[ya]-qui
+   * El cuerpo le dolio
+   * Tlachihualiztli:
+      * Xoxocoyililia
+      * Xoxocoya
+      * Xoxocohui -> conquistar, hablar de alguien
+
+
+No ye quipiyaz in nonamic. 
+auh inic oquixoxocoqueh ipan tlatoz in baptista in ixpan Justicia
+No ye quipi[y]az in nonamic auh inic oquixoxocoqui 
+* Tambien tendra esta mi pareja pero acerca de su para su cuerpo le duele sobre
+* Noye -> tambien
+* Qui-piya-z > tendra
+   * Piya > care for something or someone
+* Nonamic
+   * No-namic[tli] -> mi pareja
+      * Namictia -> casarse
+* Auh -> pero, concerning
+* Inic -> como, para
+* O-qui-xoxoco[ya]-qui -> el cuerpo doliendo
+Ipan tlatoz in baptista in ixpan Justa 
+* hablara Sobre este bautista en la frente de la Justa
+* Tlato[hua]-z -> tlahtoz -> tlatohua-> hablar
+* Ixpan: frente a
+* Justa -> Junta?
+Oc centetl mani nepa hual ohtlamaxalco pano tecatl ixpan can cuenmatica chichico calactica in tepanco teixuian
+* Primero esta aqui atras la bifucacion del camino pasaban hombres en frente donde a veces de lado entraban en un lugar de la pared chueco (?)
+* Oc: primero, despues, todavia
+* Centetl: one
+* Mani -> eltoc-> estar 
+* Nepa: aqui
+* Hual -> atras (de alla para aca: moderno), in this direction, back - Online Nahuatl Dictionary
+   * Hualla -> venir
+* Oh[tli]-tlamaxal[li]-co
+   * Maxalli: divido, bifurcado
+* Pano: pasar (verbo intransitivo)
+* Tecatl: hombres
+* Ixpan: frente
+* Can: donde
+* Cuenmantica -> quemantica -> a veces, en ocasiones
+* Chichicho -> chihchico -> caminar de lado, en zizag
+* calactica
+   * Calaqui -> entrar
+   * Cala[qui]-c-tica -> entrando
+* Tepanco: lugar de la pared
+* Te-ixuia
+   * Ixuia -> nivelar con el ojo
+   * Moderno: ixnehuia
+
+
+Ticchihuayayah 
+* Ti-c-chihua-yayah -> nosotros lo haciamos
+* Ti-c-chiuh-quehya -> nosotros ya hicimos
+   * ni-c-chiuh-qui
+
+
+
+
+
+
+Oquixoxocoqui [ipan tlatoz in] noye quipiaz in nonamic auh inic oquixoxocoqui ipan Tlatoz in baptista  in ixpan Justa
+Le hablando tambien tengo esta mi pareja pero como para hablarle ne frente [este baptista] ese enfrente [Junta]
+
+
+Oc centetl mani nepa hual ohtlamaxalco pano tecatl ixpan can quemantica chichico calactica in tepanco teixuian
+Primero esta alla en el camino divido en donde pasan hombres enfrente estan a veces de lado/chueca entrando en el muro que se ve        
+
+
+Notes on the beyond the codices: 
+* Various issues with translations in the de la Rosa documen
+
+
+Polyography - transcription from text
+________________
+
+
+
+
+[15] Aysha
+
+
+at -> perhaps
+at oc -> todas via es posible
+
+
+[16] Chase
+iuh -> thus
+ma zan iuhtiye -> may it be thus
+
+
+zan tel nochi -> 
+
+
+catca -> was
+
+
+zan onca -> right there
+
+
+chan -> sometimes as a noun and sometimes as “relational word” 
+
+
+
+
+[18] 
+tepozpitzqui -> blacksmith
+omotlalih -> settled?
+* o-mo-tlalli
+   * o -> for > for  for past tense??
+
+
+check the construction of the sentence - the translation seems to me more complex than the original: 
+
+
+Auh in Amiztlahtoh,                                                 ic
+achi onictlapan in notlal, in oncan                 omotlalih tepozpitzqui , 
+
+
+‘I split off a bit of my land, where, regarding Amiztlahtoh, the blacksmith was settled.’
+ 
+quipixtiyez
+* qui + pix[ya] + ti + yez (to be) -> will be taking care of it
+   * “ ye” expre” yez” expresses constinuos action
+zan iuh: just 
+ -> to
+toca: to plant and follow
+* toca (long o) -> to follow
+* toca (short o) -> to plant
+   * modern -> to have s>e to have sex
+
+
+nepa -> alll
+yahtiyez -> > will be going there
+
+
+tlahmat -> someone who knows something
+* ihmati ->> to know
+
+
+melahua -> enderezarse (intransitive) 
+* melahuac: true
+melahua -> enderezar algo (transitive)
+
+
+
+
+
+
+WS -> get molina 1880 - dictionary
+
+
+oquinacazte
+* o+qui+nacaz+ti
+   * nacaz -> ear
+* cornering
+
+
+ahcitiuh
+* ahciti ”uh” -> auxiliary verb
+   * to go along, arriving
+*  ahci ”tiuh” -> winds up doing something
+
+
+[19] 
+tlamacati -> to obey
+
+
+
+
+[20 Rong]         folio 1v, line 43, only the last partial word “ocoti”;
+                folio 2r, lines 01 to 04, ending with “baptista”
+ 
+Cateh - to be (past tense)
+
+
+Tlilhuahcan
+* Tlil-li -> soot
+* -huah can -> Mich huah-can -> possessive /ownership
+* -huah => preteritive agentive
+   * Combine form -”ca”
+
+
+The river has roots -> book
+Amaxca ->
+* A[tl]+ max[alli]+
+
+
+I-ma-cua-yo
+* Cuayo -> branch
+   * cua -yo (inherently possessed) 
+
+
+Pano-tlan
+* Pano -> to cross/pass
+   * Panotl -> crossing
+* Panotlan -> place by the crossing
+
+
+Altepetl names, need to learn sacred landscape, sacred fauna
+
+
+  
+
+* Zan quezqui
+
+
+Tenehua -> mention
+In omoteneuh: o-mo-tenehua [preterite, reflexive]
+* Tenehua -> mention
+* Ni-c-tenehua -> i mentioned > mo-tenehua “it is mentioned” > o-mo-teneuh -> “it was mentioned”
+   * In omoteneuh -> which was mentioned
+
+
+Tlayactl -> a) the first or b) barrio
+* Yacatl -> nose, “out in front”
+* Tla -> not -> ‘ni tla cua”since yacatl is NOT a verb
+   * “Tla” in this case, non-specific posessor
+   * Example        
+      * Maitl =>hand
+         * Tla-maitl => sleeve
+      * Tentli: lip
+         * Tlatentli -> filo d navaja
+
+
+Calpolli -> subdivisions of altepelt (in tenochtitlan)
+* Quentzin cencah -> Tlahxilacalli
+
+
+Quezqui: a bit, or a few
+Izqui: as much, as many, so much, so many
+Calpolli:
+* Cal-
+* -pol (augmentative / large)
+Ithualco -> “in the”  courtyard
+* Ithual -> courtyard
+
+
+Yezqui -> the role of the verb “to be”, should be almost “estar”
+  
+
+
+
+
+
+[21] Rebecca
+
+
+ni-c-no-cuitlahuia -> what is the “no” ?
+yehica: por eso, therefore
+* i-pampa in: for this reason
+i -pampa: because
+
+
+Chicoaloapan cateh Teixihuan -> “ Teixihuaan are in Chicoaloapan”
+* Note: theNote: the order to me seems reversed
+
+
+ihui: to be thus, to be in a certain way
+piyal -> 
+* piyalia: to keep something for so for someone -> verbs DO NO> verbs DO NOt end with L 
+
+
+great explanation of thevever to be, really great
+piyalli
+1) Diego ihuan Bautista qui-piya-h in chimalli ihuan in mahtlacpohualli quetzalli
+        ‘D and B are caring for the shield and the 200 feathers’
+        piya > patientive noun: piya > 
+piyalo in chimalli ihuan in mahtlacpohualli quetzalli
+‘the shield and feathers are taken care of’
+piyal(o)-li > piyalli ‘something cared for’, ‘a responsability’, ‘a charge’
+in-piyal in chimalli ‘the shield is their responsibility’ [present]
+in-piyal yezqui in chimalli ‘the shield will be their responsibility’ [future]
+in-piyal catca in chimalli ‘the shield was their responsibility’ [preterit]
+in-piyal yezquia in chimalli ‘the shield would be their responsibility’ [conditional]
+ma ye in-piyal in chimalli ‘let the shield be their responsibility’ [command]
+
+
+TO BE (CA, YE)
+1. a state, place ¿Canin cah in tlalli? ‘Where is the land’
+2. tense/mode carrier
+
+
+[22] 
+
+
+note; in huasteca apparently many words onomatopeia 
+xini: desbaratarse
+
+
+Folio 2R 
+15-19 - Wilbert
+  
+         
+
+
+
+
+Traduccion Diplomatica
+[15] qto cocoxq yn [ ] qe momiqliz teoyotica nonamic
+[16] y cuemitl cani ca j cauhteuaz y nocha yc mopiyaz yu
+[17] ithualli qyahuatl
+[18] yn o albaceas yezq Antonio mocatl / yua aut tahua te
+[19] oyotica nechpalehuiz q yua nochayoyca 
+
+
+	Traduccion [   ]
+[15] quito cocoxqui [yn icuac] momiquiliz teoyotica nonamic
+[16] in cuemitl zan nican quicauhteuaz in nochan ic mopiyaz in
+[17] ithualli quiyahuatl
+[18] in noalbaceas yezque Antonio Mocatl ihuan Antonio Tahua 
+[19] teoyotica nechpalehuizqueh
+Ihuan nochayoyca
+	
+
+Standard Transcription 
+quitoh cocoxqui 
+in icuac momiquiliz teoyotica nonamic
+in cuemitl zan nican quicauhtehuaz 
+in nochan ic mopiyaz
+in ithualli quiyahuatl
+in noalbaceas yezque Antonio Mocatl ihuan Antonio Tahua
+teoyotica nechpalehuizqueh
+ihuan nochayo [icalli]
+
+
+English translation
+the sick person said: 
+when my legitimate wife will die,
+only the cultivated land here she will leave
+my house which would be taken care of
+my home
+my will executors will be Antonio Mocatl and Antonio Tahua,
+legitimately they will help me and my home [  ]?
+        
+
+
+* quito -> qu[i]+ito[a]+h (past tense, singular 3rd person) -> ? should it not have “qui”? 
+   * itoa /ihtoa: to say
+* in icuac: when, at that time, was when (Molina)
+* cocoxqui: someone sick/ill (Karttunen)
+* momiquiliz: mo+miqui[lia]+liz -> se morira
+   * miquilia -> aplicativo miqui
+* teoyotica: legitimate
+* nonamic: spouse
+* cuemitl: cultivated land
+* zan nican: solo aqui
+* quicauhtehuaz: qui+cauhtehua+z (future, 3rd person)
+   * cauhtehua: leave for someone / make a will (Molina), to leave or relinquish (Karttunen)
+      * -tehua -> to rise or go away doing something
+* ithualli: interior courtyard within house compound
+* quiyauatl: (quiahuatl) door entry or doorway (molina)
+   * lockhart: “together with ithualli, denotes de household” 
+      * maybe a disfrazismo?
+* albaceas: executor of will (Nahuatl online dictionary)
+* yezque: will be
+* nechpalehuizqueh
+   * nech+palehui[a]+zqueh (future, 3rd person plural)
+   * palehuia: help someone / look after someone's interests (karttunen)
+* nochanyoycan: no-chan-yoy-can
+   * nochanyo -> my family 
+
+
+
+
+
+
+
+
+
+
+
+#8ocotecolco
+   * Googledoc
+   * Drive
+
+
+	Diplomatic
+	Standardized Transcription
+	Translation
+	
+
+	1
+	[01] traslado / de testamēto de
+[02] dô Juliâ de la rosa/
+[03] Ytechpatzîco dios tetatzîyxghiuelli yuā ipiltzĩ yuā espū Sancto yey p
+[04] sonas cā uel ce nelli dios/ magmaticā inixquidimequitazque yn notestamo Ynch
+
+
+[05] natl dōn Juliā dela rosa nicā nichane ciudad de Tlaxcala. Niponi ytech cabe
+
+
+[06] cera/ ocotelulco
+	
+
+
+
+[3]Itechpatzinco dios tetahtzin ixquich ihueli ihuan ipiltzin ihuan espíritu santo yey personas
+[4] zan huel ce nelli dios, ma quimatican in ixquichimeh quittazqueh in notestamento
+
+
+[5] in nehhuatl Don Julián de la Rosa, nican nichaneh ciudad de Tlaxcallan. nipohui itech 
+
+
+[6] cabecerah Ocotelulco. 
+	
+
+	   * Itechpatzinco: concerning
+   * Ixquich: todos
+   * Zan huel: solamente puede?
+   * Ma -> “let it be that”, ojala?
+   * Itech ? 
+
+
+	2
+	[06] yq͠c y maço yui nimococoua ica notlalnacayo / auh y
+[07] noceyaliztica uel nipactica niqleuiya ynic uel niccẽcaua / y noyoliya
+[08] y naia y mactzico nictlaliya / y notlatocans in Jhu x° / no itech nipoui y
+[09] notepa[?]to catzi y tlaçoh natzi ciuapilli sancta maría muchipa uel nelli 
+[10] ychpochtli
+	[6] ihcuac in mazo ihui nimococoa ica notlalnacayo, auh in 
+[7] noceyaliztica huel nipacticah. Niquelehuia in ic         huel niccencahua in noyoliya 
+[8]in naniman in imactzinco nictlalia in notlatocauh in Jesucristo. No itech nipohui in 
+[9] notepantlahtohcatzin itlazohnantzin cihuapilli Santa Maria mochipa huel nelli 
+[10] ichpochtli.
+
+
+	
+
+	   * Ihcuac: cuando
+   * Mazo ihui: even though, aunque
+   * Nimococoa: I am sick
+	3
+	[10] niq[ui]toua nicnocuitya ica i[n] axcan nicchi[h]ua notestam[ento] ic tla[m]i
+[11] noceyaliz. Yehuatl in
+[12] In achto itech nictlalia in na[nim]a[n] dios ixquichi[h]ueli
+[13] oquiyocox oquimaq[ui]xti ica itlazohyezçotzĩ. Auh in
+[14] yehuatl notlalna[ca]yo nicnomaquilia in tlalli yehica
+[15] itech oquizqui
+
+
+	[10] niquitoa nicnocuitia in nican in axcan nicchi[h]ua notestam[ento] 
+ic tla[m]i 
+[11] noceyaliz. Yehhuatl in:
+[12] In achto, itech nictlalia in naniman dios ixquichihueli:
+[13] Oquiyocox, oquimaquixtih ica itlazohyezzotzin; auh in 
+[14] yehhuatl notlalnacayo, nicnomaquilia in tlalli, yehica 
+[15] itech oquizqui.
+
+
+
+
+	
+
+	   * Nocuitia: to confess
+   * Itoa: to say
+   * In axcan: el presente
+   * Tlalia: to sit down, settle
+   * Achto: primeiro
+   * Ixquichueli: todo poderoso
+   * Yocoya: to create, invent
+   * Tlahzohyezzotzin: precious blood 
+   * Maquilia: from maca -> dar
+   * Yehica: because, wherefore; for that; given that
+	4
+	[15] intla yehuatli cocoliztli yc miq[ui]z no-
+[16] nacayo nicneq[ui] o[n]ca[n] nitucoz in teopa[n] Sancta Maria
+[17] tlxn [Tlaxcallan] teopa[n] yglesia yxpa[n] cruçifixo tecalco
+[18] [new paragraph marker] qu[i]to cocoxq[ui] y[n] niquintlatlauhtiya teopixq[ue] macuil-
+[19] -tetl misa nechtlaocolizq[ue] nopa[n] q[ui]tozq[ue]
+	[15] Intla yehuatl cocoliztli ic miquiz nonacayo 
+[16] nicnequi oncan nitocoz 
+[17] in teopan Sancta Maria Tlaxcallan, teopan iglesia ixpan crucifixo tecalco 
+[18] Quihtoh cocoxqui, In niquintlatlauhtia teopixqueh macuiltetl 
+[19] misah nechtlaocolizqueh nopan quihtozqueh
+
+
+	
+
+	   * Intla: if
+   * Cocoliztli: sickness
+   * Nonacayo: my flesh
+   * Tlatlahuhtia: provide someone with an entreaty
+   * Macuiltetl; five stone
+   * Tlaocolia: to grant someone a favor
+	5
+	[19] ỹ notlama 
+[20] nalyez q[ui] monamacaz nocavallo çay yauh aoctle 
+[21] silla/ [20250211] y nipatinlyezq[ui] cavallo nochuipã pohiuiz 
+[22] ynic misa mochivaz / yũã cetetl nepauihni 
+[23] notilma / monamacaz noipãpouiz ynic misa
+[24] mochiuaz
+	[19] in notlamanal
+[20] yezqui monamacaz nocaballo zan yauh aoctleh 
+[21] silla in ipatiuh yezqui caballo, nochi ipan polihuiz 
+
+
+
+
+[22] inic misa mochihuaz ihuan centelt nepaniuhqui
+[23] notilmah monamacaz no ipan polihuiz inic misa 
+[24] mochihuaz
+	
+
+	   * Tlamanal: offering
+   * mana: to lay
+   * zan ya nopa: alredy done / ya está aqui?
+   * Aoctleh: nothing more
+   * aoc -ya no
+   * Polihuiz: to be used, not be wasted
+   * Nepaniuhqui: woven
+   * oipatiuh -> this is the value
+	6
+	[24] ihua cetetl nihuitlilma patos yhuitl
+[25] no monomacaz ca no yeipa polihuiz y nic misa
+[26] mochiuhaz tlamanilli yez yhua ontotlaya
+[27] tzintzinti mamacozq [20250218] no oca pouiz ynipa mi
+[28] sa mochiuaz cetetl yohca coztli cetetl uhacal
+[29] xochiyo 
+	[24] Ihuan centetl nihhuitilmah patosihhuitl 
+[25] no monamacaz: zan no yeh ipan polihuiz inic misa 
+[26] mochihuaz: tlamanalli yez. Ihuan ontetl 
+[27] ayatzitzintin namacozqueh: no oncan polihuiz in ipan 
+[28] misa mochihuaz
+
+
+	
+
+	   * ichcacoztli: necklace
+   * huahcalxochiyo: covered with huahcalxhochi design
+   * zoquiyoh: covered with mud
+
+
+	7
+	[29] auh y nochio o mo namacar ynixqch
+[30] ipatiuh y niguac oqzq macuiltetl misa y oc
+[31] qxqch mocauaz tomines yocqnma qmilna
+[32] miquzq to opixq tlaocohilozq
+	[29] auh in nochi ononamacac in ixquich
+[30] ipatiuh in ihcuac oquizqui macuiltetl misah in oc
+[31] in oc quexquich mocahuaz tomines in oc queman
+[32] quimilnamizqueh teopixqueh tlaocolilozqueh
+
+
+	
+
+	   * auh in: concerning
+   * ihcuac: then
+   * in ihcuac: when
+   * inoc: mientras que
+   * oc quexquich: lo tanto que resta, however much is left
+   * quim-ilnamiqui:
+	8
+	[33] auh inica nochāyo nicneq īteo yoticano
+[34]namic ytoca maria cos ca petlatzin nicā yez
+[35]q[ui] nochā. cētlahcolteca yezq[ui]. Auh īcaltitla
+[36]ōpa yezqui. ī niccauhtzin baptista cuicuitla
+[37]pā ynauac yezqui īnonami/ynic yezque
+[38]yehtlahmah
+
+
+	[33] auh in nican nochayo nicnequi [in teoyica
+[34] nonamic itoca maria cozacapetlatzin nican yezqui
+[35] nochan centlahcolteca yezqui. Auh in caltitlan
+[36] ompa yezqui in nicuauhtzin baptista cuicuitlapan
+[37]  inahuac yezqui in nonamic. Inic yezqui 
+[38] yeh tlahmah
+	
+
+	   * nochayo:: quality of a home that is with me
+   * niccauhtzin: younger brother
+   * inic: how, como, para
+   * tlahmah: wise prudent
+   * ihmati: to be knowledgeable about something
+   * 	9
+	[38] in tepãtli xochitecochtéco ýno 
+[39] namic ohtéco ahciz / auh ý nicmaca cuemítl
+[40] ss
+[41] tlíloaoáqiz catqui / amo noyeh ss tlatzaláca / ica / noyeh // ss
+[01]nonamic tecpatepec napoualpatlauac cétzótli ýcueyac
+	[38] in tepantli xochitecochtenco
+[39] in nonamic ohtenco ahciz, auh in nicmaca cuemitl
+[40] ss
+[41] 
+
+
+
+
+[01] nonamic Tecpatepec napohualpatlahuac centzontli ic hueyac 
+	
+
+	   * patlahuac: amplio
+   * hueyac; measure of length
+   * units: cuauhitl or maitl
+   * tlihuahuana: dividir, scratch (?)
+	10
+	02. Yuā[n] cetetl mani chiyauhtla acxoteca cuetla yc tepal
+03. O[n]ca[n] titlacati yca tocihtzin tlalteuaca[n] yepoualpatla-
+04. uac macuilpoualli ueyac oc ce[n]tetl mani ate[n]co çauapa[n]-
+05. cotla[n] tlayacac ce[n]poualmatzintli omacuilli yc ueyac
+06. Ce[n]poualmatl oncaxtolli.
+	[02] Ihuan centetl mani Chiyautlan acxotecacuetlah, ic tepal 
+[03] oncan titlacatih ica tocihtizin tlaltehuacan yepohualpatlahuac, 
+[04] macuilpohualhueyac, oc centetl mani atenco, Zahuapan
+[05] Contlac, Tlayacac, cempohualmatzinlti, onmacuilli, ic hueyac
+[06] cempohualmatl caxtolli. 
+
+
+	And one is at Chiyauhtlan, in the acxotecan planted fields, when we were born there in the land of Tehuacan by means of our grandmother. It is a  60 wide thing, 100 long.
+
+
+besides this, one is at the water's edge of Zahuapan. In the barrio Contlan, it is 25 brazas long, 35 brazas long.
+g
+	   * centetl: a single one
+   * ic: for this reason, with
+   * titlacati: we are born
+   * ica: with, sometime
+   * tocihtzin: our grandmother
+   * oc: besides this, in addition
+   * atenco: river's edge
+	11
+	[06] oq̃xoxocoq̃ [ypã tlatoz ỹ]
+[07] noyeq̃piaz ỹ no namic  auh inic oq̃xoxocoq̃ ipã
+[08] tlatoz y baptijta y xpã Justa /// Ocĉêtetl mani nepa 
+[09] ual ohtlamaxalco panotecatl ixpã cã cuêmatica [chi]
+[10] [In / chi]co calactica intepã co teixuiuã
+	[06] Oquixoxocohqueh. [ipan tlatoz in]
+[07] No ye quipiyaz in nonamic. 
+Auh inic oquixoxocohqueh, ipan [08] tlahtoz in baptista in ixpan Justa /// 
+Oc centetl mani nepahual 
+[09] ohtlamaxalco panotecatl ixpan, zan cuenmaticah 
+[10] chihchicocalacticah intepanco teixhuihuan
+	
+
+	
+
+	12
+	[10]​​quauhq̓yauac / cecca[-]
+[11] pal acxotecapā /// oc cetētl çacatl çan inauac cēpoual[-]
+[12] matzitli. ōpoualhueyac nochi q̓piyaz ỹ nonamic ///
+[13] (x) Auh ŷ nicmaca baptista ŷ cuemitl ōpa amaxac. Ōpoual[-]
+[14] patlahuac. Centzontli ic ueyac
+	[10] Cuauhquiyahuac ceccapal 
+[11] acxotecapan oc centetl zacatl zan inahuac 
+[12] cempohualmatzintli ompohualhueyac  nochi quipiyaz in nonamic.
+[13] Auh in nicmaca Bautista in cuemitl ompa Amaxac
+ [14] ompohualpatlahuac centzontli ic hueyac.
+	In Cuahquiyahuac, next to the land of the Acxoteca people, there is [another piece of land] just next to the grass land. It is 20 units, it is 40 long. My spouse will have it all.
+
+
+Concerning the field that I give to Bautista there in Amaxac, it is 40 wide, it is 400 long. 
+	   * cencah: very  much
+   * oc centetl: another one
+   * inahuac: near
+   * 	13
+	[15] Auh ´yn amiztlato Diego y´nicmara cuemitl acolco
+[16] necoc ōpoualcoyanar octlahco actica Ino xímenez
+[17] ycuē // nocepa nocuē çānonecoc ōpoualcoyauac .  no
+[18] yehgnipiyaz in dio amiztlato.//
+	[15] Auh in Amiztlahtoh Diego in nicmaca cuemitl Ahcolco…. 
+[16] necoc ompohualcoyahuac 
+Oc tlahco acticah Juan Ximenez 
+[17] icuen No cepan nocuen 
+zan no necoc ompohualcoyahuac. 
+[18] No yeh quipiyaz in Diego Amiztlahtoh.
+	Concerning the field that I give to Diego Amiztlahtoh in Ahcolco, 
+it is forty units wide on both sides. 
+Juan Ximenez’s field is included in the another half.
+Also together (with the previous parcel) is my field, it is also just square, forty units wide on each side. 
+Also he, Diego Amiztlato will care for it.
+	   * cuemitl: cultivated field
+   * necoc: on both sides
+   * coyahuac: something wide
+   * acticah: estar incado
+   * no cepa: together?
+   * zan no: likewise by the same token
+	14
+	occepa nepa ça pitza-
+uatica. At chicômatl chicuematl     ic patlauac/yuis
+ueyac atmacuilpoualli. 
+çâ noyeh quipiyaz in diego
+oc no/ôcâ qpiaz baptista cuemitl 
+
+
+ôpoualli/çâyano
+yxqch y chicômatl
+	Oc cepan nepa zan pitzahuaticah. 
+At chicommatl chicuematl ic patlahuac, inic hueyac at macuilpohualli. 
+Zan no yeh quipiyaz in Diego. 
+Oc no oncan quipiyaz Baptista cuemitl:
+ompohualli, zan ya no ixquich in chicommatl 
+	Still together there, is (a field that is) just narrow:
+perhaps seven (or) eight units in width, in length, perhaps one hundred units.
+Likewise, he, Diego will care for it.
+
+
+Also there, Bautista will care for a field:
+forty (units in length), just also the amount of seven units (in width)
+	   * ahno: ahnozo -> perhaps
+   * 	15
+	[23] Auh in callah cuemitl tecpan ya itech poutica in benito
+[24] Tecuacuilli zaniuh quipixtiez, ihuan ontetl, calli
+[25] Auh in huei calpolli in at oc imixpan huetziz noteachcauh
+[26] Diego Amiztlato Juan Baptista niccauh yehuan
+[27] Tlahmatqueh quen quichihuazquel
+	[23] Auh in callah cuemitl tecpan ya itech pouhticah in Benito 
+[24] Tecuacuilli zan iuh quipixtiyez ihuan ontetl calli.
+[25] Auh in huei calpolli in at oc 
+	
+
+	   * at: perhaps
+   * at oc: todavia es posible
+   * ma zan iuhtiye: may it be thus
+   * zan tel nochi: 
+   * catca: was
+   * zan onca: right here
+   * chan: sometimes a noun, sometimes a relational word
+ 
+	16
+	28 v Auh in ipiltzĩ benito teq̓totol ytoca mĩn ỹ q̃nĩ q̓[-]
+29 piya cuemitl. ma çan iuhtiye / çã tel nochi q̓mo[-]
+30 cuillitah. ayac q̓macac // Auh in solar ipã catca õcã
+31 tlatẽco. nehuatl nicpatlac yca notlal // auh çã õcã
+32 tocõtlalica in benito teq̓totol /
+	[28] Auh in ipiltzin Benito Tequitotol itoca Martin in quenin 
+[29] quipiya cuemitl, ma zan iuhtiye. 
+Zan tel nochi 
+[30] quimocuilitah: ayac quimacac. 
+Auh in solar ipan catca 
+[31] Tlatenco, nehhuatl nicpatlac ica notlal. Auh zan oncan 
+[32] tocontlalicah in Benito Tequitotol.
+	Regarding how Benito Tequitotol’s child, named Martin, takes care of a field, 
+may it be thus.
+But he just went taking it all for himself: no one gave it to him.
+Regarding the solar on which he was (living) in Tlatenco,
+        I exchanged it for my land.
+	ma zan iuhtiye: may it be thus
+ayac: no one
+	17
+	[32] auh in axcã mo- 
+[33] teq̓z ceq̓ y tech pouiz ŷ mĩn. macuilmatl // auh ý
+[34] oc chiquacẽ matl nicã pouiz nochã/ õpoual matly?
+[35] ueyac///— 
+[36] Auh in amiztlato achi onictlapan inotlal ý õcã
+[37] yc omotlalli tepozpitzq̓
+	[32] Auh in axcan motequiz: 
+[33] cequi itech pohuiz in Martín, macuilmatl auh in 
+[34] oc chiquacenmatl nican pohuiz nochan ompohualmatl
+[35]  ic hueyac
+[36] Auh in Amiztlahtoh, achi onictlapan in notlal,  in oncan 
+[37] ic omotlalih tepozpitzqui
+	And now, it (solar) will be divided:
+a part will pertain to Martín: five units;
+but another six units will pertain to my home here
+It (???) is forty units long.
+Concerning Amiztlahtoh, I broke off a bit of my land, 
+where for that purpose the blacksmith was settled.
+	pohuiz: to belong to
+hueyac: long
+onictlapan  - ->  tlapan: to break, split
+inotlal -> otlalli: slice of something
+	18
+	[37] çan iuh qpixtiyez at nan
+[38] matl yc patlauac ça quito catiyez nepa yahtiyez
+[39] yeh tlah ma/ynico qnacazti ycal ça niuh tlamaleuhti
+[40] yez ytech ahcitiuh min itepaco ohtetliyqto catiyez//
+	[37] zan iuh quipixtiyez
+at nammatl 
+[38] ic patlahuac
+zan quitocatiyez nepa yahtiyez
+[39]  yeh tlahmah inic oquinacaztih ical zan iuh tlamelauhtiyez 
+[40] itech ahcitiuh Martin itepanco ohtentli quitocatiyez
+	and now it is to be divided; five maitl of it will belong to Martin, and the other 6 maitl will belong to my household here; it is 40 maitl long perhaps four units in width, Amiztlato, on which a blacksmith settled; he is to keep it as it has been 
+	   * zan iuh:  just\
+   * toca: plant / to follow
+   * yahtiyez: will be going there
+   * tlahmat: someone who knows something
+   * melahua: enderezarse
+   * melahuac:: true
+   * oquinacazte: cornering
+   * ahcitiuh: winds up doing something or arriving
+   * 	19
+	[41] Auh inteixuiuh tepiltzĩ yn iuh otechmotlacamachi
+[42] tiyaya tiua niccauh. Ju ynmenez çaniuh yezque
+[43] ynic qntlaca ca matizqye in yhua Baptista
+[44] tlilhuahuaq ipatlatoz yn/ a noye//ça noyeh tlatzalaca tiyez/noyez
+	[41] Auh in teixhuiuh tepiltzin, in iuh otechmotlacamachitiaya
+[42] tohuan niccauh Juan Ximenez….zan iuh yezqueh 
+[43] inic quintlacamatizqueh in Diego ihuan Bautista.
+[44] Tilhuahuaqueh ipa tlatoz in  noye zan noye tlatzalanca tiyez noyez
+	And regarding the teixhuiuh and the tepiltzin,
+                the way that they were obeying me along with my younger brother, JJ,        
+                they will be just the same way, such that they will obey D along with B
+	   * tlacamati: to obey
+	20
+	[43]ocoti
+[01]tlā cate/ yuã tlilhuacā / chiyauhtēco / cõtla/ amaxac/ yuā
+[02]panotlā ça q[ue]zq[ui] calli/ yeq[ui] tlayacatli? o moteneuh
+[03]Auh in calpolli ythualco/ ī calli ī necuitlailyez
+[04]q[ui] in di?: amiztlahto/ y~ā baptista
+	Ocotitlan cateh i-huan Tlilhuacan Chiyauhtenco Contlan Amaxac ihuan Panotlan. 
+Za quezqui  calli, izqui tlayacatl in omoteneuh
+Auh in Ø-calpolli i-ithualco in Ø-calli Ø-in-necuitlahuil yezqui in Ø-Diego Amiztlahto ihuan Ø-Baptista
+
+
+	[The tepilhuan and teixhuihuan] are in Ocotitlan, and Tlilhuacan, Chiyauhtenco, Contlan, Amaxac, and Pantotlan
+{In} as many of the subdivisions which were mentioned, [there are] only a few buildings.
+And the house(s) in the patio of the lordly complex will be the responsibility of D and B.
+
+
+	   * cateh: to be (past tense)
+   * tlihuahcan: tlili: soot, -huah => preteretive agentive
+   * tenehua: mention
+   * tlayactl: barrio
+   * calpolli: subdivision of altepetl
+   * ithualco: in the courtyard
+   * yezqui: estar / to be - but what tense ? (future?)
+	
+
+  
+
+
+
+Another dictionary: molina
+
+
+
+
+
+
+
+
+
+
+
+
+#2025John
+..University of Utah, fall `25 semester (Nahuatl Clasico) 
+
+
+Links        
+Undergraduates 3910: https://continue.utah.edu/contracts/NAHTL/1258
+Graduates 6910: https://continue.utah.edu/contracts/nahtl1/1258
+
+
+
+
+01 - Chontalcoatlan
+02 - Coloquios
+03 -  Codice Florentino Ch 11
+04 - Proverbs
+
+
+Notlazohhuampoyohuan,
+        Our Older Nahuatl course begins this next Tuesday, August 19. The time is 10:00am to 12:00pm Mountain Time.
+
+
+   * Zoom link: https://us02web.zoom.us/j/85728209700
+   * Google folder for our shared work: https://drive.google.com/drive/folders/1I3AftFGmeJsv6HLFI41rLU0KADiOFRm9?usp=sharing
+   * Google resource folder: https://drive.google.com/drive/folders/1Wsobf3A6IllPCNhPP-OECpvxFGx-5L_D?usp=sharing
+        Let me know if you have problems with access.
+Both the Monday and Tuesday groups will begin with the same document: 01 Chontalcoapan 1675. We began working 
+on this document during the summer, and this semester we will begin where the summer work left off. So go far down the page 
+to line set [15] and you will begin to see your assignments. 
+        Send me your proposals for working with subsequent documents.
+        I’ll send the registration links in a separate mail.
+        I look forward to seeing you and working with you again this year!
+Un abrazo,
+John
+
+
+01 - #Chontalcoatlan
+https://docs.google.com/document/d/1sEY84LRxLty1BGldF3tFiwgC3VXAYyHV6ZwbxXDD4-o/edit?tab=t.0
+https://drive.google.com/file/d/13FhNLdjai20l-nzqKAIOmAR5vbsQt4Ia/view?usp=sharing
+
+
+
+
+
+
+01        [E]n oc[h]o de junio presentaron la demanda los cuatro conte-
+02        nidos y rremitola al S^or [señor] Alcalde mayor con los presos me die-
+03        ron los cuatro demandantes
+04        este petitorio
+	
+
+	On the eighth of junio, the four herein presented the demand and I remit it to the lord alcalde mayor with the prisoners; the four plaintiffs gave me this petition.
+	05 Mahustic tlatohuanie S^or [señor] teniente ynic tixiptlatzin s^or
+06 alde manyor yca yloasohuelitzin omizmixquechilitzino
+07 yni tiJusticia
+
+
+	Mahuiztic tlatoanié señor teniente inic tixxiptlatzin señor alcalde mayor 
+ica itlazohhuelitzin omitzmixquechilihtzinoh inic tiJusticia
+
+
+	Oh, honored tlatoani, lord, lieutenant, as the representative/delegate of the señor alcalde mayor, 
+        With/by means of his precious authority, he appointed you as judge
+	07  ca nican mixpantzinco tineci tehuan-
+08  tin timopilhuantzitzin do nicolas de Santiago Nicolas 
+09  frăn Martin Lasaro titlaytlani Mixpantzinco ynic ti
+10 Justicia 
+
+
+	ca nican mixpantzinco tinecih tehhuantin timopilhuantzitzin don Nicolas de Santiago Nicolas Francisco Martin Lazaro titlaihtlanih mixpantzinco inic tijusticia
+	here before you we appear, the lords Don Nicholas de Santiago, Nicolas Francisco, Martin Lazaro we ask something of you the judge
+
+
+	10        tiquitoa yn axcan ca ye huåntl quixtlahuaz 
+11        Joan de Santiago yhuan po Joseph ynto mola huanoti
+12        quin polo que y pan semana miercolez de ramos 
+	Tiquihtoah in axcan
+        ca         yehuatl quisxtlahuaz Juan de Santiago ihuan Pedro Joseph 
+in         tomolahuan otiquinpolohqueh ipan semana miercolez de ramos.
+
+
+	We say here, 
+        that he will pay it to Juan de Santiago and Joseph
+our mules which we lost on Wednesday of the week of Palm Sunday:
+
+
+	13        ce mola chichiltic yhuan ce mola tliltic yhuan ce yehua 
+14        castanya yhua escora yhuan ce macho a la san tosta-
+15        do sanipan se yohualli mochi opoliuhque mochitin
+
+
+	          ce molah chichiltic ihuan
+ce molah tliltic ihuan        
+ce yeguah castanyah oscurah ihua
+ce machoh alazan tostado 
+Zan ipan ce yohualli 
+opoliuhqueh mochtin.
+	A red-colored mule and a black-colored mule and a dark-chestnut-colored mare and a male mule dark reddish-brown [in color].
+
+
+Just on one night, they all disappeared.
+	16. Ahu ipanpa ynô yuh tiquitoa ca ye mixpantzinco 
+17. Onecic yntlen melahualistli yn quenami 
+18. Yehuatl oquitomilito ymola Franco de la Cruz y-
+19. Quiyahuac
+
+
+	Auh ipampa inon,  iuh tiquihtoah: 
+ca ye mixpantzinco onecic        
+in tlen melahualiztli
+in quenamih yehhuatl oquitomilitoh imolah Francisco de la Cruz iquiyahuac
+	Therefore/and because of that, we say: 
+It has now become apparent to you/in your presence, 
+that which (is) the truth,
+the way in which he [Santiago] went to untie Francisco de la Cruz’ mule at the entrance of his house. 
+
+
+	19 ca amo monequi testigo ca cemihcac
+20 yehuantin tiquimamaltia ynic quixtlahuas-
+21 que yhuan yniquiac opoliuhque tomolahuă
+	ca ahmo monequi testigoh 
+ca cemihcac yehhuantin tiquimmamaltiah. 
+inic quixtlahuazqueh.
+Ihuan inic quiyahuac [OR: in iquiyahuac] opoliuhqueh tomolahhuan
+
+
+	A testigo [witness] is not needed. We always load them up, so/for this reason they will pay for it.
+
+
+Additionally, regarding the mules that disappeared from his/the doorstep. 
+
+
+	22. ypan ynon miercoles yehuatzinco san tequitl otla-
+23. chipahuac aya moquisas nequi tonatiuh [20250826] oquitaque
+24. yehuatl po Joseph tlecotiuh ypan tlamimilolli
+
+
+	Ipan inon miércoles         yehuatzinco 
+zan tequitl otlachipahuac
+ayamo quizaznequi tonatiuh 
+oquittaqueh yehhuatl Pedro Joseph tlecotiuh ipan tlamimilolli
+
+
+	On that Wednesday morning it happened like this: [the day] was dawning, the sun will need to emerge [so that] they saw him, Pedro Joseph, go up some hillock/small slope
+
+
+	24 Pesoapan
+25 ce cihuatl oconanato atl onca[n] iztacapan huei
+26 crus iuhquin in tlacpac yehuatl oquitac yhuan
+27 yehuatl Fran[cis]co de la Cruz oquitac icuac ye yauhqui 
+28 n temos boyes 
+	Pesoapan ce cihuatl oconanato atl,
+oncan Iztacapan huei cruz iuhquin in tlacpac 
+yehhuatl [Pedro Jose] oquittac ihuan yehhuatl Francisco de la Cruz
+oquittac ihcuac ye yauh quintemoz bueyes
+	‘A woman went thither to Pesoapan to get water’
+there in Iztacapan up there at the big cross 
+him [Pedro Joseph] she saw, along with him, Francisco de la Cruz’
+she saw him when he was at that time going to search for the oxen 
+	28 ahu in iquac ohualla ye tleco cac yecoc
+29. ychan niman oqui ahu Sebastian de Sntiago [can peca /campaca?]
+30. momola ye opoliuhque molah in neztica [ra z/q / yaz] [tro/mo] caca
+31. loapan
+	auh in ihcuac ohuallah,         ye tlehcoca oyehcoc ichan
+Niman oquilhuih Sebastian de Santiago, 
+“¿Campa cah momolah? 
+“Ye opoliuhqueh molahtin. Nezticah rastroh Cacaloapan.”
+
+
+	When [s]he was coming,  he approached
+his house here [  ] Sebastian de Santiago
+his mule already disappeared
+the mules were seen/appeared in [   ]  Cacaloapan
+	[31] ycoyaque nitlatepotztocayate luicane ca 
+[32] ballo ynon otechmacac D Franco Tzazcualpa n
+[33] naxcany(e) oneci[c] caballo ypan sabdo pisperas
+[34] espirito santo
+	Ic oyaqueh nitlatepotztocaya          te luican / lusian/ telusiano/ teluicano caballo
+inon otechmacac Don Francisco Tzazacualpan 
+in axcan ye onecic caballoh 
+ipan Sabado visperas Espiritu santo [option] yehuatzinco 
+oc canah totequimilpan Atenco
+	
+
+	[34] Yehuatzinco ocana totequi milpan 
+[01] atenco ahu in yehuatl ᴼJan de Santiaᴼg [ᴼqiuto?]
+[02] ca [te]teopan y [g/c]uac tlachihuahuaco y pa[n]
+[03] n ahu biernes opoliuh ynin nocaballo  
+	
+
+	
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+[17 Marlis] folio 5r, line 19, beginning with “ca amo”, to line 21
+  
+
+
+
+19 ca amo monequi testigo [20250819] ca cemihcac
+20 yehuantin tiquimamaltia ynic quixtlahuas-
+21 que yhuan yniquiac opoliuhque tomolahuac
+
+
+19 no se tiene testigo ca 
+
+
+tlahtlaniliztli:
+   * quemman quipiya “quin” zo “qui”?
+   * quin -> > vo> > vocal + 
+   * mamaltia: : carry on back
+   * quipiya ce objeto -> quenque?
+   * cemihcac: always, eternally
+   * inic: by the means of
+   * auh in: regarding
+
+
+grammar
+niquitta in cihuatl -> I saw the woman
+in cihuatl niquittac ->  -> the woman that I saw
+
+
+
+
+
+
+
+
+[18 Kendra] folio 5r, line 22 to line 24, ending with “tlamimilolli”
+  
+
+
+
+Diplomatic
+22. ypan ynon miercoles yehuatzinco santequitl otla-
+23. chipahuacaya moquisas nequi tonatiuh oquitaque
+24. yehuatl po Joseph tlecotiuh ypan tlamimilolli
+
+
+yehua -> sometime ago
+
+
+san tequitl otlachipahuac ayamo qui
+
+
+“o” ->
+   * tlen pano: indicador de tlen pano
+   * tlen panoc: antecessor o
+
+
+tlachipahua: cleanse, amanecer
+   * chipahua -> amanecer
+
+
+xicitta in transitive zo intransitive tlachihualiztli tlatohpamitl - axcuamachiliqui
+
+
+CONCEPTUAL
+intransitive (mimil-ihui) [verbers: ihui,-ahui] > transitive (mimiloa)
+Jorge Arredondo
+Nadia Marin Guadarrama
+Kendra Brewer
+Ilianna Vazquez
+Aysha Pollnitz
+
+
+[19 Aysha] folio 5r, line 24, beginning with “pesoapã”, to line 28, ending with “boyes”
+  
+
+
+
+diplomatic
+24 peso apa^
+25 ce cihuatl oco nanatoatl onca iztacapan huei
+26 crus iuhqui nintlacpac yehuatl q[ui]quitac y huan
+27 yehuatl  Fran[cis]co de la Crus [qui]quitac y quac yeyauhqui 
+28 n temos boyes
+
+
+
+
+
+
+[20 Wilbert] folio 5r, line 28, beginning with “ahu”, to line 31, ending with “loapan”
+
+
+
+
+
+
+  
+
+
+
+
+
+Diplomatic
+	Standardized
+	
+
+	38. ahu in iquac ohualla ye tlaco [cac ye coc]
+	auh in icuac, ohualla ye tlaco ca ye [ ] 
+	
+
+	39. ychan niman oqui ahu Sebastian de Sntiago [can peca]
+	ichan niman oquihui Sebastian de Santiago [  ]
+	
+
+	40. momola ye opoliuhque molah in neztica [ra z/q tro/mo] caca
+	momola ye opoliuhque molah 
+in neztica  [   ]
+	
+
+	loapan
+	cacaloapan
+	
+
+	
+
+
+
+Diplomatic:
+38. ahu in iquac ohualla ye tlaco [cac ye coc]
+39. ychan niman oqui ahu Sebastian de Sntiago [can peca
+40. momola ye opoliuhque molah in neztica [ra z/q tro/mo] caca
+41. loapan
+
+
+tlehcoca -> past perfect -> habia subido
+
+
+
+
+Standardized
+auh in icuac, ohualla ye tlaco ca ye [ ]
+ichan niman oquihui[ ] Sebastian de Santiago [  ]
+momola ye opoliuhque 
+molah in neztica  [   ] Cacaloapan
+
+
+Translation:
+Then, he approached
+his house here [  ] Sebastian de Santiago
+his mule already disappeared
+the mules were seen in [   ]  Cacaloapan  
+
+
+neztica
+neci -> nez (combining form) -> nez + ti (ligature) + cah (auxiliary verb)
+“ parece estar
+
+
+“rastroh -> relational word concept -> need to understand better
+there are NO adjetives in Nahuatl
+
+
+Notes:
+   * Auh- new statement; but, well
+   * in ihcuac: then, at at that time, when
+   * ohualla: came, approached 
+   * hualla: to come, to approach
+   * ye: already
+   * tlaco: middle
+   * ichan: i +chan
+   * i > 3rd person singu singular possessor
+   * chan[tli] -> home
+   * neztica: 
+   * preterite neci: to appear, to reveal oneself 
+   * Cacaloapan: site in Puebla, Cacaloapan 
+   * ilhuia 
+
+
+
+
+[21 Veronica] folio 5r, line 31, beginning with “yc”, to line 34, ending with “santo”
+
+
+[31] ycoyaque nitlatepotztocayate luicane ca 
+[32] ballo ynon otechmacac D Franco Tzazcualpa n
+[33] naxcany(e) oneci[c] caballo ypan sabdo pisperas
+[34] espirito santo
+
+
+
+
+tlachichihua - decorating
+
+
+[23 Nadia] folio 5v, lines 04 to 06
+
+
+Diplomatic
+
+
+[04]Ahu in axca yehuatl ynon mixpantzinco tiqui
+[05]tohua yn tlen melahuac yhuan nehuatl 
+[06]gaspar Joan onicpolo ce nomacho coyotl
+
+
+Yehuatl inon -> 
+
+
+[24 Jorge] folio 5v, lines 07 to 11
+  
+
+
+
+Mochi moxtlahuasca mixpantzinco nino ce y nictinechmopalehuiliz yhuan canican titlatiah tofirma ic titlaneltilia
+
+
+Mochi moxtlahuasca mixpantzinco nino ce inic tinechmopalehuiliz ihuan ca nican titlatiah tofirma ic titlaneltilia Nicolas de Santiago, Nicolas Francisco, Martin Lazaro, Gaspar Juarez
+
+
+
+
+Neltilia: verificar, certificar
+   * Tlaneltilia: processo de verificar
+
+
+[25 Chase] folio 7r, line 01 to 03, ending with “paptista”
+1. Axcan Lones yc 3 de Junio de 1678 anos tlaco mahuiztic
+2. Que pipiltine amo tlaco ye ni nuticate 
+
+
+  
+
+
+
+conceptual
+Tlazomahuizticque
+   * Tlazo-: dear, precious
+   * Mahuiz-: honored
+   * Mahuiztic: amazing, admirable, good, fine, marvelous, splendid
+   * mahui ‘to be afraid’ > mahui-z-tli ‘fear/honor’ > mahuiz-ti (vr) ‘to become honored’
+   * > mahuizti-c (class 1 pret) 1. ‘sb became honored’ 2. pret agentive noun (adj/adv) ‘honored, honorably’
+   * mahuiztic (adv) // mahuiztica  (adv)
+ 
+-CA -> helps put the verb as ADVERB
+
+
+pipiltine -> All Lords (check out NE)
+   * evocative or vocative 
+
+
+  
+
+  
+
+Source: from here
+
+
+conceptual
+preterite agentive
+
+
+  
+
+from here
+
+
+NON-PRES SUFFIX [ca-que-qui-c-Ø]
+pret: niquittac, tiquittaqueh
+preterite agentive comb form: teopix-ca-
+future: ti-cholo-z-queh,  ni-ya-z-qui
+past perfect: ni-qu-ihtoh-ca ‘I had said it’ 
+command: xi-mo-quetza-can ‘stand up ya’ll’
+conditional: ni-no-tlalo-zquia ‘I would run’
+
+
+reverential of verb “ to be”
+   * singular: mo-yetz-ti-cah
+   * plural: mo-yetz-ti-cateh
+
+
+way to make a verb reverential
+   * Mo- lia
+MORE reverential: add “-tzinoh” 
+
+
+am-mo-tlazoh-yetz-tzinoh-ti-cateh
+
+
+[26 Rebecca M] folio 7r, line 03, beginning with “huel”, to line 05
+
+
+03… huel [jpt] quichica [come]
+04 choro tlatlauhilia tehuacti tamoc no hue yolcatzitzi-
+05 hua ma tto dios amo tlayico mo yeh ino lie v misa 
+
+
+
+
+  
+
+
+
+huel 
+
+
+ixhquichca: everything up to this point
+tlatlauhtia -> mandar saludar -> same word to petition
+
+
+how do you say above in huasteca
+t-amech-on-to-tlatlauhti-lih-ti-huallah-t-o-queh
+t-amech-on-to-tlatlauhti-lih-[ti-hual]-[t-o-queh] 
+
+
+we have come to implore you
+
+
+Moyetztzinohtiye
+   * -tzinoa -> another way to add to the reverential
+Cemihcac -> perpetually
+  
+
+   * Aztec C 
+
+
+[27 Ilianna] folio 7r, line 06 to line 07, ending with “mola”
+Transcription
+6 auh nictamechototlanauhuilia ytechcopa ni
+7 J[o] pseph yeo quimocuilia ome mola
+
+
+  
+
+
+
+Itechcopa - about
+
+
+Demonstratives in huei nahuatl
+   1. Proximate: this
+   1. In. Always appares immediately after noun it modifies; tlacatl in
+   2. Inin.  pronoun, appears BEFORE
+   3. MODERN
+   1. Inin > nin
+   2. Ihqui inin > iuhquinin
+   3. inin
+   2. Distant: that
+   1. On. appears following noun it modifies. Tlacatl on “that person”
+   2. Inon. Pronoun, appears BEFORE
+
+
+[28 Andrea] folio 7r, line 07, beginning with “opa”, to line 09, ending with “satiago”
+  
+
+07. Opa oqui-
+08. cahuato J Sa Juo pabutista ca otal co hualta se mola co-
+09. lorato se tlilti pyotino opa quipiya Juan de Santiago 
+
+
+[29 Marlis] folio 7r, line 09, beginning with “auh”, to line 11, ending with “amanalco”
+
+
+Transcription
+9. Auh
+10. Ni Juan Pelipe oc nosemola oquimacac oquihual
+11. huicac nimola onpa mopiya amamalco 
+
+
+  
+
+
+
+Oquilhualhuicac 
+Huica: llevar
+
+
+[30 Kendra] folio 7r, line 11, beginning with “nehuatl”, to line 13, ending with “satiago”
+  
+
+
+
+Nahuatl traditional order:
+   *  Verb + subject + object
+
+
+Transcription:
+L11: nehuatl Juo
+L12: pelipe onechmacac mola yohualtica ypa matlachui(?)
+L13: ot(?)a Juo de Satiago 
+
+
+[31 Aysha] folio 7r, line 13, beginning with “ca”, to line 16
+  
+
+Transcription:
+Ca ye melahuac tixpa[n] quimocuitia nica[n] telnipiloya[n] 
+For he confesses it truly in your presence here in the jail
+
+
+toconellila axcan notilla ceciloque[h]
+
+
+Cuitia -> to acknowledge -> to confess
+Ilpi -> to be tied up
+    Ilpia -> to tie something up
+   Teilpiloyan -> jail
+Te+ilpi+ lo (non active suffix -> takes original verb and make its passive OR can take any verb and make it impersonal) + -yan (time or place in which an action takes place)
+
+
+
+
+—--------------------
+YANCUIC TLAPOHUALIZTLI - 02 - #Coloquios
+
+
+   * Shared Drive
+   * Shared Work
+   * Paleography
+   * reproduccion facsimiliar
+
+
+
+
+Tlahtopamitl 686- 691
+  
+
+Diplomatic
+683 Vnca mjtoa inquejn tlananqujlique 
+684 jn tetecuti in tlatoque
+685 Injquac otlan ontzonqujz
+686 in jntlatoltzin jmatlactin omome Padreme,
+687 njman ce iehoa in tetecytin tlatoque
+688 omoquetz, qujmotlapalhuj in teupixquq
+689 auh achitzin centetlj ontetlj
+690 ic oqjcuep in jmjhiiotzin in jntlatoltzin
+691 quito.
+
+
+Standardized
+Onca mihtoa [in quenne tlananquilhqueh
+in tetecuti in tlatoqueh
+inicuac ohtlan ontzonquiz
+in intlahtoltzin imatlactin omomeh Padremeh,
+niman ce yehoa in [tetecyetin] tlatoqueh
+omoquetzm, quimotlapalhui in teopixquequeh
+auh achitzin [centetl] [ontetl] 
+ic oquixcuepa in imihiiotzin in intlahtoltzin
+quiihtoa.
+
+
+Translation
+
+
+Notes:
+
+
+
+
+
+
+
+
+Tlahtopamitl 692- 699
+  
+
+
+
+Tlahtopamitl 700- 706
+  
+
+
+
+
+
+
+
+Tlahtopamimeh 707-715
+  
+
+
+
+Tlahtopamimeh 716-719
+  
+
+
+
+
+
+1
+	Totecujyoane, tlatoquee, tlaotitlacae,
+oanqujmihiyouiltique, 
+ca otlaltitech amacitico,
+	
+
+	
+
+	2
+	ca njcan amitzinco, amocpactzinco, 
+titlachia in timacevalti 
+ca oamechmaxitilico yn tlacatl totecujo, 
+ca oancomopachiluico 
+in amatzin, amotepetzin.
+	
+
+	
+
+	3
+	¿Canjn, quenamjcan,
+in oanvalmouicaque,
+in totecuaca2 in teteu incha?
+Ca mixtitlan, aiauhtitlan,
+teuatl itic in oammoquixtico. 
+	
+
+	
+
+	
+
+	Ca amech mixtia amechmonacaztia 
+amechmotentia in tloque in nauaque. 
+Ca njcan iuhqujmma tictlacaitta, 
+njcan tictlacanotza 
+yn jpalnemoanj,
+in ioalli in ehecatl, 
+	
+
+	
+
+	
+
+	ca ami (fol. 35 v.) xiptlava, amjpatilloa. 
+Ca oticcujque, oticanque, 
+yn jhijo, in jtlatol, in totecujo, 
+in tloque navaque,
+in oanquivalmotquilitiaque,
+yn jamux, yn jtlacujlol,
+in ilhuicac tlatolli, in teotlatolli
+ 
+	
+
+	
+
+	
+
+	
+
+in cemanavac, yn tlaltpc tlatoanj 
+in topampa oamechalmjvali 
+ca njcan ticmauj9oa, 
+ca oanqujvalmotqujlitiaque, 
+	
+
+	
+
+	
+
+	yn jamux, yn jtlacujlol, 
+in ilhuicac tlatolli, in teotlatolli 
+Auh in axcan, tlein, quenamj
+ca tlehuatl in tiqujtozque
+in tiqueyazque aamonacazpantzinco
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+
+
+[01 Wilbert] page 146, lines 870-874
+
+
+  
+
+
+
+Standardized
+Onca mihtoa in tlein ic tlana[n]quilia
+inic tlacuepqueh tlamacazqueh.
+
+
+totecuihyoane, tlahtohquehe, tlahzotitlacae,
+oanquimihiyohuiltiqueh,
+ca otlaltitech amacitico.
+
+
+Translation
+when there is a reponse, there was saying (they spoke)
+their return was given.
+
+
+Oh our lords, rulers, dear ones,
+You have suffered, 
+To be at the shores of this land
+
+
+Notes
+   * mihtoa -> m[o] + ihtoa
+   * ihtoa: hablar
+   * tlananquilia: an answer, a response
+   * nanquilia: to respond, to answer
+   * cuepqueh (3rd person plural)
+   * cuepa: to turn, return
+   * tlamacazqueh (3rd person plural)
+   * maca: dar
+   * to+tecui[hyo]+ane (vocative)
+   * tecuiyo - lord
+   * totecuihyo (our lord, with glottal stop)
+   * tlahtoh[cauh]+queh
+   * tlahtohqueh (plural, possessed) 
+   * tlahtohcauh - ruler
+   * tlazohti+tlaca[tl]+e
+   * tlazohtla - love oneself
+   * tlazohti: something rare, precious, scarce
+   * tlacatl - persona, homb, hombre
+   * o+an+qui+m+ihiyohuilti[a]+queh (2nd person, plural, past)
+   * ihiyohuia: endure hardship
+   * ihiyohuiltia -> [causativo]
+   * ihiyotl:: breath, respiration, one's life
+   * huia: “verber”, verbalizing suffix
+   * -oa: verbalizing suffix (to apply something)
+   * only when noun attached to is a consonant
+   * o+tlaltichech ( quenque “o”? Axcanah tlachihualiztli)
+   * tlaltitech: on the ground, to the ground
+   * amac+iti+co
+   * amac: at edge of water
+
+
+“o”  - proclitic, different than a pre-fix, standalone particle
+
+
+CONCEPT
+combining form of words are in preteritive agentive
+
+
+cuauh[tli]+ temo[a] + cutezoma
+
+
+-------
+diplomatic
+ca njcan amitzinco, amocpactzinco, 
+titlachia in timacevalti 
+ca oamechmaxitilico yn tlacatl totecujo, 
+ca oancomopachiluico 
+in amatzin, amotepetzin.
+	
+
+standard
+ca nican amitzinco, amoxpactzinco,
+titlachiyah in timacehualtin,
+ca oanmechahxitilico in tlacatl totecuiyoh,
+ca oanmopachilhuicoh,
+in amantzin, amotepetzin.
+
+
+translation
+here you are, come before you, 
+when us macehualmeh, we waited,
+you came to us, our lord of the people,
+you are soaked,
+when in our cities (disfrazismo). (our lakes, our , our mountains)
+
+
+
+
+Notes:
+
+
+Amitzinco,                 am(o)-                īx-                 -tzinco
+Amocpatzinco,                 amo-                 (i)cpa-                 -tzinco
+
+
+                        am-ix-co
+                        amo-cpa-c
+                        
+-(i)cpa-c ‘at the summit of’ ‘at the top of’
+
+
+
+
+o-Ø-amech-m(o)-ahxi-ti[a]-li[a]-co-??? 
+        > o-Ø-amech-ahxi-ti[a]-co        ahci ‘arrive’ > ahxitia ‘to cause sb to arrive’ ‘to send sb’
+
+
+causative of ahci 
+
+
+
+
+   * o come to, to recall something, to remind something 
+   * totecuiyoh: our lord
+   * oancomopachilhuico: o + an + co + mo + pachilhui[a] + co
+   * apachilhuia > apachoa: to inundate something, to soak something
+
+
+Oanconmopachilhuicoh, 
+o-        an-         c-         on-         mo-         pach        -ilhui        -co        -h 
+
+
+o-an-c-on-pacho-co-h ‘ya’ll have come here in order to start ruling over…
+
+
+pachoa ‘to press on sth, to squash sth’ > ‘to rule over..’
+pachoa > pachilhuia ‘applicative/benefactive’   
+        -[l]huia, ‘the applicative form for -oa verbs’
+pachilhuia to press something down on someone
+ 
+   * amantzin
+   * amantli: place where water collects, laguna
+
+
+
+
+–-----
+
+
+paleography
+¿Canjn, quenamjcan,
+in oanvalmouicaque,
+in totecuaca in teteu incha?
+Ca mixtitlan, aiauhtitlan,
+teuatl itic in oammoquixtico. 
+
+
+standardized
+Canin, quenamican,
+in oanhualmohuicaqueh,
+in totechuahcan, in teteoh inchan?
+Ca mixtitlan, ayauhtitlan,
+teoatl ihtic in oammoquixticoh.
+
+
+Translation
+Where, in which way,
+Have you all come
+From the place of our lords, from the house of dieties?
+In the place of cloud and fog,
+Within the ocean you came out.
+
+
+
+
+NOTES:
+   * Quenamican
+
+
+   * Canin -> it is a relational word, so this means “to where”, “from where”, etc
+   * Quipiya miac cuamachiliz
+   * quenmaniyan > quemmaniyan: sometimes, at times, someday, algunas veces
+   * quenamih: how, in what manner?
+   * In quenamih - the way in which
+   * Combining form of a preteritive agentive -ca
+   * Relational word -n
+   * Quenamihcan
+   * Oanhualmohuicaqueh
+   * O+an+hual+mohuica+queh
+   * Mohuica -> llevarte a ti mismo > ir - forma reverencial
+   * Hual -> direcciona to come
+   * To come: reverential -> hualmohuica or mohualhuica
+   * Toteuchuacan
+   * Teuctli -> lord (not human but dieties)
+   * [kw] -> at end of syllable does not appear in spanish and it is NOT [cu] as in Spanish
+   * Tecutli -> teuctli
+   * Teuc-huah (pret agentive of ownership) - teuc-huah (owner of lords)
+   * ~mich-huah-ca-n
+   * Teuchuacan
+   * Tat-eh -”owner of forms”
+   * to-teuc-can ‘our place of lords’ (all below preterite agentives)
+   * -huacan        > -huah-ca-n
+   * -ecan                > -eh-ca-n
+   * -yocan                > -yoh-ca-n
+   * Teotihuacan
+   * Teo[tl]+ti (to have verber)+hua + can 
+   * Teoti -> interpreted as “to care”
+   * Hua - non-active suffix/impersonalusar
+   * Can
+   * Mixtitlan
+   * Mixti - nubes
+   * Ayauhtitlan
+   * Ayauh- fog
+   * Mixtitlan, ayauhtitlan -> disfrazismo > in Sahagun, uknown place among clouds & fog
+   * https://link.springer.com/article/10.1007/s41603-025-00306-8#Fn5
+   * https://florentinecodex.getty.edu/book/6/folio/202r
+   * https://florentinecodex.getty.edu/book/12/folio/25v  
+   * Another couplet that could shed light on the reading of the Guadalupan image is “Mixtitlan, Ayauhtitlan (In the clouds, in the mist).” This saying was said of the highly esteemed, the very great; of those never before seen, of those never before known, nor anywhere seen in times of yore (Bernardino et al. 1975, bk. VI, ch. 22, 122). For the Nahuas, coming from among clouds and mists meant coming from a place unknown and to some extent sacred; this was placed in the lips of the Nahua priests when they described the first Franciscan missionaries in the Coloquios y doctrina (Bernardino de Sahagún and Miguel León-Portilla 1986).
+   * Note
+   * “Ca” - axhueliz tzinpehualiztli in tlahtlaniliztli
+   *  Teoatl -> ocean
+
+
+—--
+
+
+Ca amech mixtia amechmonacaztia 
+amechmotentia in tloque in nauaque. 
+Ca njcan iuhqujmma tictlacaitta, 
+njcan tictlacanotza 
+yn jpalnemoanj, 
+In ioalli in ehecatl
+	
+
+Standardized translation
+Ca amechmixtia amechmonacaztia
+Amechmotentia, in tloqueh in nahuaqueh.
+Ca nican iuhqui mah tictlacaittah,
+Nican tictlacanotzah,
+In ipalnemohuani,
+In yohualli, in ehecatl
+
+
+Translation
+Uds son los ojos, oidos y labios, de in tloqueh in nahuaqueh
+Aqui de esa manera los vemos hombres,
+Aqui nos llaman,
+El ipalnemohuani,
+La noche y el viento.
+
+
+
+
+Ø-        amech-        mo-                ten                -ti2                -a
+   * Ti -> causar que alguien tenga, proporcionar algo a alguien
+
+
+Notes:
+   * ixtia : observar
+   * Nacaztli: ear
+   * Nacaztia: hear?
+   * Monacaztia: se escuchar?
+   * Tentia:  Interfere, sharpen, entrometerse
+   * Tloqueh (evocativo - eh)
+   * -tloc: adjacent, close to
+   * Nahuaqueh
+   * -nahuac: synonim to -tloc
+   * Iuhqui mah        
+   * “As, like”
+   * Tictlacaittah
+   * Ti+c+tlaca(tl)+itta+h
+   * Nos ves a los hombres
+   * Tictlacanotzah
+   * Ti+c+tlaca[tl]+notza
+   * Ipalnemohuani:
+   * I pal > palehuia
+   * Nemohua> non active form of to live
+   * in Yohualli in ehecatl  > disfrazismo
+
+
+ca ami (fol. 35 v.) xiptlava, amjpatilloa. 
+Ca oticcujque, oticanque, 
+yn jhijo, in jtlatol, in totecujo, 
+in tloque navaque,
+in oanquivalmotquilitiaque, 
+	
+
+Standardized
+Ca amixiptlahuah, amipatilloah,
+Ca oticcuihqueh, oticanqueh,
+In iihiyo, in itlahtol, in totecuyo,
+In tloqueh, in nahuaqueh
+in oanquihualmotquillitiaqueh,
+
+
+Translation:
+They have flayed you, they have misdirected you,
+Were were taken, we were seized,
+His breath, his words of our lord,
+In tloqueh in nahuaqueh,
+They have carried us. 
+
+
+Notes:
+   * Amixiptlahuah > am[i] + ixip / ix + iptlahua ?
+   *  -xip: flayed, shaving
+   * Tlahuana: get drunk
+   * Amipatilloah
+   * Patililia > patilia > to change, to misdirect
+   * oticcuihqueh> o+ti+c+cui+queh
+   * Cui: agarrar
+   * Oticanqueh > o+ti+c+an+queh
+   * an(a): to take hold, prender, to seize something
+   * ihiyo: breath
+   * Totecuiyo: our lord
+   * Oanquihualmotiquiilltiyaqueh > o+an+qui+hual+mo+ti
+   * Itqui -> carry something
+
+
+o=        an-        qui-        hual-        mo-        (i)tqui        -lih        -ti-        yah        -queh
+mo-        +        -li(a)                                = REV
+
+
+
+
+
+
+—------
+
+
+Paleography
+in cemanavac, yn tlaltpc tlatoanj 
+in topampa oamechalmjvali 
+ca njcan ticmaucoa, 
+ca oanqujvalmotqujlitiaque, 
+yn jamux, yn jtlacujlol,
+in ilhuicac tlatolli, in teotlatolli 
+
+
+Standardized
+In cemanahuac, in tlalticpac tlahtoani,
+in topampa oamechhualmihuali,
+ca nican ticmahuizoa,
+ca oanquihualmotquilitiaqueh,
+in iamox, in itlahcuilol,
+in ilhuicac tlatolli, in teotlatolli.
+
+
+translation
+the lords of the world, of the earth,
+because of us you were sent,
+here for you to be praised/glorified,
+for you to govern/lolord/lord over us,
+their books, their words,
+heavenly words, the word of god
+
+
+Notes
+   * cemanahuatl -> the world
+   * cem -  entirely
+   * anahuac: -nahuac: next to
+   * tlalticpac: tierra
+   * tlalli
+   * -icpac: (prep), sobre / encima, above
+   * topampa
+   * -pampa: because of, for, for the sake of
+   *  o-amech-(hual)-m(o)-ihua-li(a)-h = (he)-past marker-you all-directional coming-rev sandwich-ihua = to send someone-rev sandwich-3rd person singular preterite ending = he sent y’all
+   * 0 = he (subject)
+   * o = past 
+   * Amech = you all (direct object)
+   * (hu)al = directional, coming
+   * mo/lia = rev sandwich
+   * Ihua = to send something/someone
+   * -h = 3rd person singular preterite ending
+   * oanquihualmotquilitiaqueh =  o+an + qui+ hual + mo+itqui-lih + ti+yah+queh
+   * itquilia > itqui: to carry something, to govern people
+   * ilhuicac: heaven
+
+
+
+
+-----
+Paleography
+Auh in axcan, tlein, quenamj
+ca tlehuatl in tiqujtozque
+in tiqueyazque amonacazpantzinco
+mach titlatin
+
+
+Standardized
+Auh in axcan, tlein, quenamih
+ca tehuatl in tiquihtozqueh,
+in tiquiyazqueh tiquehuazqueh amonacazpantzinco,
+mach titlatin.
+
+
+translation
+now, what, how?
+which one is it you are saying?,
+you raiseit next to us,
+hide knowledge (?) 
+we are nothing at all
+
+
+notes:
+   * axcan: today, ahora
+   * tlein: que
+   * quenamih: how
+   * catlehhuatl: cual de ellos (molina) / which one is it (kartunnen)?
+   * NOTE: look in andrews
+   * catleh
+   * huatl
+   * ihtoa: to speak
+   * nacazpatzinco: in your ears
+   * amonacazpatzinco
+   * nacaztlan - next to, near, junto
+   * patzinco - reverential?
+   * mach titlahtin
+   * itlah:  cosa
+   * Mach: it is said that, it appears that
+   * IN andrews: 
+   * mach itlah: it is nothing at all (andrews)
+   * mach titlahtin: we are nothing at all
+   * tlatia
+   * to  burn, to hide
+
+
+--------
+ca can timacevaltotonti,
+titlalloque, ti9oquiyoque,
+tiva9oque, titoxonque
+ticocoque, titeupouhque,
+ca can5 otech tlaneuj6 in tlacatl totecujo,
+
+
+standardized
+ca zan timacehualtotontli,
+titlallohqueh, tizoquiyoqueh,
+tihuazonqueh, titoxonqueh,
+ticocoqueh, titeupouhqueh.
+Ca zan otechtlanehui in tlacatl totecuyo,
+
+
+English
+solamente somos pequegnos macehualmeh
+[nuestro cuerpo]
+sucios, 
+necesitados, necesitados
+enfermos, empobrecidos.
+
+
+
+
+
+
+notes
+   * tlalloh, usually paired with zoquitl => refers to earthly body
+   * seems to be a ddisfraszs
+   * tlalloh:         
+   * tihuazonqueh (preterit adjentive)
+   * huazon:
+   * huazomi: they are in need
+   * huazonqui: in need
+   * toxonqueh
+   * toxomi: they are in need 
+   * toxon: scrape
+   * ticocoqueh
+   * cocoa:
+   * cocotl: sore, basis for all sickness in nahuatl culture
+   * titeupouhqueh
+   * cococ teopouhqui: empobrecer, angustia, 
+   * teopohua: afligir, angustiar
+   * teoye -> (molina) mezquino
+   * tlacatl totecuiyo
+   * lord our god
+
+
+
+
+------------
+
+
+ca can5 otech tlaneuj6 in tlacatl totecujo,
+inic ipetlanacazco, ycpalnacazco
+otech motlalili,7
+Ca cententli, otentli, ic toc8cuepa
+ic toconjloctia yn jhiio, yn jtlatol 
+
+
+Standardized
+Ca zan otechtlanehui in tlacatl totecuyo,
+inic ipetlanacazco, icpalnacazco,
+otechmotlalillih,
+Ca cententli, otentli, ic toconcuepa,
+ic toconilochtia in ihhuiyo, in itlahtol
+
+
+Translation
+You just mistook us for the lord our god,
+next to his petatl, next to his icpalli,
+sat us down,
+one word, two words, 
+we quickly returned, we quickly returned,
+your breath, your word
+
+
+Notes
+   * tlanehuia:  to borrow something, pedir alquilado o prestado
+   * tlahnehuia: to mistake one thing for another
+   * nicno tlahnehuia: tomar una cosa por otra
+   * ipetlatlanacazco
+   * petlania: spakle, sprinkle, derramar algo
+   * icpalnacazco
+   * nacaz: oreja
+   * petla - 
+   * pal-
+   * pa- to die something
+   * nacazco: corner
+   * icpalli: type of chair for 2 people
+   * tlalili: 
+   * tlalilia -> tlalia > to sit
+   * otechtlalillih => they come before us?
+   * cententli
+   * centetl: single
+   * centetilia: to join together, to become one
+   * tentli: lip, mouth, edge
+   *         * cententli: one word
+      * otentli: two words
+      * ilochtia: to turn back on someone
+      * ihiyo: breath
+      * ihhuiyo
+      * feather
+
+
+
+
+
+
+-------
+
+
+Diplomatic
+in tloque, navaque
+ic iquatla ytzontla, tiquj9a,
+ic tontotlaca in atoiac, in tepexic.8
+ic tictemolia, ic tiquitlanjlia
+in j9omal, yn jqualan. 
+
+
+Standardization
+In tloqueh, in nahuahqueh,
+ic icuauhtla, itzontla, tiquiza,
+ic tontotlaca 
+in atoyac, in tepexic,
+ic tictemoliah, ic tequitlaniliah,
+in izomal, in icualan
+
+
+Translation
+The lord of the close and near,
+from the peak, the top,
+we throw ourselves at the gorge,
+we seek, we become irritated,
+his anger, his problem
+
+
+notes:
+      * tzontlan: head of the bed
+      * tztontli: head
+      * cuatla- > cuaitl; head, peak, extremity 
+      * atoyatl
+      * river, corriente de agua
+      * in atoyac, in tepexic: disfrazismo
+      * temolia: buscar algo
+      * ihtlanilia:         
+      * to make a request of something from someone
+      * zomalli: anger
+      * quizoma: irritates him
+      * mo-teuc-zoma -> (moctezuma) mo> mo-zoma -> frown
+      * cualantli: 
+
+
+maybe good to read
+  
+
+other: UNAm catalago de disfrasismos
+
+
+—-----
+
+
+Transcription
+ace taquian, ace topoliujan
+aço titlatlatziuitique
+ieh campa ne noçoc tiazque
+ca timacevalti
+tipoliujnj, timjquinj
+  
+
+
+
+Standardized
+Ahzo taquiyan, ahzo topolihuiyan,
+Ahzo titlaltlazihuitiqueh,
+Yeh campa ne ahnozo tiyazqueh,
+Ca timacehualtini,
+Tipolihuih, timiquinih
+
+
+Translation
+Perhaps we are entering, perhaps we are destroyed,
+Perhaps, you are disgusted [by us],
+where, perhaps we will go,
+we turn/are commoners,
+We are perishable, we are mortals.
+
+
+Notes:
+      * Ahzo: por ventura, perhaps
+      * ahce -> cecah “variante”  
+      * taquian > te+aqui+yan => 
+      * aqui: to enter, root of calaqui
+      * -yan: place where something is habitually done
+      * according to John, this is the central part
+      * Polihui: to perish, to disappear or to be missing or confused
+      * Intransitive verb corresponding to transitive POLOA: to ruin, destroy
+      * Titlatlatzihuitique
+      * Tlatlatzini: to thunder
+      * Tlatzihui: to be lazy, slothful, idle
+      * tlatzihuitia: make something lazy
+      * tlatzihui+tih-+queh => provoke laziness
+      * “tih” ->> ligature?
+      * via preterite agentive: “provokers of laziness”
+      * Tlatzihuilia: for something to be apathetic or disgusted
+      * Yeh: that one, aquel, already
+      * Standalone can be used as a minimal third person
+      * Standing for a whole proposition (it, what, and that) (? axcuamachiliqui)
+      * Ahnozo: or perhaps
+
+
+
+
+—------
+Transcription
+ieh mah ca timjqujcan,
+ieh mah ca tipolihujcan,
+tel ca teteu in omjcque.
+Ma motlali in amoiollotzin, amonacaiotzin,
+totecujovane
+
+
+Standardized
+Yeh mah ca timiquican,
+Yeh mah ca tipolihuican,
+Tel ca teteoh in omicqueh,
+Ma motlalia  in amoyollotzin, amonacayotzin,
+Totecuyohuane.
+
+
+Translation
+Already we are dead,
+Already we have perished,
+however the gods are dead,
+Settle in your hearts, in your flesh,
+Oh our lords.
+
+
+reference: bancroft dialogues - art of nahuatl speech
+
+
+Notes:
+      * timiquican:
+      * ti +miqui + can
+      * may we perish
+      * Tel: but, however, nonetheless
+      * Duda si haria algo, dificultad en hacerlo
+      * mah: as though it were
+      * mahca: such that not, y que no        
+      * Teteoh
+      * Motlali> mo + tlali[a]
+      * Totecuyo-huan+eh: our lords 
+      * Totecuyo: 
+      * Huan-possessive plural nominal suffix
+      * Eh-possessor suffix. the person who has that thing (not evocative?)
+
+
+—---
+Diplomatic (930-933)
+ca achitzin ic tontlaxeloa,
+in axcan achitzin ic tictlapoa,
+in jtop, injjpetlacal, in tlacatl totecujo.
+
+
+Standardized
+Ca achitzin ic tontlaxeloah,
+In axcan achitzin ic tictlapoah, In itop,
+                                 in inpletlacal, in tlacatl totecuyo.
+
+
+  
+
+
+
+Translation
+In small pieces you quickly divide,
+Today bit by bit you quickly uncover,
+ [   ]  , their woven mats, our persons’ lord.
+
+
+
+
+Notes:
+      * Achitizin: achi+tzin
+      * Achi: poco
+      * Tontlaxeloa: t[i]+on+tla+ xeloha
+      * Tlaxeloa: for a chicken to scratch
+      * Tlaxeloliztli: division, appointment, act of dividing something
+      * Xeloa: to divide, split something
+      * Axcan: today, now
+      * Tlapoa: open something, descubrir, destapar, abrir algo
+      * [itop]
+      * Ininpetlacal: 
+      * Pepetlaca: shimmer, to reflect light
+      * Petlacalli: woven wicker hamper, woven mat
+
+
+--
+
+
+
+
+
+
+
+
+03 - Florentine Codex, book 11, chapter 11, paragraph 3, folio 222
+
+
+      * Drive Link
+      * Shared Tequitl 
+      * Paleo        grafia
+      * A&D
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	06 Vitztecolli: imjtoca vitztli ite
+07 ch quiztica, io im tecolli: iuh qujn
+08 qujtoznequj vitquavitl, tecol
+09 tic, camjltic. 
+	Huitztecolli: in itoca huitztli itech
+quiztica, ihuan tecolli: iuhquin
+quitoznequi, huitzcuahuitl, tecoltic, camiltic
+
+
+	Pao Brasil: its called thorn as it emerged, and carbon black.
+In that way, it means, blackwood, darkened, browned.
+
+
+	
+
+	09 Inic muchioa on
+10 tlamantli immoineloa vitztecolli
+11 ioan tlaliyac ic
+12 muchiva intliltic, hapalcamjl
+13 poiaoac, njvitztecolchioa, njtla
+
+
+	Inic mochihua ontlamantli in monehneloa huitztecolli
+ihuan tlalihyac ic mochihua in tliltic, tlapalcamil 
+poyahuac
+	it is made by mixing two things huitztecoli and tlalihyac: 
+it used to darken, to dye brown, to shade 
+	
+
+	Nivitztecolchioa, nitla, vitztecolaquia, nitlaujtztecolpa
+
+
+	Nihuitztecolchihua, nitlahuitztecolaquia, nitlahuitztecolpan
+
+
+	I do huitztecolli, 
+I add huitztecolli,
+I dye the colour of huitztecolli
+
+
+	
+
+	15 Quappachtli leonado: injtoca, itech,
+16 quiztica quavitl, ioan pachtli
+
+
+	Cuauhpachtli Leonado: in nitoca, itech, quiztica[h] cuahuitl, 
+ihuan pachtli
+	Spanish moss, stripped: I call it sale con wood and hay
+
+
+	
+
+	17 iehica cainjpachio quavitl,
+18 in noittoca quappachtli, camote
+
+
+	Yehica canin pachtli cuauhtli
+imoittoca cuauhpachtli, camote
+
+
+	Since where hay and wood
+it is called it Spanish moss
+
+
+	
+
+	18 Ca quappachtli, camote
+19 ci, mopaltilia, vncan quijca in
+20 tlapalli, injtoca, quappachtli,
+21 anoco iehoatl in quauhtepuz
+22 tli, itechquijca 
+
+
+	Ca cuauhpachtli, camohtic
+mopaltilia, huican quiza in tlapalli, in itoca, cuauhpachtli
+	Spanish moss, soaked in camote color, 
+dyed together,
+it is called Cuauhpachtli
+	
+
+	22 Achi ixcoziaiac
+23 tic, ixcamjliaiactoc. Injc qual
+24 tia, y, nacazcolotl, moneloa, i
+25 oan achi coqujtl, injtoca palli
+
+
+	Achi ixcoztiyactoc, ixcamiliyactoc. Inic cualtia,
+in, nacazcolotl, moneloa, ihuan achi zoquitl, in itoca palli
+
+
+	A little bit of yellow in the surface, of brown in the surface, 
+when it is edible,
+mix nacazcolotl tree with a little bit of clay/soil,
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+[01 Andrea] folio 222r, lines 06 to 09, ending with “camiltic”
+
+
+  
+
+Paleography
+06 Vitztecolli: imjtoca vitztli ite
+07 ch quiztica, io im tecolli: iuh qujn
+08 qujtoznequj vitquavitl, tecol
+09 tic, camjltic. 
+
+
+Standardized
+Huitztecolli: in itoca huitztli itech
+quiztica, ihuan tecolli: iuhquin
+quitoznequi, huitzcuahuitl, tecoltic, camiltic
+
+
+Translation
+Pao Brasil: its called thorn as it emerged, and carbon black.
+In that way, it means, blackwood, darkened, browned.
+
+
+
+
+      * Huitztecolli > type of tree, “pao brasil” 
+      * huitztli: thorn, spine
+      * tecolli: charcoal, carbon
+      * iuhquin: in the manner, como
+      * camil: brown (andrews)
+
+
+[02 Marlis] folio 222r, line 09, beginning with “Inic”, to line 13, ending with “poiaoac”
+  
+
+
+
+Paleography
+09 Inic muchioa on
+10 tlamantli immoineloa vitztecolli
+11 ioan tlaliyac ic
+12 muchiva intliltic, hapalcamjl
+13 poiaoac, njvitztecolchioa, njtla
+
+
+Standardized
+Inic mochihua ontlamantli in monehneloa huitztecolli
+ihuan tlalihyac ic mochihua in tliltic, tlapalcamil 
+poyahuac
+
+
+Translation:
+it is made by mixing two things huitztecoli and tlalihyac: 
+it used to darken, to dye brown, to shade 
+
+
+Notes:
+      * ontlamantli: o[me]+ n + tlamantli
+      * nenheloa: to stir, to disorder, to mix, revolver
+      * tlalihyac
+      * tlalihtic: underground, dentro de la tierra
+      * ihyac: something foul, stinking
+      * tliltic: something black, refers to an African?
+      * tlapalcamil:
+      * tlapalia:  to dye something 
+      * tlapaliztli: art or act of dyeing
+      * poyahua: to darken something, something shaded
+
+
+
+
+
+
+[03 Kendra] folio 222r, line 13, beginning with “nivitztecolchioa” to line 14
+  
+
+
+
+Paleography
+Nivitztecolchioa, nitla, vitztecolaquia, nitlaujtztecolpa
+
+
+Standardized
+Nihuitztecolchihua, nitlahuitztecolaquia, nitlahuitztecolpan
+
+
+Translation
+I do huitztecolli, 
+I add huitztecolli,
+I dye the colour of huitztecolli
+
+
+Notes:
+      * nihuitztecolchihua: ni+ huitz+tecol[li]+ chihua
+      * huitz > “to come” (preterit-as-present verb)
+
+
+      * nitlahuitztecolaquia: ni+tla+huitz+tecol+aquia
+      * aqui: to get dressed, to fit 
+      * tla … quia: to add something
+      * nitlahuitztecolpa: ni+tla+huitz+tecol+pan
+      * -pa: to dye something
+      * tla … pa
+
+
+
+
+[04 Aysha] folio 222r, lines 15-16
+  
+
+Paleography
+15 Quappachtli leonado: injtoca, itech,
+16 quiztica quavitl, ioan pachtli
+
+
+Standardized
+Cuauhpachtli Leonado: in nitoca, itech, quiztica[h] cuahuitl, 
+ihuan pachtli
+
+
+Translation:
+Spanish moss, stripped: I call it sale con wood and hay
+
+
+Notes
+      * cuauhpachtli: spanish moss
+      * leonado: “ stripped”?
+      * pachtli: mistletoe, hay
+
+
+
+
+[05 Ilianna] folio 222r, line 17 to 18, ending with “quappachtli”
+  
+
+Paleography
+17 iehica cainjpachio quavitl,
+18 in noittoca quappachtli, camote
+
+
+Standardized
+Yehica canin pachtli cuauhtli
+imoittoca cuauhpachtli, camote
+
+
+Translation:
+Since where hay and wood
+it is called it Spanish moss
+
+
+Notes:
+      * pachihui: to collapse, hundirse, to eat one's fill, to be satisfied
+      * yeh ica: (apparently together or separate?) because of something, since
+      * yeh ica -> since (andrews)
+
+
+[06 Rebecca M] folio 222r, line 18, beginning with “ca” to line 22, ending with “quiça”
+  
+
+Paleography
+18 Ca quappachtli, camote
+19 ci, mopaltilia, vncan quijca in
+20 tlapalli, injtoca, quappachtli,
+21 anoco iehoatl in quauhtepuz
+22 tli, itechquijca 
+
+
+Standardized 
+Ca cuauhpachtli, camohtic
+mopaltilia, huican quiza in tlapalli, in itoca, cuauhpachtli
+
+
+Translation
+Spanish moss, soaked in camote color, 
+dyed together,
+it is called Cuauhpachtli
+
+
+Notes:
+      * camohtic: camoh-tic 
+      * camohtli: sweet potato
+      * paltilia: to get wet, soaked
+      * paltia: to wet, soak something 
+      * huica: for people to go together, to take, carry something, acompanar
+      * tlapalli: (inalienably possessed form tlapalyo)
+      * dye, ink, something dyed
+
+
+
+
+[07 Wilbert] folio 222r, line 22, beginning with “achi”, to line 25
+  
+
+Paleography
+22 Achi ixcoziaiac
+23 tic, ixcamjliaiactoc. Injc qual
+24 tia, y, nacazcolotl, moneloa, i
+25 oan achi coqujtl, injtoca palli
+
+
+Standardized
+Achi ixcoztiyactoc, ixcamiliyactoc. Inic cualtia,
+in, nacazcolotl, moneloa, ihuan achi zoquitl, in itoca palli
+
+
+Translation
+A little bit of yellow in the surface, of brown in the surface, 
+when it is edible,
+mix nacazcolotl tree with a little bit of clay/soil,
+it is called Palli.
+
+
+Notes
+      * ixcoztiyactoc > ix+cozti[c]+yactoc
+      * ix= modifier that conveys sense of “somewhat, middling” 
+      * coz - yellow
+      * acoztic > tlen “a” > palid
+      * ixcamiliyactoc > ix+ camili+yactoc
+      * cualtia: cua+l+tia > cause something to be eaten
+      * cua: to eat something
+      * nacazcolotl
+      * a type of tree that is used for making black dye with curved pods resembling a scorpions tail 
+      * colotl: escorpion
+      * moneloa > mo + neloa 
+      * neloa: to get mixed together, to stir up something, batir, se revuelve
+      * zoquitl: clay, mud, barro
+      * palli: black clay used for dyeing cloth
+      * related tlapalli and verb “pa”
+
+
+[08 Vero] folio 222r, line 26 to folio 222v, line 02
+  
+
+  
+
+Diplomatic
+22 Nican mjtoa, intlapalli, it
+01 iacatia: imelli tlapalli inj
+02 toca
+
+
+Standardized
+Nican moihtoa, in tlapalli, itlayacatia
+in nelli tlapalli inhtoca
+
+
+Translations
+Here it is said, the ink, [itlacayatia]
+the true ink, they call it
+
+
+
+
+Notes:
+      * Moihtoa-> mo+ihtoa
+      * ihtoa: to say 
+      * yacatl: nose
+      * yacatia > to give someone a nose, to lead 
+      * tlayacatia: the most important 
+      * tlapalli: (inalienably possessed form tlapalyo)
+      * dye, ink, something dyed
+      * tlayacatia
+      * nelli: la verdad
+      * 
+
+
+
+
+
+
+
+[09 Nadia] folio 222v, line 03 to line 06, ending with “maviztic”
+
+
+  
+
+
+
+Diplomatic
+03 Tlapalli: icentoca mjx
+04 qujch nepapan tlapalli, chi
+05 pauac, qualli, iectli, tlaco
+06 tli, mavistic
+
+
+Standardized
+Tlapalli: icentoca mixquich
+nepapan tlapalli, 
+chipahuac, 
+cualli, 
+yectli, 
+tlacotli, 
+mahuistic
+
+
+Translation
+Ink: nothing is omitted at all on various inks (?)
+clean,
+good, 
+virtous, 
+dear, 
+sacred
+
+
+Notes:
+      * centoca: to omit nothing, to continue something
+      * Noihqui Centoca: to plan things together
+      *  mixquich > mo + ixquich
+      * ixquich: all that,
+      * mo: reflexive 2nd person 
+      * nepapan: varios
+      * chipahuac: limpiar, clear, white  (huaxteca)
+      * yectli: bueno, virtuoso, justo
+      * tlacotli: dear
+      * mahuistic: sacred
+
+
+
+
+[10 Jorge] folio 222v, line 06, beginning with “Ninepapan”, to line 09, ending with “nicchiva”
+  
+
+
+
+Diplomatic
+06 Ninepapan
+07 tlacujloa, nepapan tlacujloli
+08 njcchiva, njcqualnextia tla
+09 momoxoltic, njcchiva
+
+
+Standardized
+Ni nepapan
+tlacuiloa, nepapan tlacuilolli
+nicchihua, niccualnextia tlamomoxoltic, nicchihua
+
+
+Translations
+so many different ways of writing, 
+many different writings I do them / I produce them,
+I show/present them,
+[tlamomoxoltic], I do them/ I produce them
+
+
+[Stephanie’s database] ? what is this
+Simeon
+Molina
+
+
+
+
+Notes:
+      * ninepapan > ni +nepapan
+      * Various different, discrete things
+      * tlacuiloa: to write
+      * tlacuilolli: writings
+      * niccualnextia > ni + c + cual+nextia
+      * nextia: reveal, mostrar
+      * hermosear / beautify something
+      * tlamomoxoltic
+      * mohmoxtic: something torn open, tattered, rasgado
+      * related verb: momoxtiya/momotzoa
+      * tla  +         mo +         moxol +         ti +                         c
+      * [  ]                                 ti (verber, inceptive) - c 
+
+
+
+
+-ti1 (inceptive) > verber, always with lia
+      * cen-ti-lia >  cen-ti-ya > to become as one
+- ti2 > verber, to have, cannot use “ya”  
+      * chan-ti-a > “to provide a home to sb” (causativo)
+
+
+
+
+[11 Hailee] folio 222v, line 09, beginning with “cuicuil”, to line 12, ending with “aztapiltic”
+  
+
+Diplomatic
+
+
+09 cujcuj
+10 champotic, cujcujl champochtic
+11 nicchiva, niquijcuiloa
+12. iztacpatic aztapiltic, nijtlaz
+
+
+Standardized
+cuicuichampotic, cuicui champochtic,
+nicchihua, niquicuiloa.
+Iztapatic aztapiltic
+
+
+Translation
+
+
+
+
+Notes
+      * cuihcui: 
+      * to get ready, to chip a surface
+      * cuicuilli: multi-colored
+      * champotic
+      * chamahua - grown in size
+      * champochtli: earring
+      * cuicuilchampochtic > “it become like a multi-colored earring” 
+      * cuicuiloa
+      * iztapatic
+      * aztapiltic: “an extremely white thing” (andrews)
+
+
+
+
+Aside:
+chamactli: a thing that has become thicker
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[12 Chase] folio 222v, line 12, beginning with “nitlaz”, to line 18
+
+
+  
+
+Diplomatic
+12 njtlaztalia
+13 njtlaiztlalia, njcaztapiltilia
+14 [ ]
+15. Tliltic, omjto
+16. Coztic, omijt
+17. Chichiltic, omjto
+18. Xaxactic, omjto
+
+
+Standardized
+Nitlaztalia, nitlaztalia, nicaztapiltilia
+Tliltic, omihtoh.
+Coztic, omihtoh.
+chichilctic, omihtoh.
+xaxactic, omihtoh.
+
+
+
+
+Notes:
+      * Tlaztlalia
+      * tlaztalehualli: make pink, color encarnado
+      * nicaztapilia > ni + c+ aztapi + lia
+      * omihto > o + mo + ihto + (h ?)
+      * ihtoa
+
+
+
+
+
+
+
+
+________________
+
+
+University of Utah, Spring `26 semester (Nahuatl Clasico)
+
+
+
+
+
+
+#4Spring - Proverbs
+
+
+      * #1-4spring
+      * #2-4spring
+
+
+
+
+
+
+#1-4spring
+
+
+      * Drive
+      * Shared Work
+      * Paleography
+
+
+https://historicas.unam.mx/publicaciones/publicadigital/libros/784/784_05_08_huehuehtlahtolli.pdf
+
+
+
+
+[01 Aysha] folio 192r, line 01 to line 02, ending with “tli:”
+  
+
+Diplomatic
+1 Qemachvelyehuatl inquimotilia teotlamatiliz
+2 tli: yhuan inaquinhuei quipia nematiliztli
+
+
+Standardized
+Quen mach huel yehuatl! in quimoittilia teotlamatiliztli:
+
+
+
+
+
+
+Translation
+How fortunate you are! in  [   ] god’s wisdom.
+
+
+Notes:
+      * Quen: how
+      * Mach > machtia 
+      * To know
+      * Quen mach huel 
+
+
+  
+
+
+
+  
+
+
+
+      * Huemach
+      * huellamachtia: to please someone, dar contentamiento a otra
+      * huelmati: for someone to taste good to someone, saber bien el manjar
+      * quimotilia > qui+mo+[ma]ti+lia 
+      * motilinia: dar la soga, cordel
+      * quimotilia > qui + mo +itta+lia
+      *       * teotlamitiliztli > teo+tlamatiliztli
+      * teo: god, holy
+      * tlamatiliz: wisdom, knowledge, sabiduria
+      * “Simeon translates tlamatiliztli as: ciencia, saber, arte, artificio, engaño. Puede ser teoyotica tlamatiliztli:ciencia teológica o necatitech tlamatiliztli: arte de bailar sobre la cuerda”
+
+
+  
+
+
+
+
+
+tlahtoltecpanilizltli:
+chihua
+chihualo > non.active/ passive?
+
+
+[02 Andrea] folio 192r, line 02, beginning with “iuan”, to line 03, ending with “qualli”
+  
+
+Diplomatic:
+2. Ihuan inaquinhuei quipia nematiliztli. Laini
+3. temoloca occencaqualli
+
+
+Standardized:
+ihuan in aquin huei quipiya nematiliztli. 
+Ca in itemoloca occencah cualli
+        “in” ticillia in tlahtopamitl axcanha occe
+
+
+tlahtoltecpaniliztli (pan Andrews)
+tlahtolmeh tlen quipuehuah “standalone” tlahtolpamitl:
+      * auh in
+      * ic
+      * ca (??)
+
+
+tlahtolmeh tlen quipehuah “subordinate”
+      * inic
+      * in
+      * ca (??)
+
+
+Notes:
+      * inanquin:
+      * inan
+      * aquin: who, quien?, alguien/alguno
+      * nanquilia: responder
+      * nematiliztli        
+      * nehmatca: it is the manner of one who has become an expert
+      * itemoloca > i+temo[a]+lo+ca
+      * temoa: buscar
+      * ellos buscan
+      * nota: axcuamachilihqui pampa quipiya “i” zampampa temoa in tlachihualiztli. 
+      * occencah: principally, specially, mayormente, principalmente
+      * cualli: bien
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[03 Marlis] folio 192r, line 03, beginning with “amo”, to line 4
+  
+
+Diplomatic
+3. amomachihuqui initemoloca
+4. cozticteocuitlatl yhaniztacteocuitlatl
+ 
+
+
+Standardized
+Amo mach iuhqui initemoloca cozticteocuitlatl ihuan iztacteocuitlatl.
+
+
+Translation
+
+
+Notes:
+      * amomachiuhqui
+      * amo iuhqui: not too much
+      * cozticteocuitlatl > coztic+teocuitlatl > gold
+      * teocuitlatl: gold / silver (Simeon)
+      * coztic: yellow
+      * iztacteocuitlatl > iztac + teocuitlatl > silver?
+      * iztac: white
+      * Temolo - ‘there is searching going on’ + ca (perf.), ‘being sought, + i- (posessive), ‘in its searching/in the search for it’ [[ AP suggestion? Machihuqui- machiuhqui. than..comparative; with "amo" = "not in that way”, ma+ chihua optative + to do
+      * Robert Haskett and Stephanie Wood's notes from Nahuatl sessions with James Lockhart and subsequent research.
+      * tremolo= passive of temoa= to be sought after +ca= optative or plusperfect?]
+
+
+
+
+
+
+[04 Chase] folio 192r, line 05 to line 06, ending with “qualo”
+  
+
+Diplomatic
+5. Tlacemicahua yhuancenquizcachipavac inixochi
+6. qualo
+
+
+Standardized
+Tlacemicahua ihuan cenquizca chipahuac in ixochicualo
+
+
+Translation
+He/she/It that exceeds all and its fruit emerges wholly strong 
+
+
+Notes:
+      * tlacemihcahua
+      * CONCEPT: cahua HAS to be the principal idea, since tis last
+      * tlacemicahua: el que en todo sobrepuja y excede a los otros (Molina)
+      * ihca-t-ihcac> still standing
+      * ihcac > auxiliary verb
+      * cenquizca:
+      * cenquizqui: something perfect, cosa entera
+      * cen (one entirely) + quiz (emerge) +ca (
+      * xochicualli: fruit
+      * Cualo: non-active CUA?
+      * “fue comido”? (kartunnen)
+      * cuallotl: goodness (abstract)
+      * xochicuallotl > abstract concept of goodness
+      * manzanoh ixochicuallo > the fruit of the apple tree
+inherent qualities
+        omitl ‘bone’ (dead)
+        no-omi-yo ‘my living bones’
+        eztli ‘moronga’ (dead)
+        no-ez-zo ‘my living blood’
+
+
+
+
+tenohnotza (verb) > amable (adj)
+      1. te + nohnotza > person call
+
+
+
+
+
+
+[05 Wilbert] folio 192r, line 06, beginning with “Inic”, to line 07, ending with “necuiltonolli”
+  
+
+Diplomatic
+6. Jnicoccencatlacotli quipanahuia ixquich
+7. necuiltonolli yvan inixquich elehuilo
+
+
+Standardized
+Inic occencah tlazohtli, quipanahuia ixquich
+necuiltonolli ihuan in ixquich elehuilo, amo quine
+
+
+
+
+Translation
+With which / specially precious thing surpasses all wealth/happiness
+
+
+
+
+Notes:
+      * Inic: which, by the means of, con que, para que, for which reason
+      * it is used for subordination, does not begin a sentence
+      * occencah: principally, specially, mayormente, principalmente
+      * tlazohtli: something or someone beloved, rare, dear, precious thing
+      * quipanahuia > Ø + qui + panahuia (3rd person singular)
+      * panahuia: to surpass, to take someone over water, vencer
+      * ixquich: all that; all; everything; the full amount
+      * necuiltonolli > ne + cuiltono[a] + lli 
+      * cuiltonoa: to be wealthy and happy, to live happily, enrich someone
+      * necuiltonolli: riqueza, prosperidad (kartunnen)
+      * cuilia: take something for oneself
+      * ni+no+cuiltonoa > I get rich
+      * ne+cuiltonoa (ne > when radical change for a verb, in particular with “reflexive”)
+Patientive noun> CONCEPT
+
+
+      * elehuiloni:
+      * desirable person or thing / cosa deseable 
+      * elehuia: to desire someone, codiciar
+      * elehui+lo > it is desired
+      * elli + ehua
+      * elli: liver, compounds have a sense of “internal organs”, associated with emotions - in particular strong unpleasant
+      * ehua: to depart, to rise, to go
+
+
+
+
+
+
+
+
+
+
+[06 Hailee] folio 192r, line 07, beginning with “iuan”, to line 08, ending with “nehuilia”
+  
+
+
+
+Diplomatic
+07 Ihuan inixquich elehuilo, amo quinenehuilia
+Standardized
+
+
+Ihuan in ixquich elehuilo, amo quinehnehuilia.
+
+
+Translation
+And all that is desirable, is not equal.
+
+
+Notes:
+      * Elehuilo：
+      * elehuiloni: desirable person or thing
+      * nehnehuilia: emparejar
+
+
+[07 Jorge] folio 192r, line 08, beginning with “In uecahu” to line 09, ending with “necuiltonolli”
+  
+
+Diplomatic
+
+
+08. Ynuecahu nemiliztli imayecapaca
+09. ahuiyocochcopaca innecuiltonolli. 
+
+
+Standardized
+In huecahua nemiliztli,
+imah yeccancopa
+Auh iopochcopa innecuiltonolli.
+
+
+Translation
+in postponing / delaying your life, 
+put your hand on the right-side,
+        taking pleasure on the left-side,
+        your wealth.
+
+
+
+
+Notes
+      * Huehcahua: to retain something for a long time, to postpone something
+      * yeccan:
+      * a good place or time
+      * yeccancopa / yeccancampa: right hand
+      * paca: 
+      * to bathe, to launder
+      * pacca: happily, contented, without struggle
+      * poco a poco
+      * related to paqui
+      * ahuia:
+      * ahahuiya: to take pleasure
+      * ahahuia: to moisten something
+      * -opochcopa (only attested possesed)
+      * at ones left hand 
+      * -copa: in the manner of 
+      * necuiltonolli: riqueza
+      * cuiltonoa > to be wealthy and happy
+      * necuiltic > chueco (necuiloa)
+
+
+
+
+
+
+[08 SofíaO] folio 192r, line 09, beginning with “Ihuan””, to line 10, ending with “otli”
+  
+
+Diplomatic
+09 Ihuan inmauicotl, Iniohui chipahuac
+10 ohtli
+
+
+Standardization
+Ihuan in mahuizohtl. Ininohui chipahuac ohtli
+
+
+Translation:
+And about honor, their important strong way
+
+
+Notes:
+      * Mahuizohtl: honor, honra
+
+
+
+
+
+
+
+
+[09 Vero] folio 192r, line 10, beginning with “auh”, and ending with “nematcaicac”
+  
+
+Diplomatic
+10. Ahui inixquich inopitzatoto qualli nematca icac
+
+
+Standardized:
+Auh inixquich inopitzah tototl
+cualli nematca ihcac 
+
+
+Translation:
+Always in your call to the birds.
+        very gradually standing
+
+
+Notes:
+      * ahui: 
+      * ahuiya> ahahuiya: taking pleasure
+      * pitzahuac: something lean-slender
+      * pitza: something lean-slender
+      * nematca 
+      * matca: gradually, peacefully
+      * Ihcac:
+      * ihca: to be standing, on foot
+
+
+
+
+
+
+[10 Nadia] folio 192r, line 10, beginning with “Nemilizquahuitl”, to line 11, ending with “teotlamatiliztli”
+  
+
+Diplomatic:
+10 Nemilizquahuitl 
+11 ytechpohui Inaquique quicnopilhuizque teotlamatiliztli
+
+
+Standardized:
+Nemilizcuahuitl
+itechpohui in aquihqueh quiicnopilhuizqueh teotlamatiliztli
+
+
+Translation
+The forest of life
+he narrates/counts me in who/ how?
+        he will obtain godly knowledge / god’s word
+
+
+Notes:
+      * nemilizcuahuitl
+      * nemiliz[tli] + cuahuitl
+      * aquihqueh: who? quien? cual?
+      * quicnopilhuizqueh > qui + icnopilhui[a]+zqueh
+      * icnopilhuia: to obtain something by entreaty, alcanzar o impetrar algo
+      * teotlamatiliztli > teo[tl] + tlamatiliztli
+      * tlamatiztli: inteligencia, conocimiento, wisdom
+
+
+
+
+
+
+[11] folio 192r, line 11, beginning with “auh””, to line 12, ending with “tlacemicnopilhuiani”
+  
+
+Diplomatic
+11. Ahu inaqui 
+12. itechmopiloz tlacemicnopilhuani.
+
+
+Standardized:
+Auh in iaquih itechmopiloz tlacemicnopilhuani.
+
+
+Translation
+
+
+To fit, makes us hang always orphans
+
+
+Notes:
+      * inaqui > in+ aqui[a]
+      * aquia: to get dressed, to do up a garment
+      * aquia: to fit
+      * itechmopiloz > i + tech + mo + pilo[a] + z 
+      * piloa: to hang oneself/something (xicitta tono, axcencah)
+      * -mopiloayan: place where somethign hangs, looms, lugar donde se arman los aguaceros (when referring to rain)
+      * piloa: to make something thinner (xicitta tono, axcencah)
+      * Tlacemicnopilhuani > tla + cem + icnopil + huan + i (?)
+      * cemi: once and for all, ultimately, always
+      * icnopilli: fatherelss child, person deserving of compassion
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[12] folio 192r, line 12, beginning with “In toteo.”, to line 13
+  
+
+Diplomatic
+12 Intoteu teotlamatilzitica inquimotzintili
+13. inquiyocox tlalli; nematiliztica quimochiuili ynilhuicatl:
+
+
+Standardized
+In teteoh teohtlamatiliztica 
+in quimotzintilihqui
+in quiyocox tlalli;
+        nematiliztica quimochihuilia inilhuicatl
+
+
+Translation
+with the gods knowledge,
+        it was begun,
+        the earth was made,
+        with wisdom heaven was made.
+        
+
+
+
+
+Notes:
+      * teteoh: 
+      * teteu pl > dioses
+      * teotlamatiliztica > teo[tl]+tlamatiliz[tli] + ti + ca
+      * quimotzintilia > qui + mo + tzintil[iztli] + a
+      * tzintiliztli: beginning or foundation of something
+      * mo > tlahtlaniztli: hueliz quitecohuiaz pan “voz passiva”?
+      * quiyocox > qui +yoco[ya] + x
+      * yocoya: to make
+      * yocox (preterite)
+      * quimochihuilia > qui + mo + chihuilia
+      * chihuilia> aplicativo chihua
+      * ilhuicatl: heaven/ sky 
+
+
+
+
+[13] folio 192r, line 14
+  
+
+Diplomatic
+14 Iteotlamatiliztica momolo veueyatl: ahuimixtli ic heiyainahuechtli
+
+
+Standardized
+In teotlamatiliztica momoloa huey atl:
+        Auh imixtli ic hueya in ahuechtli
+
+
+Translation
+Gods knowledge boils/evaporates from the ocean:
+        from the clouds like great water fall 
+
+
+
+
+Notes
+      * momolo
+      * momoloca: to bubble up, to waft up
+      * momolotza: to mix something with air / hacer espuma
+      * huey atl: ocean
+      * mixtli: 
+      * nube
+      * hueya:
+      * to enlarge
+      * huechtli:
+      * huechillia: applicative form of huetz(i)
+      * huetzi: caer
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[14] folio 192r, line 15 to line 17, ending with “lahuac:” (
+  
+
+*nican tzinpehuanztin tlen ica “Q”
+Diplomatic
+15 Quemachuel yehuatl ynipan nemi teotlamatiliztli
+16. yhuan iniplantlalnamiquiz inqualli melahuac
+
+
+Standardized:
+Quemmachhuel yehuatl 
+in ipan nemi teotlamatiliztli
+ihuan, 
+in ipan tlalnamiquiliztli
+in cualli melahuac
+
+
+Translation
+How joyous he 
+who lives in god’s wisdom
+        and
+who is on his memory
+        in real truth
+
+
+Notes:
+      * quemmach:
+      * how is it possible? is it possible?
+      * ipan: i+pan
+      * ipan: above (possessed form)
+      * nemi
+      * to live
+      * tlalnamiquiz:
+      * tlalnamiquiliztli: memory, recollection
+      * melahuac:
+      * something straight, true
+
+
+
+
+
+
+[15] folio 192r, line 17, beginning with “auh”, to line 18, ending with “Dios” (WS)
+  
+
+Diplomatic:
+17 ahuinipan itlamatiliz quilnamiquiz
+18 innoviampa itlachiliz Dios
+
+
+Standardized:
+Auh in ipan itlamatiliz quilnamiqui in nohuiyampa itlachiliz Dios
+
+
+Translation:
+In which his wisdom above remembers of God’s view coming from everywhere
+
+
+Notes:
+      * itlamatiliz > i (poss 3rd person sing) + tlamatiliz[tli]
+      * tlamatiliztli: wisdom
+      * quilnamiqui: qui + ilnamiqui
+      * ilnamiqui: to remember
+      * nohuiyampa:
+      * to, from everywhere, de todas las partes
+      * nohuiyan: everywhere 
+      * -pa; movement towards or from a point
+      * itlachiliz > i  (poss 3rd person sing) + tlachil[ia] + iztli
+      * tlachilia: view, watch
+
+
+
+
+
+
+[16] folio 192r, line 18, beginning with “Quimoqual”, to line 20, ending with “liztlaxcalli:”
+  
+
+
+
+https://historicas.unam.mx/publicaciones/publicadigital/libros/concilios/concilios_index.html
+
+
+Diplomatic
+18 quimoqualtiz 
+19 ynnemiliztlaxcali, yvan yntlacaquiliz 
+20 tlaxcalli
+
+
+Standardized
+Quimocuatliz in nemiliz tlaxcalli, ihuan in tlacaquiliz tlaxcalli
+
+
+
+
+Notes:
+      * quimocualtiz > qui + mo + cualt[ia] + z
+      * cualtia: causativa cua
+      * cualti: to become good
+      * nemiliz
+      * tlaxcalli: bread/ tortilla
+      * tlacaquiliz > in + tla + caquili[a] + z
+      * caquilia: to hear what others say
+
+
+
+
+[17] folio 192r, line 20, beginning with “yuan”, to line 21
+  
+
+Diplomatic
+20 yvan quinmitiliz yn teotlamatiliz
+21 atl innemaquixtilo yvan itech mochicahaz
+
+
+Standardized
+ihuan [quimitiliz] in teotlamatilizatl 
+in nemaquixtilo ihuan itech mochicahuaz
+
+
+Translation
+and he who will drink the wisdom water (holy water)
+which is redeeming and you will be made stronger (?)
+
+
+Notes:
+      * mitiliz
+      * mitl: arrow
+      * temitilia > temitia > to fill something, to satisfy someone
+      * nemitiliz > nemitia > to maintain someone, nurture someone
+      * qumitiliz > qui + m (reverential) + itia (cause someone to drink something) + li[a] + z
+      * ella lo bebera, but reverential
+      * teotlamatilizatl > agua bendita?
+      * teotlamatiliz[tli】 + atl
+      * nemaquixtilo > ne (reflex indefinite prefix) + maquixti[a] + lo 
+      * nemaquixtiliztli: redemption, salvation
+      * maquixtia: to escape, free oneself from danger/harm, 
+      * ma-quix-ti-lo
+      * mo-ma-quix-tia > passive voice “X is liberated”
+      * ne-ma-quix-ti-lo > “There is liberation”
+      * maquiza: to escape free oneself
+      * maitl / quiza
+      * itech: with us > i + tech 
+      * mochicahuaz > temo + chicahuaz 
+      * temoa: buscar
+      * chicahuaz: poder
+
+
+
+
+
+
+
+
+[18] folio 192r, line 22 to line 23, ending with “quimopializ.”
+  
+
+Diplomatic
+22 amo quitlalcahuiz injufticia: iyan quimotzitzquiliz
+23 quimopializ.
+
+
+Standardized
+amo quitlalcahuiz injusticia: ihuan quimotzitzquiliz, quimopiyaliz. 
+
+
+Translation:
+do not make room for injustice: and grip it, take care of it.
+
+
+Notes:
+      * quitlalcahuiz > qui + tlalcahu[a] > iz
+      * tlalcahua: to foresake land, to make room for someone
+      * quimotzitzquiliz > qui + mo + tzitzqui[lia] + iz
+      * tzitzquilia > tzitzquia > to grip something w/the hand
+      * quimopiyaliz > qui + mo + piyali[a] + z
+      * piyalia: to keep something from someone, to care for something for someone
+      * 
+
+
+
+[19] folio 192r, line 23, beginning with “Ihuamo”, to line 24
+  
+
+Diplomatic
+23 [Ihua]mopinahutiloz, yvan quihuecapanoz
+24 itla inihuapova. Quimaxcatiliz cemicac tocaitl yn toteu Dios.
+
+
+Standardized
+Iuh amo pinahutiloz, ihuan quihuehcapanoz itlah in ihuapohua. 
+Quimaxcatiliz cemihcac tocaitl in toteu Dios
+Translation
+Will not be ashamed, and something will rise up in [ihuapohua].
+will be appropriated eternally of his name, our Lord Dios
+
+
+
+
+Notes
+      * mopinahutiloz 》 mo + pinahu + ti + loz
+      * pinahua: to be ashamed
+      * quihuehcapanoz > qui + huehcapano[a] + z + itla
+      * huehcapanoa: to rise up, become enlarged, dignificar, honrar
+      * -itla
+      * itlah: algo o alguna cosa
+      * ihuan pohua
+      * quimaxcatiliz > qui + m (intransitive / reverential) + axcati[a] +liz
+      * axcatia: to appropriate one-self, to give posession of something or someone 
+      * cemihcac: eternally, perpetually
+      * tocaitl: name, reputation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#1-4spring - 7/2/2026
+
+
+Titlaloc: 
+      * Tlaloc: lies on the land. Land lier. Cloud that lies on the mountaintop. (Andrews)
+
+
+# 
+      * drive
+      * Shared work
+      * Paleography
+      * Story of Guadalupe, Sousa et al
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[01 Nadia] f. 18r, lines 13 to 17, ending with “Guadalupe”
+  
+
+Diplomatic
+13 NiCan tlanti Ca init toloca
+14 yn [po] hualoca in huei tlamahuico tle inic
+15 omo nexititzino in ixiptlatzin inilhuicac
+16 catlatoca cihuapilli yntotlaca mahuiznantzin
+17. Guadalupe
+
+
+Standardized
+Nican tlanticah 
+in ihtotolocah,
+In ipohualocah, 
+in huei tlamahuizohtlin, 
+inic monextitzinhohqui,
+in ixiptlatzin,
+in ilhuicac, 
+Guadalupe.
+
+
+
+
+Translation
+Here it is the end, 
+already said,
+already told,
+in which there is great amazement,
+it appeared (se aparecio),
+of the image,
+of heaven,
+of Guadalupe.
+
+
+
+
+
+
+
+
+Translation
+Notes:
+      * tlantica > Tla[mi] + n+ ti + ca
+      * initohtoloca >
+      * tohtoloa > toloa: to lower, bend down one’s head 
+      * pohualoca > pohua + lo + ca
+      * tlamahuizotla > 
+      * tlamahuizoa > to be distracted, to behold things
+      * mahuizoa> to marvel at things
+      * tlamahuizolli: wonders / miracles
+      * omonexititzihno > o + mo + nexit[ia] + tzinoh (reverential) > monextitzinhohqui
+      * nexitia: to make something appear
+      * in ixiptlatzin > ixiplta + tzin
+      * ixiplta:
+      * ixiptlayotia: hacer algo en su imagen, y semejanca (Molina)
+      * ixtli: face, surface, eye
+      * xip-: peeling, flaying
+      * tlaixiptlayotl: painted image 
+      * ilhuicac: heaven, cielo
+
+
+
+
+
+
+[02 Jorge] f. 18r, line 17, beginning with “ihuan” to line 21, ending with “oquimotemachitzinoque”
+  
+
+
+
+Diplomatic
+17. Ihuan in quexquich tlamantli
+18. in omoicuilo initlamahuizoltzin in aquihuah
+19. mochihuilitia ic quimonextili initechpalihuiliztzin
+20. in itech cacapa initechpatzinco amo
+21. maxilique, omotzatzilique oquimotemachtizinoque
+
+
+Standardized
+ihuan in quexquich tlamantli
+in quiihcuilohqueh 
+in itlamahuizoltzin 
+in aquihuah mochihuilitia aquihuahmochihuiltia 
+ic quimonextilia 
+in itech palehuiliztzin 
+in itech cacapa 
+initechpatzinco momaxiliqueh quimotemachitzinoqueh.
+
+
+Translation
+and how many things,
+that have been written,
+about her sacredness/holiness miracles,
+if fitting / seixzing what is being said,
+that her showing/reveal/appears causes/makes,
+with her reveal/apparition, 
+and her help/assistance,
+with her sound,
+concerning their filling/completing their prayers?
+
+
+chec out los-que
+
+
+
+
+Notes:
+      * quexquich: how much, how many
+      * tlamantli: things, objects
+      * ihcuiloqui: ihcuilo[a] + qui
+      * ihcuiloa: to write something
+      * tlamahuizoltzin > tlamahuizol
+      * mahuizolo: non act mahuizoa
+      * mahuizoa: to marvel at something 
+      * aquihuah 》 aqui / aquia (non act)
+      * aqui: to enter, to fit in, two alternative non-active: acohua/ aquihua
+      * aquia: to adjust something, to fit in, to cause something to be inserted
+      * mochihuiltia: mo + chihuiltia
+      * chihuilia: applicative chihua
+      * chihuiltia: causative? chihua?
+
+
+Aquihualmochihuilitia; o, antecesive; qui, DO; haul, direct; mo rev; chihua, suceder; li, rev; tia caus
+o-        Ø-        qui-        hual-                mo-        chihui-                -li               ti              -a
+ant        she        obj        hither                refl        do sth                ben[rev]     ligature     -yah (go)
+
+
+
+
+
+
+      * itech: en el / ella, con el / ella, next to, attached to
+      * quimonextili: qui + mo (rev) + nextili[a]
+      * nextilia: to reveal oneself, to teach something to someone
+      * neci > nextia (transitive)
+      * palehuiliztzin: palehui[a] + z + tzin > help, benefaction
+      * palehuia: ayudar a otros, to favor someone
+      * palehuilia: applicative palehuia (?)
+      * cacapa: 
+      * cacapaca: to make a slapping sound, 
+      * macacapatza: to clap
+      * capan(i): to make a creaking or slapping noise
+      * cacopa
+      * itechcopa: about
+      * itechcacopa = itechcopa
+      * itechpatzinco: concerning  (own notes)
+      * momahxiliqueh: 
+      * mahxitia: to complete something, to make something whole (kartunnen)
+      * maxiltia: anadir algo a lo que está falto (molina)
+      * omotzatzilihqueh:
+      * tzahtzi: to shout, proclaim, 
+      * tzahtzilia: applicative
+      * quimotemachtizinoqueh > qui + mo + temachti[a] + tzinoh + queh
+      * temachtia: to teach or preach
+      * temachtli: trusted person
+      * MORE reverential: add “-tzinoh” 
+
+
+
+
+tlen elis in aalfa amoxtli in John quipiya?
+
+
+
+
+
+
+
+
+[03 Andrea] f. 18r, line 21, beginning with “auh”, to line 25, ending with “omochiuh”
+  
+
+Diplomatic
+21 Auh ca cenca
+22 miec in omocauhu in oqui [polo] in cahuitl in
+23 aoc ma aca quilnamiqui inic amo oquimo
+24 cuitlahuique inhuehuetque in [moquimicuelhuia]
+25 ni niman iniquac omochiuh.
+
+
+
+
+Standardized
+Auh ca cencah miac
+in omocahui 
+ni oquipoloh in cahuitl
+
+
+in aoc ma acah quiilnamiqui 
+inic amo oquimocuitlahuihqueh
+in huehuetqueh 
+in moquimilhuiani 
+niman in ihcuac omochiuh. 
+
+
+
+
+
+
+Translation
+Indeed, a lot of time that has been left
+and destroyed
+ 
+no longer “even” (ma) someone will remember
+that which was taken care of
+
+
+these old men, regrettably did not write it,
+when it         was done.
+
+
+concept
+      * verb + subject
+
+
+notes:
+      * ca cencah: indeed (andrews)
+      * aoc: no longer, not any more, ya no
+      * nocca：ahoc, ayoc
+      * cahuitl: tiempo
+      * omocahui > o + mo (reflex, passivo) + cahui
+      * cahua: dejar
+      * oquipolo > o  + qui + polo[a】
+      * poloa: to mix flour, bran, earth
+      * poloa: to lose destroy
+      * acah: someone, alguno
+      * ac: who, quien (tlen miahqueh)
+      * Quiilnamiqui:
+      * ilnamiqui: to remember
+      * oquimocuitlahuihqueh》 o + qui (3rd person  plural) + mo (reflexive, cud be reverential） + cuitlah[ua] + uih (tlen panoc) + queh (3rd person plural)
+      * was caring for
+      * huehuetqueh: 
+      * plural huehue (kartunnen)
+      * quimicuelhuiani > quimihcuiliani >  qui + m[o] + ihcuil- + huia  + ni
+      * cuel: already, ya
+      * cuelihui: to bend, twist
+      * mo… hui > reverential
+      * -ni: present habitual, tense 
+      * OR -ni past subjuntive that expresses regret
+      * ihcuac: then (kartunnen)
+      * omochiuh > o + mo + chi[hua]+iuh
+      * se lo hace
+
+
+
+
+student article on Virgen de Guadalupe 
+https://www.mdpi.com/2077-1444/17/3/389/review_report
+      * quipiya tlahuel amoxtli links
+
+
+Ceramica para el chocolate - Andrea Reed-Leal
+https://andreareedleal.com/portfolio/enredos-materiales-2023/
+04 Chase] f. 18r, line 25, beginning with “auh”, to f. 18v, line 01, ending with “oquimomaçehuique”
+  
+
+  
+
+Diplomatic
+25 Auh ca yp pa
+26 yuh que in tlalticpac tlaca in can huel iquac
+27 quimahuiztilia in quitlacoca ma ti inite yc
+28 nelliliz in in ilhuicac tlatoca cihuapilli 
+18v
+01 intla oquimomacehuique auh in moztla [yn] huiptla
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Standardized
+Auh ca [ipaniuhqueh] in tlalticpac tlacatl
+tlacah in zan huel 
+ihcuac quimahuiztilia 
+in quitlazohcamati [inite] ic neliliz 
+in ilhuicac tlatoca 
+cihuapilli intla oquimomacehuiqueh
+
+
+
+
+Translation
+in fact on earth,
+        that is to say very well
+        then it is honored
+        it is truly thanked 
+        in heaven it is sowed women,
+        if they rested.
+
+
+Notes
+      * auh ca: in fact (andrews)
+      * yeppa iuhqui
+yeppa yuhqui.
+Principal English Translation: 
+it used to be like that (adverb) (see Molina)
+Orthographic Variants: 
+yeppa iuhqui, ieppa iuhqui
+Alonso de Molina: 
+yeppa yuhqui. de antes era asi eso. adverbio.
+Alonso de Molina, Vocabulario en lengua castellana y mexicana y mexicana y castellana, 1571, part 2, Nahuatl to Spanish, f. 35v. col. 2. Thanks to Joe Campbell for providing the transcription.
+Attestations from sources in English: 
+yeppa yuhqui = formerly, it was there
+Daniel Garrison Brinton, Ancient Nahuatl Poetry: Containing the Nahuatl Text of XXVII Ancient Mexican Poems (1877), 168.                 
+
+
+      * tlalticpac: the earth
+      * tlacatl 
+      * tlahca 
+      * tlacah: that is to say
+      * tlahcah: at midday
+      * ihcuac: then
+      * zan huel ihcuac : only at that very time
+      * quimahuiztilia > qui + mahuiztilia
+      * mahuiztilia: to honor
+      * quitlazohcamati:
+      * to thank someone
+      * nelliliz > nelli + liz
+      * nelli： something true, certain
+      * ilhuicac: heaven
+      * tlatoca: to sow
+      * cihuapilli: lady
+      * intla: si
+      * oquimocehuiqueh > o + qui  + mo + cehui[a] + queh
+      * cehuia: to rest onself
+
+
+
+
+
+
+[05 Vero] f. 18v, line 01, beginning with “auh”, to line 05, ending with “ttotecuiyo”
+  
+
+Diplomatic
+01 auh in moztla ynhuiptla
+02 ca ye in tlalcahualizpan con tlaztihue inic aoc
+03 mo ipan hual aci in catepan hualhui quihual
+04 momacehuia ini tlanextzin y netonatiuhtzin
+05 totecuiyo
+
+
+Standardized
+auh in moztla in huiptla
+ca ye intlalcahualizpan con tlaztihue inic aoc
+mo ipan hual aci in catepan hualhui quihual
+momacehuia in itlanextzin initonatiuhtzin totecuiyo
+
+
+
+
+Translation
+
+
+Nota
+huiptla: day after tomorrow
+zatepan: later, afterwards, at the last, despues
+
+
+
+
+
+
+[06 Hailee] f. 18v, line 05, beginning with “Auh”, to line 08, ending with “tepeyacac”
+  
+
+Diplomatic
+05 Auh ca huel ye yehualt in inipampa
+06 achi opoliuhca omolcauhca in iteicneliliztzin ilhuicac
+07 cihuapilli nic cenca huel tlamahuicaltica yn omonexititzino in nican ichantzinco tepeyacac
+
+
+Standard
+Auh ca huel ye yehuatl in, 
+in inipampa
+achi opoliuhca omolcauhca 
+in iteicneliliztzin ilhuicac cihuapilli 
+inic cencah huel tlamahuizolticaz in monextitzinoh 
+in nican ichantzinco tepeyacac
+
+
+
+
+Translation
+a lot is she,
+because,
+a lot was lost forgotten, 
+you blessings heavenly holy mother
+that is very holy you appear to us
+here in your home at Tepeyac.
+
+
+
+
+
+
+Notes:
+      * ca huel ye yehuatl in: for this very reason
+      * polihui: perder
+      * icnelia: to do a favor to someone, to look after one’s welfare
+      * omonexititzino > o + monexiti[a] + tzino + h(preterite)
+      * monexitia: to show something
+      * tlachihualiztli nocca reverential
+      * tzinoa - reverential
+      * inic: by the means of 
+      * cencah huel: very, exceedingly (andrews)
+      * tlamahuizolli: miracle
+      * tepeyacac: portion of a mountain, the peak of the mountain
+      * subdivision of an altepetl
+      * tepetl: 
+      * yacatl: nose, tip or portruding 
+      * c: relational word
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[07 Aysha] f. 18v, line 08, beginning with “inic”, to line 13, ending with “intlaitlaniliz”
+  
+
+Diplomatic
+08 Inic amo 
+09 cenca in iuh monequia quihual momachiltia quihual
+10 mo [cuititzin] nohua in i macehualtzitzihuan in huel
+11 in pampa on can omocaltitzino inic oncan quinmocaquililiz 
+12  inin netoliniliz inin patzmiquiliz  inin choquiz
+13 in intlaitlaniliz.
+
+
+Standard
+Inic amo cencah in iuh monequiya 
+quihualmomachiltia 
+quihualmocuititzinoh[ua] in imacehualtzitzinhuan
+        in huel in pampa oncan omocaltitzino 
+        inic oncan quinmocaquililiz
+        ininnetoliniliz
+        ininpatzmiquiliz
+        ininahoquiz
+        inin tlaitlaniliz
+
+
+
+
+Translation
+
+
+for that manner it is not what was needed,
+came to know, 
+came to acknowledge the sins your commoners,
+very much because they is home building going on,
+there is listening going on,
+their misery,
+their drowning,
+their tears/llantos,
+their supplications/petitions/requests/solicitations.
+
+
+Notes
+      * monequiya > monequi + ya(imperfect)
+      * Quihualmomachilia > qui + hual+ mo + machilia
+      * machiltia > causativo mati
+
+
+ex:
+huei nahuatl
+      * ti-tla-couh-ti-huallah > come along shopping
+      * ti-hual-tla-couh-ti-yah > hual… ya > both options are OK # split de huallauh
+huasteca
+      * ti-hual-tla-couh-ti-hualqui (you came along shopping)
+
+
+
+
+      *  Quihualmocuititzinohuan > qui + hual + mo + cuititzi + nohuan (reverential utilized when the “mo” is used for somethign else and is not reverential)
+      * cuitia: acknowledge ones failings        
+      * Imacehualtzitzihuan > i + macehual + tzi[n] (reverential) + tizihuan (plural possesed)
+      * omocaltitzino > cal+ti+tzino > to build you an honorable house (quenque monequi in “tzino” - > axcanah zan sustantivos?
+      * caltia > Calli Causativo > to build a house
+      * quinmocaquililiz > quin + mo + caquilia + z
+      * hear what others say
+      * netoliniliz > netoliliztli > poverty, misery
+      * ne (remanent of “mo” when word is altered) + tolinia
+      * tolinia: to suffer, torture
+      * patzmiquiliz> patz + miquili[a] + z > drown
+      * patz: -realted to water?
+      * miquilia > miqui (aplicativo) ： to die
+      * choquiz》
+      * choquiztli: tears, weeping, cries, howls
+      * tlaitlaniliz 
+      *  tlahtlaihtlani - to beg, mendigar> tlaitlanilia (reflexive in Molina)
+      * ihtlani: to ask to request, beg something
+
+
+
+
+lockhart + kartunnen: nahuatl in the 1600
+        kartunnen: grammar of gratitude: https://www.jstor.org/stable/1265239 
+
+
+
+
+quihualmomachtilia: 
+      * qui +hual +mo + machtilia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[08 Wilbert] f. 18v, line 13, beginning with “auh”, to line 16, ending with” quimottititzino”
+  
+
+Diplomatic
+13 Auh ynic quim mo miaquili quenmac / quin mocnelilliz
+14 neliliz ini tepalhuiliztzin in iuh ye omitto inic yehuatzin
+15 oquimolhuili oquimomaquili [y] nitlatoltzin inimacehualtzin
+16 Juan Diego in quimottititzino. 
+
+
+Standardized
+Auh inic quimomiaquilih
+  quimoneliliz in itepalehuiliztzin 
+in iuh ye omitto 
+inic yehhuatzin oquimolhuili oquimommaquiliz 
+in tlahtoltzin 
+in imacehualtzin Juan Diego 
+in quimottititzinoh.
+
+
+
+
+Translation
+by what means you increase/grow        ,
+how is it possible really/truly to your to have seen your favor (?)
+        thus was already seen
+by which means your revealing [revelation] was given,
+        the words to your macehual / commoner,
+        Juan Diego,
+                who saw your lordship. [to whom she revealed herself]
+
+
+
+
+concept, basic noun > verb （check campbell)
+
+
+concept: relational phrase
+
+
+in huasteca: nitlachixtoc (I am aware/  
+
+
+Notes
+      * inic: with, by the means of, con que para que
+      * quimomiaquili > Ø+qui + mo (reflex zo reverencial?) + miaquili + z (future)
+      * miaquilia: incrementar, incrementar, multiplicar （kartunnen)
+      * quimocnelilliz > qui + mo + [i]cnelia + liz
+      * icnelia
+      * incnotl> axcanah zan orphan, zanpampa tlen in telpocatl tlen monequi cuitlahuilia tlen in altepetl
+      * quenmach
+      * quemmach: How is it possible? es posible?
+      * itepalehuiliztzin > i + tepalehuiliz[tli] + tzin (reverential)
+      * tepalehuiliztli: favor, socorro
+      * palehuia: ayudar
+      * nelliliz > nelli + liz 
+      * nelli: something true, certain
+      * in iuh: so that, thus (andrews)
+      * ye: already, intensifier
+      * yehuantin: ellos
+      * o+mitto  〉 o (tlen panoc marker) + Ø+m[o] (reflex zo reverencial?) + itt[a] +o (?)
+      * itta: to see
+
+
+      * itta: to see, or to consider
+      * nicmati > nicmatqui > pres perfect: nicmattoc   ni-c-mat-t-o-c
+
+
+      * o+quimolhuili:  o (tlen panoc marker) + Ø+ qui + mo (reflex zo reverencial?) +[i]lhuili
+      * ilhuilia > ilhuia: take counsel with oneself, to reveal something to someone
+      * “maca” zo “ilhuia” NOCHIPA quipixqui ome objects
+      * reverential “mo.. lia” 
+      * oquimommaquiliz > o (tlen panoc marker) + Ø+ qui + mo  (reflex zo reverencial?) + maquilia
+      * maquilia > maca > dar
+      * nitlahtoltzin > ni + tlahtol[li] + tzin (reverential)
+      * tlahtol: word
+      * in imacehualtzin: ini[n] + macehual + tzin (reverential)
+      * macehual: commoner
+      * quimottititzino > Ø+qui + mo (reverential) + [i]ttiti[a] + zinoh (reverential)
+      * ittitia: to appear to someone, to reveal oneself (causativo)
+
+
+
+
+
+
+
+
+[09 Marlis] f. 18v, line 16, beginning with “Auh”, to line 19, ending with “motepozpachoz”
+  
+
+
+
+
+
+
+
+      * 
+
+
+
+
+
+
+
+
+
+
+
+#Xopantla_pan_IDIEZ_2026
+
+
+original links by John
+
+
+      1. resources
+      1. Grupo de estudios CEMA USP
+      2. course syllabus
+      3. Full Drive
+
+
+
+
+
+
+      1. Paxalohquetl
+      1. Tequitl
+      1. noamatl
+      2. Johnamatl
+      2. Paleography
+
+
+
+
+
+
+
+
+#Fall_2026
+
+
+25/8/2026
+
+
+Class Zoom link: https://us02web.zoom.us/j/82437278501 
+
+
+      * Drive
+
+
+      1. 1Jacara_Tlapohualiztli
+      2. 2Codex_Osuna
+
+
+
+
+
+
+#1Jacara_Tlapohualiztli - Jacara
+
+
+      1. Paleography
+      2. Tequitl
+
+
+      * affix: attached to another object
+      * “cheat sheet” of prefixes
+      * ni- (sub) mitz- (obj) -on (dir) -no (reflex) | te (non-specific human) tla- (non-specific general)
+
+
+[01 Sofia] folio 193, lines 01-04
+
+
+Paleography
+[01] Nochalchiuh tlazo Piltze,
+[02] No teoxiuhtzin, no quetzaltzin,
+[03] No tlazoa xochicozqui,
+[04] Nepyolloca tzicuehualtzin
+
+
+Standardized
+Nochalchiuhtlahzopiltze,
+Noteoxiuhtzin, noquetzaltzin,
+Notlahzoaxochicozqui,
+Nepyolloca tzicuehualtzin,
+
+
+Translation
+My jade-like precious child,
+My precious jade, my precious quetzal,
+My loved feather ornament,
+My pearly splinter / child,
+
+
+
+
+
+
+Notes
+      * nochalchiuhtlahzopiltze
+      * no + chalchi[huitl] + uh + piltze
+      * chalchihuitl: turquouise
+      * teoxihuitl > precious green stone
+      * noquetzaltzin
+      * quetzalli
+      * quetza : to standup
+      * -lo (passive) > stood up
+      * quetza-l-li (sustentativador): something stood up
+      * cozcatl: ornament
+      * possessed -cozqui
+      * nepyollocatzicuehualtzin:
+      * n[o] + ep[a] + yollo[tl] + ca+ tzicuehual + tzin
+      * epyollohca: a pearl
+      * yollotl - ca
+      * yoli: to live
+      * eptli: oyster
+      * nepanoa: to intersect, to cross, join together
+      * tzicuehualli: splinter (patientive noun)
+      * tzicuehua > to splinter, chip off > tzicuehua -lo (verb becoming impersonal) 
+      * tzicuini: to leap, heart to beat
+
+
+
+
+[02 Chase] folio 193, lines 05-08
+
+
+Diplomatic
+[05] Ynin noyhectenonotzal,
+[06] Mo yollotica xiccaqui,
+[07] Yn tlein axocan nimitzylhuiz,
+[08] Mo tlalnamitpan xichalli.
+
+
+Standardized
+Inin noyectinohnotzal,
+Moyollotica xiccaqui,
+In tlein axcan nimitzilhuiz,
+Motlanamicpan xictlalli
+
+
+
+
+Translation
+This my good advice,
+your heart needs to listen,
+that today I will counsel you,
+Place it in your memory.
+
+
+
+
+Notes
+      * inin
+      * no + yecti +nohnotzal > noyectenonotzal
+      * yecti: to become good
+      * nohnotzal: to call someone in a conversation
+      * tenohnotzalli: sermon
+      * Moyollotica: Mo + yollo[tl] + ti + ca
+      * xiccaqui > xi + c + caqui
+      * In tlein: 
+      * nimitzilhuiz > ni + mitz + ilhui[a] + z
+      * I will take your counsel
+      * motlalnamicpan: mo + tlalnamic +pan > in your memory
+      * namictia: to get married
+      * namiqui: to go to meet (pret namic)
+      * tlalnamiquilizltli: memory, recollection
+      * xictlali: 
+      * tlalia: poner 
+
+
+*nahuatl only has 1,500 morphemes. need various combinations
+      * Paper on relational words
+
+
+
+
+[03 Aysha] folio 193, lines 09-12
+  
+
+
+
+Diplomatic
+09 Ca nelhuel onxixitintoc
+10 Mo yollihuallo xicmati
+11. Auh monequi nopiltze
+12 Ca huelzenca [  ]matiz
+
+
+Standardized
+Ca nelhuel onxixitintoc
+Moyollihuallo xicmacti
+Auh monequi nopiltzin
+Ca huelcencah ihmatiz
+
+
+Translation
+
+
+
+
+Notes:
+      * Ca: indeed, why, 
+      * onxixitintoc > on + xixiti[a] + n + toc > indeed they will have crumbled
+      * xixititza: to crumble
+      * Moyollihuallo > mo + yoll[otl] + ihual + lo (passive)
+      * yollotl: heart
+      * ihualia > ihua: to send someone
+      * xicmati> xi + c + mati
+      * mati: saber
+      * auh: introduces new concept
+      * monequi > 0 + monequi > he/she needs
+      * monequi: to need
+      * nopiltzin > no + pil[li] + tzin > my little one
+      * huelcencah > huel + cencah
+      * huel> augmentative
+      * cencah> same
+      * ihmatiz>         
+      * ihmati: to be careful with what one does, know how to do something well
+
+
+[07 Hailee] folio 193, lines 25-28
+  
+
+Diplomatic
+25. Piltli, Y lspirity Sancto
+26 Yzeltzin Dios Tlatohuani:
+27 Ticmotlazotlatilizqui
+28 Ympan mochtin[ ] Ym tlamantim
+
+
+Standardized
+Pilli, in Espiritu Santo,
+Iceltzin Dios Tlahtohuani:
+Ticmotlazohtlailizqui
+Inpan mochtin[  ] in tlamantin
+
+
+
+
+Translation
+Lord, Holy Spirit,
+His son Dios Lord, 
+tu vendras a amarlo,
+ellos [lo haran] sobre todas las cosas.
+
+
+
+
+Notes:
+      * Piltli > Pilli
+      * Honorable / Holly
+      * l + tl > assimilated into “ll”
+      * iceltzin: i (3rd person singular) + celti(c) + tzin (hon/rev) > his only son / su fruta
+      * celtic: planta o fruta tierna
+      * celti: hijo unico
+      * Tlahtoani: tlahtoa + ni (  )
+      * tlahtoa: to speak
+      * ticmotlazotlailizqui > ti (2nd person, sing) + c + mo (rev) + tlazohtla + ili[a] (applicative) + z (future singular) + qui > tu vendras a amarlo
+      * tlazohtla: to love oneself
+      * Mochtin > mochi + ti + n > todos
+      * inpan > in (ininhuantin) + pan > sobre ellos
+
+
+
+
+
+
+[08 Wilbert] folio 193, lines 29-32
+  
+
+
+
+Diplomatic
+29. Amo ticmonelyhtalhuiz
+30. Y theochipauhca tocatzin
+31. Tlapicpan, ma camanalpan
+32. Ca niman amoma qualli
+
+
+Standardized
+Amo ticmonelihtalhuiz
+Iteochipauhca tocatzin
+tlapicpan, ma camanalpan
+Ca niman amoma cualli
+
+
+
+
+Translation
+you will not speak
+god’s powerful word 
+in vain, in jest
+right away, indeed not well.
+
+
+
+
+Notes:
+
+
+      * ticmonelihtalhuiz > ti + c + mo (reverential) + nel + ihtalhui[a] + z (fut) > you will not speak
+      * ihtalhuia: to speak about someone 
+      * iteochipauhcatocatzin > teo[tl] + chipa[hua] + uh  + ca
+      * chipahua > pure
+      * la fuerza de dios
+      * tocatzin > toca[tl] + tzin (
+      * name (rev)
+      * tlapicpan > tlapic + pan > in vain
+      * tlapic: en vano, falsely, sin proposito (kartunnen) in the manner of an imagined thing (andrews)
+      * -pan (Relational Suffix / Adverbializer): 
+      * -pan often means "on top of" or "in a place" with physical nouns (e.g., tlalpan "on the ground")
+      * when attached to abstract nouns or states, it forms adverbial expressions of manner or condition (meaning "in," "on," or "by way of")
+      * ma: 1) “que” -> optative, indirect command 2) 
+      * camanalpan> camana[lli] + pan > in jest / as a joke 
+      * camanalli: joke
+      * Tlacamaneloa: to mumble
+      * -pan (Relational Suffix / Adverbializer): 
+      * -pan often means "on top of" or "in a place" with physical nouns (e.g., tlalpan "on the ground")
+      * when attached to abstract nouns or states, it forms adverbial expressions of manner or condition (meaning "in," "on," or "by way of")
+      * niman: right away, luego
+      * amoma > in amo mach > certainly not, indeed not
+      * andrews (pg 579) > in amo mach iuh amomachiuhqui 
+      * amo: no / not
+      * mach
+      * it is said that, it appears
+      * very much indeed
+
+
+
+
+monequi nimomachtia mach tlen “relational words”
+
+
+
+
+[09 Verónica] folio 193, lines 33-36
+Diplomatic
+33 Yhcuac ton calaquiz theopan
+34 Mahuel zenca tonmimatiz
+35 Ca nel Y theopanchantzinco
+36 Campa huel titlatheomatiz
+
+
+Standardized
+Ihcuac toncalaquiz teopan
+Mahuel cencah tonmihmatiz
+Ca nel iteopanchantzinco
+Campa huel titlateomatiz
+
+
+Translation
+
+
+
+
+Notes
+
+
+      * ihcuac: when
+      * toncalaquiz > ti + on + calaqui[a] + z
+      * teopan: church
+      * mahuel: “very
+      * cencah: close
+      * tonmihmatiz > ti + on mimati[a] + z
+      * ca nel
+      * iteopanchantzinco > i + teo + pan + chan[tli] + tzinco
+      * campa
+      * huel
+      * titlateomatiz > ti + tla + teo[tl] + mati[a] +z 
+
+
+
+
+[10 Nadia M] folio 193, lines 37-40
+  
+
+
+
+Diplomatic
+37. Matiquim mahuiztilizqui
+38. Mo thatzin, Yhuan mo Nantztin 
+39. Zenca Colochohualiztica
+40. Mahuel xiquim tlacamati
+
+
+Standardized
+Ma tiquimmahuiztiliqui
+Motahtzin, ihuan monantzin
+cencah colochohualiztica
+Mahuel xiquintlacamati
+
+
+Notes
+
+
+      * Ma
+      * tiquimmahuiztiliqui> mati+quim + mahuizti + li[a] + qui
+      * Motahtzin > mo + taht[li] + tzin
+      * ihuan
+      * Monantzin > no + nant[li] + tzin
+      * cecah
+      * colochohualiztica > colocho[a] + hual[lauh]iz + ti + ca (instrumental relational word, “by means of”)
+      * colochtli
+      * coloch-ahui: “to become curly or wrinkled”
+      * coloch-ti-c > curly
+      * -yohua to be come a certain way
+      * pan huaxteca: ahhuatl (thorn) > ahhua-yo-hua: “to become thorny” > “i’m itchy”
+      * colochyohua > “to bend over” > to be humble > humility
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[11 Marlis] folio 193, lines 41-44
+
+
+  
+
+  
+
+Diplomatic
+41. Mochtim xiquim tlacayhta
+42. Ym huehuetquih, Yllamatquih:
+43. Ca Yntla (huel/nel)yuhqui ticchihuaz
+44. Tiquim momazehuiz mihactim
+
+
+Standardized
+Mochtin xiquintlacaitta
+In huehuetqueh, ilamatqueh:
+Ca intla huel (nel) iuhqui ticchihuaz
+Tiquimomacehuiz miactin
+
+
+Translation
+Todos los consideren,
+los ancianos e ancianas mujers,
+Si de esa manera lo haremos,
+Nosotros mereceremos mucho.
+
+
+
+
+
+
+Notes:
+      * mochtin: todo
+      * xiquintlacaiita > xi + quin + tlacaiita
+      * tlacaitta: to acknowledge, to consider someone
+      * huehuetqueh > 
+      * huehhuet > huehhueh
+      * ilamatlqueh
+      * ilamat: old woman
+      * intla: si, conjuncion condicional
+      * iuhqui: in such a way
+      * ticchichuaz > ti + c + chihua + z
+      * Tiquimomahcehuiz > ti + qui + mo + macehui + z
+      * mahcehua: to deserve, merecer
+      * Miactin: very much, many
+
+
+
+
+
+
+
+
+________________
+
+
+
+
+[12 Robert] folio 193, lines 45-48
+  
+
+Diplomatic
+45. Tlazo tetheochihualiztim
+46 Yncayotzin dio Yamanquih
+47. Ayac Xicnahualcocoli,
+48 Amono xictlahueltlahui
+
+
+Standardized
+tlazo teteochihualiztin
+Inca iyohtzin (tlen quipiya diacritic) Dios yamanqui
+Ayac xicnahualcocoli
+Amono xictlahueltlahui.
+
+
+Translation
+beloved blessings
+god’s soft flesh,
+no one give negative 
+
+
+Notes
+      * tlazo: something beloved
+      * teteochihualiztin > te + teo + chihua + liz (turns verbs into nouns) + tin (plura)
+      * teochihua > tlen tlamachtiliztli > “to bless”
+
+
+CONCEPT: tlen tlacuepa in tlachihualiztli teochihua tlen ica tlahtoltocaliztli
+“patientive noun” transformation _ NEED TO learn this
+te-teo-chihua > + non-active suffix -lo > passive: teochihualo ‘sb is blessed’
+                                                        > patientive noun: teochihualli ‘sth/sb blessed’
+       > impers: te-teochihualo ‘there is blessing of people happening
+                                                               > patientive noun: te-teochihualli ‘sb blessed’
+
+
+
+
+
+
+
+
+
+
+      * inacayotzin: i + nacayo[tl] + tzin
+      * nacayotl: something pertaining to flesh
+      * iyohtzi > iyoh + tzin > only, solo
+      * iyoh: solo
+      * iyohpa: once and no more
+      * yamanqui
+      * yamania: to soften, ablandar
+      * yamanqui: something soft, delicate
+
+
+need to understand concept: Preterite agentive
+
+
+      * Ayac: no one, ninguno
+      * xicnahualcocoli > xi + c + nahual[li] + cocol
+      * nahualli: sorcerer
+      * cocolli: anger, hurt
+      * Amono > 
+      * ahmo: no
+      * ahno: neither
+      * xictlahueltlahui > xi +c + tlahuel + tlahui 
+      * tlahuia: light a candle
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[13 Saúl] folio 193, lines 49-52
+  
+
+
+
+Diplomatic
+49. Mamochtim  xiquimtlazotla
+50. ca nel mohuampohuamcattih;
+51 Yntla tiyolyhtlacoloz
+52 Amo Ypampa ximqualani
+
+
+Standardized
+
+
+
+
+
+
+
+
+[14 ] folio 193, lines 53-56
+  
+
+
+
+
+
+________________
+
+
+
+
+2. #Codex Ossuna
+Legal dispute tlen ica macehualmeh zo tlanahuatini 
+
+
+      1. Drive
+      1. Tequitl
+      2. Paleograhy
+
+
+
+
+[01 Lily] folio 6r to 7r
+Diplomatic
+6r
+Ytenex cezontli ypan matlactecpantli ymomamato yna mo tlaxtlahuillo.
+6v
+Ytenex castoltecpantli ypan otecpantli ypan matlactletl yna 
+motlaxtlahuillo y momamatu
+
+
+7r
+01 Ymic moquezteteramitl ayamotlaxtlahua ynitlapixcahua y totlato
+02 caus y Su mag y Tesorrero y condadoz.
+03 Ymemotatacac acalotli ynopa ytztapallapa ayamo [quintlaxtla]
+04 Yn macehuanltin y Juan Depuepa (?) yn mayordomo yn iglesia.
+
+
+Standardized
+6r
+Itenex cenzontli ipan matlactecpantli in momamato in ahmo tlaxtlahuilo 
+6v
+itenex caxtoltecpantli ipan otecpantli ipan mahtlactetl in ahmo tlaxtlahuillo in momamato.
+
+
+Inic moquetz tehtenamitl ayamotlaxtlahua in nitlapixcahua in totlatocauh Su Majestad, in Tesorero, in Condadoz in Fadoz.
+
+
+Imemotatacac acalotli inopa Itztapalapa ayamo quintlaxtlahua in macehualtin in Juan de Cuenca, in mayordomo in iglesia.
+
+
+
+
+Notes:
+      * itenex: i + tenex
+      * cen-tztonli
+
+
+      * tenex: cal/lime
+      * centzontli > 400, a bunch of grass
+      * tzontli: head of hair
+      * mahtlacteplantli: mahtlac[tli] + tepantli > 200
+      * mahtlactli: 10
+      * -tecpantli: when preceeded by a number means that many units of 20
+      * momamato> mo + mama + to (purposive > to)
+      * mo 
+      * mama > to carry a package on one’s back
+
+
+
+
+[02 Rebecca] folio 7v
+
+
+  
+
+  
+
+
+
+
+
+Diplomatic
+03 Y castilteca attesmic yhuan Regidores y niqnitemacamaca tlalli y nica
+04 Mexico y tocalla y inquitetezozona estaca y nitoca Jua & Saldana 
+05 Ynaca ypanicac ynicaltzin ynitlaltzin y macehualtzintli y ecuely e
+06 Initetezozona y quahmitl y Juan de Saldana auh y macehualtzintli
+07 cenca mochoquilia y capa quimomohniquiliz ynipilhua 
+08 tzitzin y capa omotlalizq
+
+
+Standardized
+In caxtiltecah alcaldes ihuan Regidores ni quintemahmaca tlalli 
+In nican Mexico in tocalla in inquitehtetzotzona estacah in nitoca Juan Saldana
+In ahca ipan icac inicaltzin initlaltzin in macehualtzintli. 
+Ye cuel ye initehtetzotzonah in cuauhmitl in Juan de Saldana.
+Auh in macehualtzintli cencah mochoquilia in campa quimonmohuiquiliz.
+Inipilhuatzitzin in campa omotlalizqueh. 
+
+
+
+
+
+
+Notes:
+      * caxtilteca: caxtil[ia] + tecah  
+      * Spanish
+      * tecah  > ending replaces -tlan in place names to yield “resident of, person from” (shows belonging)
+      * quintemahmaca > quin + te + mahmaca 
+      * mahmaca: divide something within several people
+      * tocalla > to + cal[li] + lah > cluster or collection of houses / in or around our houses
+      * -lah: place of abudance
+      * alternative spelling: cala
+      * inquitehtetzotzona > in + qui + tehte + tzotzona > strike laying down or strike repeatedly with a rock (? hammer)
+      * tehteca: to lie down
+      * teca: to stretch oneself out
+      * tetl: stone
+      * tzotzona: to strike someone, to beat something
+      * ahca: 
+      * Ye cuel
+      * “ma ye cuel / ma ye cuel eh” -Onward > expression of hurry or haste
+      * cuel: already
+      * Cuauhmitl
+      * cuahuitl ‘wood’ could write it as cuauhmitl 
+      * mitl ‘arrow, dark, also a measurement’
+      * quimonmohuiquiliz > qui+m+on + mo + huiquili[a] + z
+      * Huiquilia: to carry something
+
+
+Reference: diccionario de autoridades - nican? https://webfrl.rae.es/da.html ? 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[03 Hailee] folio 8r to 9v, line 02, ending with “anmochihua”
+  
+
+  
+
+Diplomatic
+01 Yniquac yaq florida y mexica tenocha ytiacahua yhuan y cequintin y tleco
+02 pipiltin yn tlatoque y pilhuan catca y nopa, omomiquilito yhuan cequintin 
+03 ohualmohuilcaque atle y tlaxtlamil mochiuh. Atlequinmomaqmiliq. 
+04 Y mitlapixcahua y totlatucauq y [humap] y milca [moyoticalte]
+05 mexico y J Serrero y condados y fados.
+
+
+Standardized
+
+
+In ihcuac yahqui Florida in Mexica Tenochca in tiahcahuan ihuan in cequintin in tlehco pipiltin 
+in tlatohque in pilhuan catca. In nopa momiquilitoqueh ihuan cequintin hualmohuilcauhqueh. 
+Ahtleh in tlaxtlallhuil mochiuh.
+Ahtleh quinmomaquilihqueh in itlapixcahua in totlahtocauh in Su Majestda 
+in nican moyetzticateh Mexico in Tesorero in Condador in Factor.
+
+
+Would be a fireman: yizquia
+Used to be: yehca
+
+
+Translation
+
+
+
+
+Notes:
+      * In ihcuac: when
+      * Yauhqui: ya[hua] + uh + qui (preterite)
+      * Tiahcahuan > brave men
+      * Tiahcauh: someone brave
+      * Cequintin: algunos
+      * Tlehco:
+      * tlehco: to ascend, subir
+      * Pipiltin: pipil + tin (plural, reverential)  >little boys
+      * Pipil: boy
+      * Tlatohqueh: lords
+      * In pilhuan: nobles
+      * Catca
+      * Momiquilitoqueh > mo + miqui + lih [a] + to + queh
+      * Hualmohuilcauhqueh > hual (huallauh) + mo + huil + cauh (dejar) + queh > fueron quedar alla?
+      * Ahtle: it is nothing
+      * moyetzticate: reverential of verb to be
+      * Moyetzticah (singular) > moyetzticateh (plural) - they were
+      * Moyetzticatca (singular) > moyetzticatqueh 
+
+
+Haplology: when repeated syllables, over time the “repeated” syllables, get collapsed
+
+
+
+
+
+
+
+
+
+
+
+
+[04 Sofía] folio 9v, line 02, beginning with “y axcan”, to line 10, ending with “tequilizq̃”
+  
+
+Diplomatic
+02 Yn axcahn 
+03 achtopa cenca ypan xitlatoaca y doctrina cristiana mamochi
+04 tlacatl. Quimati y intla yecoltillocatzin. Y toteu Dios. Auh 
+05 catepan ypanatlatozque y mitla yecoltilloca. Y totlatocauh 
+06 y Su Majestad y t [Cequin] monequiltia. Ynitetzinco monequi
+07 y panatla tozq huellanquimo cuitlahuizque auh
+08 y [nixequieh] tlacatl. Y macehualtzintli heullaquimocui
+09 tlahnizq onquitlacotlazqueh ayaca catla pictli anquitlazo
+10 tequilizquehh yhuan huellanquimocnitlahnizque ynic mo[hi]
+11  tlacatl. Elimiquiz ayactlatzin[h]tinemiz.
+
+
+Standardized
+In axcahn,
+Achtopa cenca ipan xtlahtocan in doctrica cristiana mamochi tlacatl
+Quimati in itlayecoltillocatzin. In toteu Dios. Auh zatepan ipan amotlahtozqueh
+
+
+
+
+Notes:
+      * Zatepan: afterwards, later, al cabo
+      * Tlayecoltillocatzin> tla + yectol[tia] + lo (passive) + ca (ligature) + tzin (reverential) > cualli tlahtol tlen exercise
+      * Tlayecoltia: to provide for
+      * Yecoa: experimentar algo, hacer guerra
+      * Tlayeltillo (to be served)
+      * Ca - 
+      * Tlayeccolli: finished work
+
+
+
+
+
+
+[05 Chase] folio 9v, line 10, beginning with “yhuan”, to folio 10v
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Diplomatic
+10 yhuan huel anquimocuitla huizq. Ynic mochi
+11 tlacatl. Elimiquiz ayac tla[  ]tinemiz
+02 atlaqualli y patiuh dynamo quinamaca macehualti y Luis
+03 c/za quipia. Y tomines ynic omocetlalito. Y temochi
+04 [  ]cepohualli [pos] ypan nahni[pos] ypan nahnitomin ypan
+05[  ] tomin ypan cetzontli cacahuatl. Ypan caxtolpohualli
+06 cacahuatl. Unitlaxtlahuayayin y Senor Visorrey yn omiquili
+
+
+Standardized
+Ihuan huel anquimocuitlahuizqueh. Inic mochi tlacatl elimiquiz. Ayac tlal[  ]tinemiz
+[zacatlacualli] in ipatiuh inahmo quinmacah macehualtin in Luis zan quipiya in tomines inic mocetlalitoqui. 
+In temochi [chicua]cempohualli pesos ipan nahui pesos ipan nahui tomin  ipan [  ] tomin ipan centzontli cacahuatl.
+Ipan caxtolpohualli ipan cacahuatl. 
+In itlaxtlahuayantzin in Senor Visorrey in miquiliquih
+
+
+1) Note: need examples of butterfly structures from the texts
+2) xiccui achtoui ejemplos
+3) changing a verb from itransitive to intransitive 
+        Ixtlahui “to be paid, compensated”, ixtlahua, nitla “ to pay NEED TO LEARN THIS
+4) monequi tlanahuatini pan quicuepa tlachihualiztli pan tlatocaliztli e “inverso”
+        
+
+
+Notes:
+      1. Anquimocuitlahuizqueh: 
+      2. Elimiquiz: 0 + elimiqui[a] + z
+      1. Elimiquia: to till the soil
+      3. In i- tla- xtlahua - ya -tzin -0
+      1. Ixtlahui “to be paid, compensated” > ixtlahua, nitla “to pay”
+      1. Tlaxtlahuilli > payment
+      2. > 0-tla-xtlahua-0 
+exemplo1:
+Yoli “to come to life”
+> impersonal: yoli-hua > for coming to life to happen + -ni {customary present tense} 
+        >yolihuani “instrument to come to life”
+        > possessive> no-yoli-ya “my instrument for coming to life” > the soul/life force
+                > ??? WS tlahtlaniliztli: quenque - ya?
+
+
+Exemplo2:
+Tlamachtiquetl > tlamachtiani? cencah?
+ 
+-yan relational word - [the time or place of the performance of an action] ? quenque?
+      * Itlamiyan metztli > the end of the month
+      * I-tlami-ya: The instrument of ending
+      * I-tlami-ya-n: ‘the place which is its instrument for ending [instrumentive noun]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[06 Aysha] folio 11r
+  
+
+Diplomatic
+01 Ye mahuilxihuitl yna ocmohuallauh yn intlacallaquil
+02 yn iztacalco yn itechpohui altepetl y ciudad, mexico
+03 quim mo axca y nohualla y ni
+04 tlacalquilitzin y Rey Su Mag
+05 nauhxihuitl y namotlacalquica
+06 yinztacalco opa mani ynicahallocahua
+
+
+Standardized
+Ye mahuilxihuitl in aocmo huallauh in intlacalaquil
+In Iztacalca in itech pohui altepetl in Ciudad Mexico (mexih-co)?
+Quin iuh axcan in ohuallah. In ni
+Tacalaquilitzin in Rey Su Majestad
+In iztacalco ompa mani yn icaballocahuan 
+
+
+
+
+Notes:
+      * Ahoc: no longer
+      * Ayocmo
+      * Iztacalco:
+      * Iztac + cal[li] + co > place of white house
+      * Iztac + cal[li] + -ca [morpheme > mean “entity”]
+      * Iztacalcalt > resident of iztacalco
+      * Iztacalcah > residents of iztacalco
+      * Tlahtlaniliztli:
+      * Tla-ca-tl > [tla] > iztac + ca + tl ?
+      * Itech 0+pohui > i + tech  0+pohui
+      * Pohui: to belong or pertain 
+      * Example in Huaxteca
+      * Itech pohui “to pertain to”
+      * Mecoz totechpohui (huaxteca has fused because really you cannot possess a verb)
+      * Nohuallayoni >my way/means of coming
+      * No + hualla [auh] + yo + ni
+      * -yo: non-active, passive word suffix -o/-lo (similar) 
+      * -ni: customary agentive, nomalizing suffix
+      * Quiniuh: recently, for the first time
+      * Tlacalquilitzin: 
+      * Tlacalaquia: to pay tribute [axnicitta tlen Kartunnen]
+      * Tlacalaquih  -que - h 
+      * Tlacalaquih  -ca -h (plurperfect)
+      * Ompa
+      * There
+      * Mani: for something flat to cover a surface
+      * Icahuayocalhuan > i + cahuayo + cal[li] + huan
+      * -huan is wrong since -huan for some reason cannot be used in inanimate objects? NEED TO LEARN!
+
+
+NOCCA: relational words, need to learn this definition 
+
+
+Eyi tlamantli in tlahtocaliztli axquipiya tzontlami
+      * Possessed 
+      * Part of compound word
+
+
+      * Acaquilpan:
+      * Aca - quil - pan 
+      * aztahuacan: 
+      * aztatl, huah
+      * Nexticpac:
+      * nextli , icpac
+      * Teteppilco > tetelli (mound, pyramid), pil, co
+      * Tepetlatlzinco > tepetlatl (tetl, petlatl)
+  
+
+	  
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[07 Ben] folio 12v, up to line 14
+  
+
+Diplomatic
+      1. Melchior Diez
+      2. Y ilpitoca San Diego
+      3. Macatlaquali
+      4. Yztacalco cuallohmeh
+
+
+________________
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[08 Saúl] folio 12v, line 15 to folio 13r, line 08
+  
+
+  
+
+
+
+
+
+
+
+[09 Nadia C] folio 13r, line 09 to the end of the folio
+  
+
+  
+
+
+
+
+
+[10 Ana] folio 37r to 37v
+
+
+  
+
+	  
+
+	  
+
+	
+
+
+
+[11 Wilbert] folio 38r to 38v, ending with line 4
+38r
+
+
+  
+
+	  
+
+	38r
+Diplomatic
+01 Tecpancalli Mexico
+02 xytlatlachpana ytecpan ytlatoca matlactli tlacatl y [toqc]
+03 pouhtica ygovernacio. Auh y naxca. Aocmo yzqui [yhual]
+04  auh y cihuatl. Nomatlactli tlacatl y hualtiztiuh tecpa[n]
+05 governacio. Auh ynaxca, aocmo noyzqui y huallauh
+
+
+Standardized
+Tecpancalli Mexico
+Xintlahtlaxpanah in tecpan.
+In tlahtocan mahtlactli tlacatl in [toqui [tla]pouhtica in gobernacion. 
+Auh in axcan, aocmo izqui in huall[auh] auh in cihuatl no matlactli tlacatl in hualtiztiuh tecpan in gobernacion. 
+Auh in axcan, aocmo no izqui in huallauh
+
+
+Translation
+Mexican Palace
+Sweep the palace. 
+In the palace, ten men were assigned to gobernacion, 
+As for now, no longer many came, went a woman, also ten men went to grind maize at the palacio de gobierno.
+As for now, no longer as many came,
+
+
+Notes:
+      * Tecpancalli > tecpan + calli > palace, casas reales
+      * Tecpan: > teuc[tli] > tec+ -pan (dentro /sobre) > casa real
+      * Teuctli: lord
+      * xintlahtlaxpana> xi (imperative) + [i]n (second person plural ?) + tlah + tla + ichapana + h > sweep
+      * Ichpana > to sweep
+      * Tlahtocan > palace
+      * Tlahto[a] + h (preterite combining form) + -can  (locative always attaches to preterite)
+      * Tlahtoa + -ni (present agentive) 
+      * -can: locative
+      * Mahtlactli: ten
+      * Tlacatl: men
+      * Gobernacion: [governors palace]
+      *            * Molina
+         * Tepacholiztli: pachoa > to be gathered
+         * Teyacanaliztli: privilege, advantage, power authority
+         * [tla]pouhtica > po[hua] + ouh (preterite combining form) + ti + ca > to be open/to be reciting / to be counting (kartunnen)
+         * Auh in axcan: Presently, as for now
+         * Auh in > when / 
+         * Axcan: today
+         * Aocmo: no longer
+         * Izqui: as much, many, so much
+         * In huallauh > came
+         * Huallauh: to come 
+         * Yauh > they went
+         * Ya: to go
+         * Cihuatl: woman
+         * No: also/tambien (Kartunnen)
+         * Tecpan governacion
+         * hualtiztiuh> hual (coming) + ti[ci] + z (preterite combining form) + tiuh (go towards something) > head in this direction
+         * Tici/ teci: grind maize
+         * tiuh - progressive motion
+         * In coaxteca: -ti > purposive 
+         * Auh in axcan: presently, as for now (see above)
+         * No izqui: so many times / as many (comparison)
+         * Edwards (pg 563)
+         * Izqui: as much as many
+         * No: also
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+38v
+  
+
+38v
+Diplomatic
+01 Y macatzito malco. Y ni [malaherda]. Espanolti ymca cacate y nintepacalco
+02 Y ye mochinti y nepapatlaca. Yn altepetlipantlaca y quilaca atle y tequi
+03 moqchihua. y cohua tequit yhua atle ytlacalaquil yn itechpohui
+04 yn altepetl y tripoto ynin mochihti qmimiloto qniopohuato y Juan Gallego
+
+
+Standardized
+Imacatzinco Marcos inalabardah.
+Espanoltin in oc ca cahcateh in intepancalco.
+In ye mochintin in nepapantlacah, In altepetl ipantlacah in quil 
+acah ahtleh intequi moquichihua. 
+incoatequitl ihuan,
+ahtleh intlacalaquil in itechpohuih In altepetl 
+in tributoh ininmochinti quimihmiloto quimopohuato in Juan Gallego.
+
+
+
+
+Translation
+
+
+Marcos’ hands in his halberd.
+The Spaniards still remain there in the walled garden.
+As for all of the various men, the town where they are from said 
+there is therefore nothing of their work to do
+Their communal work, and
+Nothing of their tribute of the town they belong to,
+all of their tribute was overturned and went to be counted by Juan Gallego. 
+
+
+
+
+Notes
+         * I + ma[itl] +ca + tzin (reverential) + co
+         * Ymactzinco: Lockhart pg 177 > “ in his hands”
+         * Malco > Marco
+         * Inalabardah (loan word)
+         * Alabarda > halberd
+         * Imalahuertah > i[n]+m (before a vowel - 3rd person plural) + alahuertah (loan word, in the orchard)
+         * Alahuertah: pg 210 - Lockhart
+         * Espanoltin > espanol + -tin (plural) > espanoles/Spaniards
+         * Espanolestin > Lockhart (pg 74) 
+         * In oc ca >  Inoc (still) + ca (is, to be?) > still remains
+         * Cahcateh
+         * Cah (reduplication) + cateh (ca > preterite plural) > they exist/they are
+         * Tepancalco > tepa[tli]n + cal[li] + co (locative) > walled garden
+         * Tepantli: wall, boundary, muro
+         * Tepancalli: house with stone or adobe walls, corral
+         * -co (in / at)
+         * In ye: 
+         * In ye: as for (Andrews pg 420)
+         * Ye > already
+         * mochintin  > mochi + -ntin (nominal plural animate) > todos
+         *  Nepepantlaca: nepepan  + tlaca[tl] + -h (nominal plural for words with vowel ending) > various people from OTHER nations/
+         * Nepapan: various, different
+         * Tlacah > men
+         * Altepetl > town / city
+         * Ipantlacah > ipan (on/on top of) + tlaca + -h (nominal plural for words with vowel ending) > of men
+         * Quil: it is said that / dizque
+         * Cencah > quitl (pan huaxteca nahuatl)
+         * Acah ( someone) zo “ancah” (therefore)
+         * Ahtleh: nada, nothing
+         * Moquichihua > mo (se) + qui  + chihua (to do) > hacerse
+         * Cohuatequitl > Coa[tl] > tequitl  > communal work (Kartunnen)
+         * Coatequitini > trabajar em obras publicas (molina)
+         * Coatl > nocca “twin” (palabra Cuate en MX) 
+         * Coatequitl > obra public
+         * Ihuan > i + -huan > and 
+         * -huan (in the company of)
+         * Intlacalaquil: > tlacalaquilli  > tribute, rent
+         * itechpohuih> I + tech + pohui + h > to belong to someone / to pertain to something
+         * Pohui: to pertain, to belong
+         * Ahtleh: nothing, nada
+         * tributoh : tribute (loan word)
+         * Quimihmiloto: qui +mihmilo[a] + to (purposive motion suffix, past)> went there to overturn it
+         * mihmiloa: to spill something, to turn
+         * Quimopohuato: qui + mo (honorific) + pohua + to >went to be counted 
+         * Pohua; to count
+
+
+
+
+
+
+
+
+[12 Vero] folio 38v, beginning with line 05, to folio 39r, line 05
+
+
+
+
+  
+
+	  
+
+	
+
+Diplomatic
+05 Y ninchan espanolti y tzahua y niquiti y yemochinti ynaltepetl
+06 pan tlaca ynepapantlaca ca mochinti q micuilo qpohuato y Juan
+07 Gallego, Ca amo no tle y tequiuh monoqchihua y cohuatequitl
+08 y Mexicatequitl yhuan amo no tle y tlacalaquil y nitechpohui
+09 ynaltepetl y tripoto
+
+
+Standardized
+In inchan espanoltin 
+in tzahua 
+in ihquiti in ye mochintin \pan tlaca in nepapan tlacah 
+ca mochintin quimicuilo quipohuato in Juan Gallego.
+Ca ahmo no tleh in tequiuh monoquichihua in cohuatequitl
+In Mexicatequitl ihuan ahmo no tleh in tlacalaquil in nitechpohui in altepetl in tributoh.
+
+
+
+
+Notes
+Ahmo no tleh: 
+
+
+
+
+[check out Chant to Chicomexochitl] - Sandstroem
+         * Ruiz de alarcon - on 
+
+
+
+
+
+
+
+
+
+
+
+
+[13 Nadia M] folio 39r, beginning with line 06, to folio 39v
+
+
+  
+
+	  
+
+	
+
+
+
+
+
+#Yale_Fall_2026
+
+
+https://drive.google.com/drive/folders/1O_GIzonz5PJLnp3Q48NOUTPGGnNqP4cm
+         * NAW
+
+
+tequitl        
+         * Yale group
+         * Beinecke - quenque?
+
+
+         * 24/9/2026
+         * Tlahtopamitl Ome
+         * 1/10/2026
+         * Tlahtopamitl Eyi
+         * Students
+         * Kendra Brewer - @ Yale
+         * Motequi pan tlaihcuiloquetl
+         * Estiven - Salvadorian (Pipil nahuatl)
+         * Jeff Pynes  - ex Utah 5 yrs IDIEZ
+         * Cecilia D Solis - 4 yrs of IDIEZ, website
+         * Alexa de La Fuente - Yale PhD
+         * Jaime Nunez - Salvador Varian
+         * Quihuica > she takes it
+         * Quihualhuica > she brings it
+         * - lia > applicative
+         * 8/10/2026
+         * Jeff Pynes > quipiya tlahuel tlaillamiquiliztli
+         * Quipiya in tehtemoliztamatl - https://www.academia.edu/35024341/_Quemman_huetzca_pehua_pepetlaca_inenepil_Rediscovering_Cipactli_s_Tongue_in_Huastecan_Oral_Tradition_and_the_Central_Mexican_Codices_American_Society_for_Ethnohistory_Conference_Winnipeg_Manitoba_14_October_2017  
+         * Relational Words
+         * Ipan Mocetuzama nicnemi
+         * Sofia ortiz
+
+
+
+
+Tlahtoltecpaniliztli
+
+
+Chamani: to sprout
+i -chaman-ca “god’s little sprout”
+
+
+ichamanca dios
+chamani ‘to sprout’ > past perfect tense: i-chaman-ca dios ‘god’s little sprout’ 
+
+
+### Summary: Functions of -ca in Classical Nahuatl | Form / Suffix | Grammatical Function | Primary Meaning / Role | Examples & Translations | | :--- | :--- | :--- | :--- | | 
+
+
+         * **-ca** *(or **-tica**)* | **Instrumental / Manner Postposition** | "by means of," "with," "through," "in the manner of" | **īca**: "by means of it / through him"
+         * • **cuchillotica**: "with a knife"
+         * • **colochohualiztica**: "in a curled/folded manner" 
+         * **-ca-** | **Preterit Agentive Combining Ligature** | Connects preterit-agentive stems to possessive endings (`-uh`), nominal suffixes, or verbs | 
+         *  **tlahtohcāyōtl**: "rulership / kingdom" (*tlahtoani* + *-ca-* + *-yōtl*)
+• **totequitlatocauh**: "our tribute overseer"
+• **qualan-ca-itta**: "to look upon someone angrily" | | **-cā** *(in **-loca** / **-lōcā**)* | **Passive Abstract Deverbal Nominalizer** | Converts passive verbs into abstract nouns representing an act, state, or service | • **tlayecoltīlōcatzin**: "revered divine service / worship"
+• **ītenquixtilocatzin**: "its being pronounced"
+• **īcualōca**: "its eclipse" (literally "its being eaten") | | **-ca** | **Active Action / Resultant State Suffix** | Forms abstract nouns from intransitive verbs denoting origin, result, or condition | • **īpēuhca**: "its beginning / origin" (from *pēhua*)
+• **mochipāhuaca**: "your state of cleanliness" (from *chipāhua*) | | **-ca** | **Pluperfect (Past Perfect) Tense Suffix** | Verbal suffix indicating an action completed prior to another past moment (*"had done"*) | • **ōniquihtohca**: "I had said it"
+• **ōilpica**: "it had become tied" | | **-ca** | **Frequentative / Onomatopoeic Verb Suffix** | Forms intransitive verbs from reduplicated or sound-imitative roots | • **tzitzilca**: "to shiver (from cold)"
+• **chachalca**: "to chatter / speak loudly" | | **-ca-tl** | **Associated Entity / Gentilic Noun Stem** | Noun matrix meaning *"entity associated with X"* or forming gentilics/ethnonyms | • **ācatl** (*ā-ca-tl*): "reed" (*"entity associated with water"*)
+• **Mexihcatl**: "Mexican / person of Mexico" | | **-cān** | **Locative Suffix** | Attached to preterit stems, numbers, or agentives meaning *"place of"* or *"in X places"* | • **cacchiuhcan**: "place where footwear is made"
+• **yēccān**: "at a good place / opportune time" | | **-can** | **Optative Plural Verbal Suffix** | Plural marker on optative / imperative verb forms (*"let us..." / "y'all..."*) | • **ximocquetzacan**: "stand up, y'all!"
+• **xipolocan**: "perish, y'all!" | | **ca** / **cah** | **Independent Particle / Stative Verb** | • **ca**: Emphatic / main-clause introducer (*"indeed," "for"*)
+• **cah**: Stative verb (*"to be in a place/state"*) | • **ca qualli**: "indeed it is good"
+• **nicān nica**: "I am here" |
+
+
+
+
+
+
+6 (22/10/2026)
+
+
+         * Ihca: standing
+         * Plays in IDIEZ
+         * gabriela salas- hidalgo google translate
+________________
+
+
+#tlahtoltecpaniliztli
+
+
+
+
+1. -liz / -liztli / -yotl > Patientive / Agentive / Action Nouns
+         * notlahtlaniliz: : how to turn cahcahua into a noun? Cahcauhliztli? Cauhcaliz? cauhcayotl?
+
+
+Tlacuepa pan tlathtoltocaliztli: 
+         * Cauhcahua > Intransitive, monequi OBJETO (te / tla / ne (reflex))
+         * (deverbal): -liztli (absolutive) / -liz (possessed) > cencah
+         *  deverbal (attaches directly to verbs) to form Action/Process Nouns ("the act of doing X") [Lockhart, passage 211, 304, 332].
+         * (denominal): -yotl
+         * -yōtl is denominal (attaches directly to nouns) to form Abstract Quality / Status Nouns ("-hood", "-ness", "-ship") [Lockhart, passage 211, 310, 340].
+         * (Note: -yōtl cannot attach directly to a verb stem like cāhcāhua. It attaches to nouns, e.g., tlācaxoxouhqui "free person" -&gt; tlācaxoxouhcāyōtl "freedom") [Molina 1880, passage 285, 328].
+         * Tlacuepaliztli (transformation)
+         * - Active Action Nouns - ("The Act / Process")(-liztli) attach to the present/imperfective stem (cāhcāhua- -&gt; tēcāhcāhualiztli) not the preterite stem [Andrews 2003, passage 28, 111].
+         * What it means: Focuses on the **abstract process, action, or condition** of doing something (equivalent to English *\-ing*, *\-tion*, or *\-ment*, as in *making* or *liberation*) [Andrews 2003, passage 118, 128; Lockhart, passage 447, 460].
+         * Typical Formations
+         * Uses derivational suffixes like **\-liztli** (unpossessed) / **\-liz** (possessed) attached to the present verb stem, combined with indefinite object prefixes like `tla-` (for things) or `tē-` (for people) [Andrews 2003, passage 128, 131; Lockhart, passage 447, 460].
+         * Examples: *tlachīhualiztli* ("the act of making/doing"), *tlamatiliztli* ("the act of knowing / knowledge"), *tēmācāhualiztli* ("the setting free of people / release") [Andrews 2003, passage 131, 133; Lockhart, passage 447, 460].
+         * - The preterite stem (cāhcāuh / tlacāuh) is used for 
+         * patientive nouns (the result or thing left behind, e.g., tlacāuhtli "space, room, left-over thing") [Karttunen 1992, passage 128, 177; Lockhart, passage 212, 307, 337]. ("The Thing Acted Upon")
+         * What it means: Focuses on the patient, target, or result of the verb (what is acted upon or produced) [Andrews 2003, passage 136; Lockhart, passage 447, 460].
+         * Typical Formations:
+         * Built from passive, nonactive, or truncated verb roots, commonly taking endings like -l-li, -tli, or -tl [Andrews 2003, passage 136, 138; Lockhart, passage 447, 460].
+         * Examples: tlachiuhtli ("a thing made / a creation"), tlanamactli ("a thing sold"), piyalli ("a thing cared for / a deposit / a charge"), malli ("a captive / person captured") [Andrews 2003, passage 138; Lockhart, passage 447, 460; Huehuei Nahuatl, passage 435].
+         *  or agentive nouns (tlacāhuah "owner/master of slaves") [Karttunen 1992, passage 128, 177]. Agentive Nouns ("The Doer")
+         * What it means: Focuses on the performer of an action (equivalent to English -er, as in teacher or baker) [Andrews 2003, passage 74; Lockhart, passage 450, 498].
+         * Typical Formations:
+         * Customary Present Agentive ( -ni ): Indicates someone who habitually or characteristically performs an action (e.g., tlahtoani "ruler / speaker", tlanamacani "vendor") [Andrews 2003, passage 109, 110; Lockhart, passage 451, 499].
+         * Preterit Agentive ( -qui / -c ): Built on the preterit verb stem to name someone who has performed or mastered an action (e.g., tlaxcalchiuhqui "baker / bread-maker", tlanamacac "seller", teōpixqui "priest / god-guarder") [Andrews 2003, passage 79, 86; Lockhart, passage 450, 498].
+
+
+Side-by-side
+
+
+Verb Stem
+	Agentive Noun (Doer)
+	Active Action Noun (Act)
+	Patientive Noun (Receiver/Result)
+	
+
+	         * Tlen pano: -ni
+         * Tlen panoc: --qui, -c
+	         * Uses derivational suffixes like **\-liztli** (unpossessed) / **\-liz** (possessed) attached to the present verb stem
+	         * passive, nonactive, or truncated verb roots, commonly taking endings like -l-li, -tli, or -tl
+	namaca
+ *(to sell)*
+	tlanamacac / tlanamacani
+ *"seller / vendor"* [Lockhart, passage 450, 498]
+	tlanamacaliztli
+ *"the act of selling"* [Lockhart, passage 447, 460]
+	tlanamactli
+ *"a thing sold"* [Lockhart, passage 447, 460]
+	chīhua
+ *(to make/do)*
+	tlachīuhqui
+ *"maker / doer"* [Lockhart, passage 451, 499]
+	tlachīhualiztli
+ *"the act of making"* [Andrews 2003, passage 133]
+
+
+	tlachiuhtli
+ *"a thing made / creation"* [Lockhart, passage 447, 460]
+
+
+	piya
+ *(to guard/keep)*
+
+
+	teōpixqui
+ *"priest / god-guarder"* [Andrews 2003, passage 86]
+	tlapiyaliztli
+ *"the act of guarding/keeping"* [Andrews 2003, passage 131]
+	piyalli
+ *"a thing kept / deposit / charge"* [Huehuei Nahuatl, passage 435]
+	mā
+ *(to capture)*
+	tlamahqui
+ *"capturer / hunter"* [Andrews 2003, passage 95]
+	tlamāliztli
+ *"the act of capturing"* [Andrews 2003, passage 131]
+	malli
+*"a captive / captured person"* [Andrews 2003, passage 138]
+	
+
+
+
+
+
+
+
+
+        
+         * tlananquilizltli
+         * Tecahcahualiztli: free someone, liberty
+         * Necahcahualiztli: free oneself
+
+
+
+
+
+
+### 1. Meaning of "cāhcāhua"
+In Classical Nahuatl, cāhcāhua (reduplicated form of cāhua) means to leave, abandon, let go, set free, or grant liberty to someone [Karttunen 1992, passage 93, 143].
+
+
+Related verbs in historical sources:
+- mācāhua (mā- "hand" + cāhua "let go"): "to release from one's hand, to grant license/liberty" [Karttunen 1992, passage 111, 161].
+- māquixtia: "to free, rescue, redeem" [Karttunen 1992, passage 111, 161].
+
+
+---
+
+
+### 2. Turning "cāhcāhua" into a Noun ("Liberty / Freedom")
+Because cāhcāhua is a transitive verb ("to free someone"), creating an abstract action noun requires attaching an indefinite object prefix (tē- for people, tla- for things, or ne- for reflexive "oneself") [Andrews 2003, passage 28, 111; Lockhart, passage 211, 305, 333]:
+
+
+- tēcāhcāhualiztli (or tēmācāhualiztli): "the setting free of people / liberty / release" [Andrews 2003, passage 28, 111; Lockhart, passage 211, 305, 333].
+- necāhcāhualiztli (or nemācāhualiztli): "self-liberation / setting oneself free" [Andrews 2003, passage 28, 111; Lockhart, passage 211, 304, 332].
+
+
+Other historical Nahuatl nouns for "liberty / freedom":
+- tlācaxoxouhcāyōtl / tlācaxoxouhcatiliztli: Molina's term for "liberty of a free person (not a slave)" [Molina 1880, passage 285, 328].
+- nemaquixtiliztli: "liberation / redemption / salvation" (from māquixtia) [Huehuei Nahuatl, passage 39; Karttunen 1992, passage 128, 177].
+
+
+---
+
+
+### 3. Grammatical Choice: -liztli, -liz, -yōtl, and Verb Stems
+
+
+#### A. -liztli vs. -liz (Absolutive vs. Possessed State)
+They are the exact same suffix in two different grammatical states [Lockhart, passage 211, 304, 332]:
+- -liztli = The unpossessed (absolutive) state (-liz + absolutive suffix -tli) [Lockhart, passage 211, 304, 332].
+  Example: tēcāhcāhualiztli ("liberty / the act of freeing people").
+- -liz = The possessed state (the ending -tli drops off when possessive prefixes attach) [Lockhart, passage 211, 304, 332].
+  Example: notēcāhcāhualiz ("my setting people free").
+
+
+#### B. -liztli vs. -yōtl (Deverbal vs. Denominal Suffixes)
+- -liztli is deverbal (attaches directly to verbs) to form Action/Process Nouns ("the act of doing X") [Lockhart, passage 211, 304, 332].
+- -yōtl is denominal (attaches directly to nouns) to form Abstract Quality / Status Nouns ("-hood", "-ness", "-ship") [Lockhart, passage 211, 310, 340].
+  (Note: -yōtl cannot attach directly to a verb stem like cāhcāhua. It attaches to nouns, e.g., tlācaxoxouhqui "free person" -&gt; tlācaxoxouhcāyōtl "freedom") [Molina 1880, passage 285, 328].
+
+
+#### C. Present Stem (cāhcāhua) vs. Preterite Stem (cāhcāuh)
+- Active Action Nouns (-liztli) attach to the present/imperfective stem (cāhcāhua- -&gt; tēcāhcāhualiztli), not the preterite stem [Andrews 2003, passage 28, 111].
+- The preterite stem (cāhcāuh / tlacāuh) is used for patientive nouns (the result or thing left behind, e.g., tlacāuhtli "space, room, left-over thing") [Karttunen 1992, passage 128, 177; Lockhart, passage 212, 307, 337] or agentive nouns (tlacāhuah "owner/master of slaves") [Karttunen 1992, passage 128, 177].
+
+
+---
+
+
+### Summary Table
+
+
+| Desired Noun | Nahuatl Form | Suffix Used | Meaning |
+| :--- | :--- | :--- | :--- |
+| Action Noun (unpossessed) | tēcāhcāhualiztli | -liztli on present stem | "The setting free of people / liberty" [Lockhart, passage 211, 305, 333] |
+| Action Noun (possessed) | notēcāhcāhualiz | -liz (poss. drops -tli) | "My setting free of people" [Lockhart, passage 211, 304, 332] |
+| Patientive Noun (preterite stem) | tlacāuhtli | -tli on preterite stem | "Space / room / thing left behind" [Karttunen 1992, passage 128, 177] |
+| Abstract Noun from a Noun | tlācaxoxouhcāyōtl | -yōtl on noun stem | "State of being a free person / freedom" [Molina 1880, passage 285, 328] |
+
+
+
+________________
+💡 Let me know if you would like to generate this as a downloadable PDF or text file artifact, or if you need any additional derivations!
+
+
+
+
+________________
+
+
+         2. Adjective / adverb construction
+
+
+Deverbal Adjectives (Verbs  Adjectival Modifiers)
+Category / Suffix
+	Underlying Stem
+	Function / Meaning
+	Examples & Derivatives
+	Preterit Agentives / Participles <br>(-qui / -c) [Andrews 2003 Grammar, passage 44, 153; Lockhart_As_Written_GoogleDocs, passage 257, 325]
+	Preterit verb stem [Andrews 2003 Grammar, passage 44, 153]
+	Completed state or acquired quality ("one that has become V") [Andrews 2003 Grammar, passage 44, 153]
+	• chicāhuac ("strong", from chicāhua) [Andrews 2003 Grammar, passage 44, 153]<br>• huācqui ("dry", from huāqui) [Andrews 2003 Grammar, passage 46, 155]<br>• yancuic ("new", from yancuiya) [Andrews 2003 Grammar, passage 49, 158]
+	Adjectival Inceptive-Denominal <br>(-ti-c) [Andrews 2003 Grammar, passage 50, 159; Lockhart_As_Written_GoogleDocs, passage 270, 343]
+	Inceptive stem (-ti- / -tiya-) [Andrews 2003 Grammar, passage 50, 159]
+	Inherent descriptive or physical property ("having the nature of V") [Andrews 2003 Grammar, passage 50, 159]
+	• tlīltic ("black", from tlīlihui) [Andrews 2003 Grammar, passage 51, 160]<br>• mahuiztic ("splendid / honored", from mahuizoa) [Andrews 2003 Grammar, passage 44, 153; Lockhart_As_Written_GoogleDocs, passage 270, 343]<br>• itztic ("cold", from itz-ti-ya) [Andrews 2003 Grammar, passage 50, 159]
+	Stative / Progressive Aspect <br>(-toc = -ti- + oc) [Andrews 2003 Grammar, passage 111, 219; Karttunen 1992, passage 234, 237]
+	Preterit stem + ligature -ti- [Lockhart_As_Written_GoogleDocs, passage 251, 320]
+	Ongoing physical posture or continuous state ("lying / remaining V") [Andrews 2003 Grammar, passage 111, 219]
+	• yōltoc ("living / alive", from yōli) [Karttunen 1992, passage 234, 237]<br>• monectoc ("currently needed", from monequi) [Karttunen 1992, passage 235, 238]<br>• cochtoc ("lying asleep", from cochi) [Andrews 2003 Grammar, passage 111, 219]
+	Manner / Condition Formations <br>(-ic / -c) [Andrews 2003 Grammar, passage 49, 158; Karttunen 1992, passage 235, 238]
+	Present/root stem [Andrews 2003 Grammar, passage 49, 158]
+	Adjectival or adverbial condition ("in a V state") [Andrews 2003 Grammar, passage 49, 158]
+	• yōlic ("gently / slowly / calm", from yōli) [Andrews 2003 Grammar, passage 178, 181; Karttunen 1992, passage 295]<br>• monecqui ("needed / required", from monequi) [Karttunen 1992, passage 235, 238]
+	Passive Participles / Patientives <br>(-tli / -lli / -tl) [Andrews 2003 Grammar, passage 43, 152; Lockhart_As_Written_GoogleDocs, passage 246, 314]
+	Passive / nonactive stem [Andrews 2003 Grammar, passage 43, 152]
+	Passive target or outcome ("a thing that has been V-ed") [Andrews 2003 Grammar, passage 43, 152]
+	• tlachiuhtli ("creation / made thing", from chīhua) [Andrews 2003 Grammar, passage 43, 152; Lockhart_As_Written_GoogleDocs, passage 246, 314]<br>• piyalli ("deposit / charge", from piya) [Huehuei Nahuatl, passage 224]
+	Customary Present Agentives <br>(-ni) [Andrews 2003 Grammar, passage 42, 151; Lockhart_As_Written_GoogleDocs, passage 257, 324]
+	Present verb stem [Andrews 2003 Grammar, passage 42, 151]
+	
+
+	
+
+	Reach out to jeff pynes
+
+
+Nimonequi nicihcuiloz Sahagun - insultos
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Preterit-Agentive Adverbs
+(-cā) [Andrews 2003 Grammar, passage 71, 179; Lockhart_As_Written_GoogleDocs, passage 262, 331]
+Preterit verb stem [Andrews 2003 Grammar, passage 71, 179]
+Adverb of manner ("in the manner of one who has V-ed / -ly") [Andrews 2003 Grammar, passage 71, 179]
+• iciuhca ("quickly", from icihui) [Lockhart_As_Written_GoogleDocs, passage 262, 331]
+• pāccā ("happily", from pāqui) [Andrews 2003 Grammar, passage 71, 179]
+• tlamatca ("prudently / peacefully", from imati) [Andrews 2003 Grammar, passage 74, 182; Lockhart_As_Written_GoogleDocs, passage 262, 331]
+Action Noun + Instrumental
+(-liztli + -tica) [Andrews 2003 Grammar, passage 72, 180; Lockhart_As_Written_GoogleDocs, passage 251, 321]
+Action noun stem + postposition [Andrews 2003 Grammar, passage 72, 180]
+Means or manner clause ("by means of doing V") [Andrews 2003 Grammar, passage 72, 180]
+• tlamahuiztiliztica ("honorably", from tlamahuizoa) [Andrews 2003 Grammar, passage 72, 180]
+• pāquiliztica ("joyfully", from pāqui) [Andrews 2003 Grammar, passage 72, 180]
+Customary Time / Manner
+(-yān) [Andrews 2003 Grammar, passage 76, 184; Karttunen 1992, passage 235, 238]
+Present stem (usually possessed) [Andrews 2003 Grammar, passage 76, 184]
+Temporal/circumstantial adverb ("at the time/place of V-ing") [Andrews 2003 Grammar, passage 76, 184]
+• īmonequiyān ("at the time of need", from monequi) [Andrews 2003 Grammar, passage 76, 184; Karttunen 1992, passage 235, 238]
+• īhuiyān ("gently / calmly", from ihuiya) [Andrews 2003 Grammar, passage 73, 181]
+Directional / Motion Auxiliaries
+(-ti-uh, -ti-co, etc.) [Andrews 2003 Grammar, passage 41, 46, 191, 196]
+Preterit stem + ligature -ti- + motion verb [Lockhart_As_Written_GoogleDocs, passage 251, 320]
+
+
+
+
+
+
+________________
+
+
+
+
+Side-by-side (pg 229): Verb Stem / Noun Types
+
+
+Verb Stem
+	Agentive Noun (Doer)
+	Active Action Noun (Act)
+	Patientive Noun (Receiver/Result)
+	(form markers)
+	Tlen pano: -ni / Tlen panoc: -qui, -c
+	-liztli (unpossessed) / -liz (possessed) on present stem
+	Passive/nonactive roots with -l-li, -tli, or -tl
+	namaca (to sell)
+	tlanamacac / tlanamacani — "seller / vendor"
+	tlanamacaliztli — "the act of selling"
+	tlanamactli — "a thing sold"
+	chihua (to make/do)
+	tlachiuhqui — "maker / doer"
+	tlachihualiztli — "the act of making"
+	tlachiuhtli — "a thing made / creation"
+	piya (to guard/keep)
+	teopixqui — "priest / god-guarder"
+	tlapiyaliztli — "the act of guarding/keeping"
+	piyalli — "a thing kept / deposit / charge"
+	ma (to capture)
+	tlamahqui — "capturer / hunter"
+	tlamaliztli — "the act of capturing"
+	malli — "a captive / captured person"
+	Summary (pg 229): Turning cahcahua into a Noun
+
+
+Desired Noun
+	Nahuatl Form
+	Suffix Used
+	Meaning
+	Action Noun (unpossessed)
+	tecahcahualiztli
+	-liztli on present stem
+	"The setting free of people / liberty"
+	Action Noun (possessed)
+	notecahcahualizl
+	-liz (possessed; -tli drops)
+	"My setting free of people"
+	Patientive Noun (preterite stem)
+	tlacauhtli
+	-tli on preterite stem
+	"Space / room / thing left behind"
+	Abstract Noun from a Noun
+	tlacaxoxouhcayotl
+	-yotl on noun stem
+	"State of being a free person / freedom"
+	Deverbal Adjectives (pg 230): Verbs to Adjectival Modifiers
+
+
+Category / Suffix
+	Underlying Stem
+	Function / Meaning
+	Examples
+	Preterit Agentives / Participles (-qui / -c)
+	Preterit verb stem
+	Completed state or acquired quality — "one that has become V"
+	chicahuac ("strong"), huacqui ("dry"), yancuic ("new")
+	Adjectival Inceptive-Denominal (-ti-c)
+	Inceptive stem (-ti- / -tiya-)
+	Inherent descriptive or physical property — "having the nature of V"
+	tliltic ("black"), mahuiztic ("splendid"), itztic ("cold")
+	Stative / Progressive Aspect (-toc = -ti- + oc)
+	Preterit stem + ligature -ti-
+	Ongoing physical posture or continuous state — "lying / remaining V"
+	yoltoc ("living / alive"), monectoc ("currently needed"), cochtoc ("lying asleep")
+	Manner / Condition Formations (-ic / -c)
+	Present/root stem
+	Adjectival or adverbial condition — "in a V state"
+	yolic ("gently / slowly / calm"), monecqui ("needed / required")
+	Passive Participles / Patientives (-tli / -lli / -tl)
+	Passive / nonactive stem
+	Passive target or outcome — "a thing that has been V-ed"
+	tlachiuhtli ("creation / made thing"), piyalli ("deposit / charge")
+	Customary Present Agentives (-ni)
+	Present verb stem
+	Habitual/characteristic performer of an action
+	tlahtoani ("ruler / speaker"), tlanamacani ("vendor")
+	Deverbal Adverbs (pg 230)
+
+
+Category / Suffix
+	Underlying Stem
+	Function / Meaning
+	Examples
+	Preterit-Agentive Adverbs (-ca)
+	Preterit verb stem
+	Adverb of manner — "in the manner of one who has V-ed"
+	iciuhca ("quickly"), pacca ("happily"), tlamatca ("prudently / peacefully")
+	Action Noun + Instrumental (-liztli + -tica)
+	Action noun stem + postposition
+	Means or manner clause — "by means of doing V"
+	tlamahuiztiliztica ("honorably"), paquiliztica ("joyfully")
+	Customary Time / Manner (-yan)
+	Present stem (usually possessed)
+	Temporal/circumstantial adverb — "at the time/place of V-ing"
+	imonequiyan ("at the time of need"), ihuiyan ("gently / calmly")
+	Directional / Motion Auxiliaries (-ti-uh, -ti-co, etc.)
+	Preterit stem + ligature -ti- + motion verb
+	Directional aspect — movement while doing V
+	-ti-uh (going away), -ti-co (coming, arrived), -ti-huitz (coming toward)
+	
+
+
+
+________________
+
+
+#tlahtolxitlauhcayotl
+Verbs
+         * Aquia: to plan, to put something into something else
+         * Cahua: to leave
+         * Caxahua: to remove/lessen/diminish
+         * Celia: to become tender, to receive something, to admit something
+         * Ceya: acquiesce
+         * Cima: to prepare the leaf of a maguey (agave) plant in order to extract the fiber (see Molina)
+         * Ciyaltia: to lure or captivate
+         * Coloa: bend, twist
+         * Copina: to copy something, to remove something whole from inside something
+         * Ixcopincayotl: drawing, image
+         * ixcopina: to copy something
+         * Coyahua: to widen
+         * Cuitlahuia: to see to; to take care of; to concern oneself with something
+         * Chichilia: to ferment, to make something bitter
+         * Chichiltic: rojo        
+         * chipahua: to purify something
+         * tlachipahua: to purify
+         * Ehua: to raise something
+         * Elehuia: to desire something
+         * Hueliti: to be able to do something
+         * WS: how different from hueliz?
+         * Icnelia: to help or benefit someone
+         * Tlaicnelia: to be beneficial for someone 
+         * Icnopilhuia: to deserve, acquire, obtain, get something (see Lockhart, Molina, and Karttunen) by merit
+         * Icnopiloa -to apply humility
+         * Icnopilhuia -> to apply humility to something or someone
+         * ihiyohuiliztli → torment, misery
+         * Tlaihiyohuiliztli: suffering
+         * Ihtlania: to ask for someone’s hand in marriage
+         * Ilhuitl: a day; a saint's day; a festival day, a holiday (a special day with religious significance) (see Karttunen, Lockhart, Carochi)
+         * ilnamiqui : lembra        
+         * Itlani: to ask someone for information, to interrogate 
+         * Ixili: for a barb or a spine to poke one's foot; or, to stab with a lance in battle, or to stab an animal
+         * Izcaltia: to raise a child
+         * Izcalli: a shoot
+         * Machiotia: to assign, to designate, “to make a sign”
+         * Machiotl: a sign 
+         * melahua: ’to explain’ ‘to be true’ ’to straighten’
+         * Mhaci: it matures
+         * Mo-ahci: it has arrived
+         * Nocuitia: to confess
+         * Ochpana: to sweep something
+         * Pa: to dye
+         * Pachihui: to fall in, collapse; particularly can mean the roof caved in; to satisfy, to be satisfied (see Molina and Lockhart)
+         * Pachoa: to govern, to guide, to press
+         * Pātitl: to become watery 
+         * Patlani: to fly
+         * Papatlaca: to flap one’s wings
+         * Pechteca: to bow low, to humble oneself, to lean toward
+         * Pilhuia: colgar algo de algun palo
+         * Icnopilhuia: ‘to deserve, acquire, obtain, get something’
+         * icnopilli: an orphan (ergo a person deserving of compassion)
+         * Pixoa: sembrar, esparciendo
+         * Pohui: to belong, count (as)
+         * Poloa: to perish, to erase, to cancel, to conquer
+         * Popohua: to pay something, to make restitution for something, to clean something
+         * Quetza: to lift something, to raise
+         * Quin → then, just
+         * Quiyotl: the stem, the shoot
+         * Teca: to stretch, lay out something
+         * Tenehua: to express, choose, select
+         * Tlaana: prender, arraigarse la planta
+         * Tlacatia: to engender, to be born
+         * Tlacatl 
+         * Motlacauh -> vassal
+         * tlacelia: to receive communion
+         * Tlahltlauhtia: provide someone with an entreaty
+         * Tlalia: to set things in order, to prepare, to sit down
+         * Tlatlalia: set up here and there; to put a price on something that is for sale; to establish rules and laws; to put things in order; to build or put things together
+         *          * Tlancua: clench teeth in anger
+         * Tlaocolia: to grant someone a favor
+         * Tlaocoya: to be sad, to mourn
+         * Tlapana: quebrar algo, sacar, to hatch chicks
+         * Tlatauhtlia: to pray; to pray to someone or implore someone for something, to plead with someone (see Karttunen)
+         * Tlatia: to burn, heat
+         * Tlazohtla: to love, esteem, treat well another person; or, in the reflexive, to love oneself (see also Molina and Karttunen)
+         * Tolinia: to be poor, afflicted, bothered, in need of attention, etc. (reflexive); to afflict, trouble, put down, oppress, make suffer, to make poor, mistreat, bother (transitive)
+         * Tzoponia: to prick something
+Tzotlania: to varnish something with a chia peel
+            * Tzotlaca: to shine, reluzir, resplandecer
+            * Xixipetza: to peel something
+            * Xipehua: to skin an animal
+            * Yacana: to guide, to lead
+            * Ye → past marker/already
+            * Yetzticah: to be (formal variant) (see Karttunen)
+            * Yexpa: three times
+            * Nappa -> nauhpa -> 4 times
+            * Yezqui: will be
+            * Yocoya: to create, invent
+            * Yolcuitia: to confess someone, hear his/her confession
+            * Zohua: to spread something, stretch it out
+
+
+Nouns
+
+
+            * Achto: primeiro
+            * achtohui
+            * Ahuacatlan: lugar de los aguacates
+            * Altplalli: hoja
+            * Ahtlapal (?)
+            * Amacahuitl: fig tree
+            * Axcaitl: property
+            * Cacahuayo: shell of something
+            * Eztli: blood
+            * Ezzo: something bloody
+            * Folzahyo: bolsa
+            * Huitztic: to have something pointed
+            * ichtli: thread made from maguey fiber
+            * Ihiyotl: breath, respiration, life, sustenance
+            * Matlatl: a net, or a hand sling (see Karttunen)
+            * Nelhuatl: root
+            * Neltiliztli: truth, verification
+            * Netoliniliztli: poverty, misery
+            * neyoltequipacholiztli: aflicion, o pena del corazon y pesar.
+            * Pipiltin: nobles
+            * Quilitl: greens, edible plants
+            * Quiltic: green thing
+            * Tecciztli: shell
+            * Teopixcatzitzintin: priest
+            * Tequipacholiztli → suffering/sadness/affliction
+            * tetlachipahualoyan: someone’s purifying place
+            * Tilma: cloak, cape
+            * Tlacaua: a master, slave owner
+            * Tlahchicqui: someone who collects maguey sap
+            * tlahiyohuiliz: ’suffering’
+            * Tlancuaitl: knee
+            * Tlaocolia: to favor someone, do someone a favor, to grant someone something; to ring (bells) for someone
+            * Tlahtlacolli: sin, fault, defect
+            * temictiani tlatlacolli: mortal sin
+            * Tlamamatlatl: steps, stairway
+            * Tlamanalli -> offering
+            * Tlatlauhtia -> prayer, supplication
+            * Tlayollohtli: center, core, pith
+            * Tlazotli: a precious thing, most often seen combined with nouns to mean dear, precious, etc. possessed, can mean a person beloved by someone (such as a newborn baby, a child, etc.)
+            * Yacatl: nose, point of something
+            * Yaliztli: partida de algun lugar
+            * yaotl: ‘enemy’
+            * yaoyotl: ‘war’
+            * Yapalli: color black
+            * Yayahuic: color black (modern)
+
+
+Adverbs/Adjectives
+            * Anozo: or, nor, maybe, perhaps
+            * Aoc: ya no, no longer
+            * Aoctleh: nothing more
+            * Aquin: who or whom
+            * Auh in: beginnging of new word, new concept  
+            * Azo: perhaps, maybe, by chance
+            * Modern huastec: OR
+            * Cah: behold
+            * Cen → combining form: one/entire
+            * Centetl: one, a single one, a, an
+            * Ontetl: two
+            * Itechpatzinco: concerning
+            * Icuac: when, then
+            * ihcuac
+            * Inaxcan: ahora
+            * inic: such that
+            * Inon: that, that one
+            * intla : if
+            * Iuhqui: in this or that way, thus
+            * Ixquich: all that; all; everything; the full amount
+            * Ixquichueli: todo poderoso
+            * Ixquichcapa: up to or from a certain point (see Karttunen)
+            * Maxalli: an earwig (Psalis americana), or something forked (see Karttunen)
+            * Mazo ihui :  even though
+            * Mochi: quantifier, all, everything
+            * Mochintin: all of these, everyone
+            * Nohuiyan: everywhere
+            * Oc: still, yet
+            * Paqui: happy
+            * Patiuhtli: worth something
+            * -teca: with the help of something, by the means of someone (andrews, pg 493)
+            * Teixpan: in front / before people
+            * Tepan: over someone, over people
+            * Ca tepan: despues
+            * Tlazoyotl: precious
+            * Tlazotli: someone beloved
+            * Tlahzohyezzotzin: precious blood
+            * Tlein: what?
+            * tlen?
+            * tzictli: chicle
+            * Xipetzic: something smooth
+            * Yehica: because, wherefore; for that; given that
+            * Yehhuatl / yehuatli: This one
+            * Zan no: also
+            * Zan no iuhquin: likewise
+
+
+Particles
+            * -catl: ‘from a place’
+            * -huah: (pret agentives of possession)
+            * -pil: ‘small, with affection’
+            * -pol: ‘big, disdain’
+            * -Tecuiyo:  necessarily possessed form lord, lordship
+            * -tech: relational
+            * -ti: verbalizing suffix, to have
+            * tambien : “ligature”, to connect to particles within a word
+            * -ticah (state): moderately expanded time and place - to be
+            * -tinemi (state): no limits to space and time ‘I shop all over the place - ‘to be out about’
+            * -tleh: what, something
+            * -toc (state): right now and here’ niyolpactoc ‘I’m happy (right here and now)
+            * -ton: ‘small, disdain’
+            * -tzin: ‘reverential, affection, intimacy
+            * -yo: inaliable posession
+            * Xip-: This is an element in numerous compounds and derivations and refers to peeling, flaying, shaving, etc. (see Karttunen)
+            * -zolli: something old, used, worn
+
+
+#tzontlami

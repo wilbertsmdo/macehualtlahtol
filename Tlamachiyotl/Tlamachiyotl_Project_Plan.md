@@ -483,3 +483,39 @@ Agents course study project. Working through an AI agents course (originally usi
 - **University Huasteca Veracruzana (UHV):** only university physically in Chicontepec town; has Pedagogía/Educación licenciaturas — worth a quick walk-in visit while in town
 - **DIF Municipal** in both cities is inside or next to the Palacio Municipal — easiest walk-in while doing any other errands
 - **Gaps to fill on the ground:** current CONAFE Chicontepec coordinator; any INALI-certified language promoters working locally; church-based Nahuatl catechism programs (ask at the parish)
+
+---
+## Checkpoint — 2026-11-23
+
+### Work completed this session
+- Brainstormed **Media Training & Nahuatl Film Subtitling** as a curriculum track and community engagement tool
+- Confirmed bulk subtitling pipeline is technically feasible: Rip (HandBrake/MakeMKV) → Transcribe (Whisper) → Translate (Nahuatl_Translator2) → Mux (ffmpeg)
+- Identified VCD format as likely format for existing physical CD library (MPEG-1, common in Mexico); confirmed ffmpeg handles ripping
+- Mapped three subtitle extraction paths: (1) text-based subtitle track on disc → extract with ffmpeg; (2) bitmap subtitle track → OCR with CCExtractor/Tesseract; (3) no subtitle track → Whisper transcription from audio
+- Designed Python SRT wrapper: timing/index lines pass through untouched, only dialogue text lines routed through translator
+- Identified student subtitle QC as the core curriculum activity — review and correct machine translation output
+- Noted that subtitle-corrected SRT files = timed Nahuatl text + audio alignment data → Common Voice corpus and ASR training data income stream
+- Outlined rights strategy: INPI/CDI documentary archive is fastest near-term path; indie filmmaker outreach for current films; public domain/CC as zero-barrier starting point
+- Added APPENDIX P to the Google Doc (see Notes)
+
+### Current state
+- Pipeline is designed but not yet built as code
+- No script written yet for bulk processing
+- Nahuatl_Translator2 is the linchpin — translation quality determines subtitle quality; human QC by students is the correction layer
+- Google Doc now has 16 appendices (A–P)
+
+### Next steps
+1. Build bulk subtitling pipeline script: rip one test disc → Whisper transcription → SRT wrapper → Nahuatl_Translator2 → ffmpeg mux → review output quality
+2. Test Whisper on a sample VCD/DVD from the existing library to assess transcription accuracy on older audio
+3. Contact INPI re: access to their Nahuatl documentary archive for subtitling
+4. Reach out to 2–3 Mexican indie directors re: Nahuatl subtitle permission (frame as language preservation + novelty)
+5. Continue field visit plan: CCPI-INPI Huejutla and Chicontepec (see 2026-11-17 checkpoint)
+6. Continue Tlazohcamati MVP (Bitso Business sandbox)
+7. Draft 8 warm-intro emails (Mitch Resnick, Fernando Reimers, SEO, DRCLAS, etc.)
+
+### Notes
+- **SRT wrapper design**: only text lines after index + timestamp line get translated; blank lines and timestamp lines must pass through unchanged — test carefully with multi-line subtitle blocks
+- **Whisper model size**: `medium` model recommended for Spanish on older VCD audio; `large` if accuracy is poor. Runs locally in Termux (CPU-only, slow but functional)
+- **Bulk throughput**: Whisper transcription is the bottleneck (~0.3–0.5× realtime on CPU). A 90-min film takes ~3–5 hours. Run overnight.
+- **Community screening model**: hardcoded (burned-in) subtitles are better for projector/TV screenings where there is no media player with subtitle-track support
+- **Legal posture**: community-internal screenings are low-risk; public distribution or YouTube posting requires rights clearance. Start with INPI archive and CC-licensed content.

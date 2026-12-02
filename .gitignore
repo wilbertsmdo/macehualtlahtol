@@ -21,3 +21,6 @@ Tlazanilohni_app/output/
 # OS
 .DS_Store
 tmp_pdfs/
+
+# Large source PDFs (>100 MB, exceeds GitHub limit)
+Huehuei_Tlahtolli/sources/Karttunen_1992_Dictionary.pdf

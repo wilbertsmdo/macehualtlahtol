@@ -1,0 +1,88 @@
+{
+  "note": "Classical Nahuatl source library. Local = downloaded to sources/. Drive = fetch by page range on demand.",
+  "local": {
+    "nahuatl_study_compilation.pdf": {
+      "desc": "Master compilation PDF — seminar reference dossier (13 linguistic entries, Codex Osuna folios)",
+      "drive_id": "1le-O15da9aIvUYkBTVPfSuOTJuKFQtAm"
+    },
+    "Andrews_2003_Grammar.pdf": {
+      "desc": "J. Richard Andrews, Introduction to Classical Nahuatl (Rev. Ed., Univ. of Oklahoma Press)",
+      "drive_id": "1x3yOXW026rH8cB6b-Wa1fI-pKKv4Pk39"
+    },
+    "Molina_1880_Dictionary.pdf": {
+      "desc": "Fray Alonso de Molina, Vocabulario en lengua mexicana y castellana (1571/1880 Ed.)",
+      "drive_id": "1UW5kdrz-uOPgEEjgY_Uc-8W2Bthd09y3"
+    },
+    "Lockhart_2001_NAW_Examples.pdf": {
+      "desc": "James Lockhart, Nahuatl as Written: Lessons, Copious Examples and Texts",
+      "drive_id": "1mmNKXuKq9vxVkjKFj3TdlRTj6SsIyH8i"
+    },
+    "16_verb_tenses_modes.pdf": {
+      "desc": "Comprehensive reference guide to Nahuatl verbal morphology, aspects, and purposive modes",
+      "drive_id": "1ftyAwOfA1WuGbTHrrhru1EUAQfmVMUfe"
+    },
+    "Nahuatl_as_Written_Full.pdf": {
+      "desc": "James Lockhart, Complete Lessons in Older Written Nahuatl (Grammar, Exercises, Vocabularies)",
+      "drive_id": "15t2y9WXx0cT9D9pja6nD2BH6Oi-jz5DU"
+    },
+    "Lockhart_As_Written_GoogleDoc.txt": {
+      "desc": "Lockhart As Written transcribed pedagogical reference notes (Google Doc export)",
+      "drive_id": "1Uyp0be0k6QBuyrrhCGYz36HC5hVv_paXbhC4SAyfxJE",
+      "live_fetch": true
+    },
+    "Karttunen_Lockhart_1987.pdf": {
+      "desc": "Karttunen & Lockhart, The Art of Nahuatl Speech: The Bancroft Dialogues (UCLA Latin American Studies)",
+      "drive_id": "1SPil9aTYJRijQ0M798S2tXh87Bxh-FSt"
+    },
+    "Huehuei_Nahuatl_working_notes.txt": {
+      "desc": "PRIMARY WORKING DOC — seminar transcription & translation notes (Codex Osuna ff. 11r, 38r, 38v + multi-semester corpus)",
+      "drive_id": "1SLl9ZsJ6KplraIlOk3gv2ZEnX1-YsAKzTrokAI7sChs",
+      "live_fetch": true,
+      "note": "ALWAYS re-fetch from Drive before querying — this doc changes continuously"
+    },
+    "Nahuatl_Notlahtolxitlauhacayotl.txt": {
+      "desc": "Working doc: Nahuatl Notlahtolxitlauhacayotl (linguistic consultation notes)",
+      "drive_id": "1VVrd_fxaE_O5N_6p8OSiqTaOcYfApDSmn8zDcKQREiY",
+      "live_fetch": true
+    },
+    "AMATLANEHNEHUILIZTLI.txt": {
+      "desc": "Working doc: AMATLANEHNEHUILIZTLI",
+      "drive_id": "1FuBDK7v4UWnaY2wC93G5KL67PhK7Dg3DNRs9bBIPZUQ",
+      "live_fetch": true
+    }
+  },
+  "drive_large": {
+    "Karttunen_1992_Dictionary.pdf": {
+      "desc": "Frances Karttunen, An Analytical Dictionary of Nahuatl (165 MB — fetch by page range)",
+      "drive_id": "1KDalsyg8G4T9aBJKscLcC1PPyaCA8J-m",
+      "size_mb": 165
+    },
+    "Lockhart_1992_Nahuas.pdf": {
+      "desc": "James Lockhart, The Nahuas After the Conquest (68 MB — fetch by page range)",
+      "drive_id": "1Xs3tSvN7id1EZLQ5PdiGaLlLH2cduzic",
+      "size_mb": 68
+    }
+  },
+  "drive_additional": {
+    "Florentine_Codex_folder": {
+      "desc": "Florentine Codex — folder",
+      "drive_id": "1O2YOcqBkFr5XLNKrFojVcwy_zRbOH9Q1"
+    },
+    "Cantares_Mexicanos_OCR.pdf": {
+      "desc": "Cantares Mexicanos (OCR copy, 6.8 MB)",
+      "drive_id": "1FmVDtLbxSSt9lIURA7g9lQnmBanbNEJ7"
+    },
+    "Bierhorst_Nahuatl_English_Dictionary.pdf": {
+      "desc": "Bierhorst, A Nahuatl-English Dictionary and Concordance to the Cantares Mexicanos (1985)",
+      "drive_id": "1_7eMvjHOwYTX_zl7-iBs2AFqHpkUP2FD"
+    },
+    "Sahagun_De_las_cosas.pdf": {
+      "desc": "Sahagún, De las cosas de nueva España (50 MB)",
+      "drive_id": "1O_Y6QDWaJOtGvaOHNs-R7Wo9BwKaj1k3"
+    },
+    "Bierhorst_Cantares_Mexicanos_1985.pdf": {
+      "desc": "Bierhorst, Cantares Mexicanos (1985, 6.4 MB)",
+      "drive_id": "1WzpWJNToI2zBTab8TBY7wUH_-aqkz7e1"
+    }
+  }
+}
