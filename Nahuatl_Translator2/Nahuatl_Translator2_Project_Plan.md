@@ -2551,3 +2551,33 @@ spm.SentencePieceTrainer.train(
 - Training tutorial: `github.com/tachiwin/tiyat_tutorial`
 - Live demo: `huggingface.co/spaces/ljcamargo/tiyat-nano`
 - Website: `tachiwin.org`
+
+---
+
+## Checkpoint — 2026-12-02
+
+### Work completed this session
+
+- **Ran `/catchup`** — rebuilt full project context from project plan and memory; confirmed pipeline state, training corpus (4,594 pairs), and pending D4/D5 tasks unchanged.
+- **Located translation budget spreadsheet** — user reported the budget sheet was created last session but no checkpoint was written before battery died; recovered the sheet ID (`1PqCYOaT_qPcuvRh9C_hYSxKv_-4WHD7KmRNiXLt_uhw`) by reading `create_budget_sheet.py` and `update_budget_sheet.py` in the project root.
+- **Confirmed budget sheet context** — sheet was built from the Google Doc `1FuBDK7v4UWnaY2wC93G5KL67PhK7Dg3DNRs9bBIPZUQ`; tracks all transcribed books with columns: Doc Name | Sheet Name | # Words | Budget (MXN) | MXN/word. Last update added Crispin (24,962 words, $9,000 MXN); total corpus at that point ~77,458 words, $91,000 MXN.
+
+### Current state
+
+- **Budget sheet:** `https://docs.google.com/spreadsheets/d/1PqCYOaT_qPcuvRh9C_hYSxKv_-4WHD7KmRNiXLt_uhw` — created, populated, Crispin row added via `update_budget_sheet.py`.
+- **Source doc:** Google Doc `1FuBDK7v4UWnaY2wC93G5KL67PhK7Dg3DNRs9bBIPZUQ` — original budget analysis document.
+- All translation pipeline scripts and training data unchanged from prior session (commit `81eb25b`).
+- D4 (NLLB fine-tune) still pending laptop availability.
+
+### Next steps
+
+1. **Check D4 status** — SSH to laptop (`ssh wslinux@100.68.100.23`) and run `tmux attach -t d4`; if crashed, relaunch with `tmux new -s d4 "source ~/nllb-env/bin/activate && cd <repo> && python3 finetune_nllb.py 2>&1 | tee d4_train.log"`.
+2. **D5** — Once D4 completes: run `eval_nllb_d5.py` to write NLLB translations to Crispin_Carlos col J and BLEU scores to col K.
+3. **A1 (Human)** — Review Crispin_Carlos col H (auto rules), type corrections into col I; 0 human-verified rules is the biggest quality gap.
+4. **Budget sheet review** — verify all books are correctly listed and totals are accurate; add any missing entries.
+5. **enrich_sullivan.py** — use fine-tuned NLLB to fill 9,782 empty `es` fields in `normalized_sullivan.json`.
+
+### Notes
+
+- Budget spreadsheet ID: `1PqCYOaT_qPcuvRh9C_hYSxKv_-4WHD7KmRNiXLt_uhw` — uses OAuth (`token.json`) auth, not service account.
+- Scripts `create_budget_sheet.py`, `read_budget_doc.py`, and `update_budget_sheet.py` are all in the project root.
