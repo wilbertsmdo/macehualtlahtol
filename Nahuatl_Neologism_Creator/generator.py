@@ -1,0 +1,349 @@
+"""
+generator.py — Claude API neologism generator for the Nahuatl Neologism Creator.
+
+Takes a concept (EN + ES) that has already failed the lookup gate and produces
+3–5 Nahuatl candidate words using morphological sources:
+  - IDIEZ dictionary (6,345 EN→NAH entries)
+  - Sullivan 2016 (9,782 NAH→NAH, some ES glosses)
+
+Each candidate includes ACK nahuatl form, derivation string, Nahuatl monolingual
+definition, Spanish/English glosses, Chinese calque parallel, and confidence score.
+
+Uses requests (not anthropic SDK — SDK requires jiter which won't compile on ARM).
+"""
+
+import os
+import re
+import json
+import time
+import logging
+from pathlib import Path
+
+import requests
+
+log = logging.getLogger(__name__)
+
+# ── Config ─────────────────────────────────────────────────────────────────────
+
+API_KEY   = os.environ.get("ANTHROPIC_API_KEY", "")
+API_URL   = "https://api.anthropic.com/v1/messages"
+MODEL     = "claude-haiku-4-5-20251001"   # cost-efficient; upgrade to sonnet-4-6 if needed
+MAX_TOKENS = 4096
+
+_BASE        = Path(__file__).parent.parent
+_IDIEZ_PATH  = _BASE / "Nahuatl_Translator2/dictionaries/dictionary_idiez.json"
+_SULL_PATH   = _BASE / "Nahuatl_Translator2/dictionaries/normalized_sullivan_enriched.json"
+
+# Words too generic to be useful as morpheme palette seeds
+_STOPWORDS = {
+    "the","a","an","of","in","on","to","for","and","or","with","by",
+    "is","are","that","this","it","its","from","at","be","been",
+    "el","la","los","las","de","del","en","un","una","que","se","por",
+}
+
+# ── Lazy-loaded dicts ──────────────────────────────────────────────────────────
+
+_idiez: dict   | None = None
+_sullivan: dict | None = None
+
+
+def _load_idiez():
+    global _idiez
+    if _idiez is None:
+        with open(_IDIEZ_PATH, encoding="utf-8") as f:
+            _idiez = json.load(f)
+    return _idiez
+
+
+def _load_sullivan():
+    global _sullivan
+    if _sullivan is None:
+        with open(_SULL_PATH, encoding="utf-8") as f:
+            _sullivan = json.load(f)
+    return _sullivan
+
+
+# ── Morpheme palette builder ───────────────────────────────────────────────────
+
+def _build_palette(term_en: str, term_es: str, max_hints: int = 18) -> list[dict]:
+    """
+    Extract keywords from the query and find their Nahuatl equivalents in
+    IDIEZ and Sullivan.  Returns a list of hint dicts shown to Claude.
+    """
+    idiez   = _load_idiez()
+    sullivan = _load_sullivan()
+
+    # Collect keywords: individual words from both terms, filtered
+    keywords = set()
+    for phrase in (term_en, term_es or ""):
+        for w in re.split(r"[\s\-/,]+", phrase.lower()):
+            w = w.strip(".,;:!?\"'()")
+            if len(w) >= 3 and w not in _STOPWORDS:
+                keywords.add(w)
+
+    # Also add conceptual expansions for common domains
+    _add_expansions(keywords, term_en)
+
+    hints = []
+    seen_nah = set()
+
+    for kw in sorted(keywords):
+        # IDIEZ exact match
+        if kw in idiez:
+            entries = idiez[kw] if isinstance(idiez[kw], list) else [idiez[kw]]
+            for entry in entries[:2]:
+                if isinstance(entry, dict):
+                    nah = entry.get("nah", "").strip()
+                    defn = entry.get("def", "")
+                    if nah and nah not in seen_nah:
+                        hints.append({
+                            "keyword": kw,
+                            "nahuatl": nah,
+                            "gloss": defn[:120] if defn else "",
+                            "source": "IDIEZ",
+                        })
+                        seen_nah.add(nah)
+
+        # Sullivan: scan for ES gloss matching the keyword
+        for nah_key, entries in sullivan.items():
+            if nah_key in seen_nah:
+                continue
+            entries_list = entries if isinstance(entries, list) else [entries]
+            for e in entries_list[:1]:
+                if not isinstance(e, dict):
+                    continue
+                es_gloss = ""
+                for d in e.get("definitions", []):
+                    es_gloss += d.get("es", "") + " "
+                if kw in es_gloss.lower():
+                    nah_def = e.get("nah_def", "")[:100]
+                    hints.append({
+                        "keyword": kw,
+                        "nahuatl": nah_key,
+                        "gloss": es_gloss.strip()[:120],
+                        "source": "Sullivan",
+                    })
+                    seen_nah.add(nah_key)
+                    break
+
+        if len(hints) >= max_hints:
+            break
+
+    return hints[:max_hints]
+
+
+def _add_expansions(keywords: set, term_en: str):
+    """Add semantically related search terms for common concept domains."""
+    term = term_en.lower()
+    if any(w in term for w in ["intelligence", "smart", "think", "mind", "brain"]):
+        keywords.update(["know", "think", "heart", "wise"])
+    if any(w in term for w in ["machine", "computer", "digital", "tech", "device"]):
+        keywords.update(["metal", "iron", "tool", "work"])
+    if any(w in term for w in ["net", "web", "network", "connect", "internet"]):
+        keywords.update(["rope", "thread", "spider", "join", "together"])
+    if any(w in term for w in ["money", "finance", "pay", "currency", "bank"]):
+        keywords.update(["give", "pay", "silver", "count"])
+    if any(w in term for w in ["climate", "weather", "earth", "environment"]):
+        keywords.update(["rain", "sun", "land", "world", "water"])
+    if any(w in term for w in ["health", "medicine", "doctor", "disease"]):
+        keywords.update(["cure", "sick", "body"])
+    if any(w in term for w in ["law", "legal", "court", "justice", "govern"]):
+        keywords.update(["rule", "order", "command", "people"])
+
+
+# ── Claude API call ────────────────────────────────────────────────────────────
+
+_SYSTEM = """\
+You are a Nahuatl linguist specializing in Modern Huasteca Nahuatl (IDIEZ standard, \
+ACK orthography). Your task: given an English/Spanish concept with no existing Nahuatl word, \
+generate 3–5 candidate neologisms using ONLY native Nahuatl morphemes — no Spanish or English borrowing.
+
+## Orthography (ACK standard)
+- Use 'h' for glottal stop (ihcuiloa, not iicuiloa). Macrons optional but preferred for long vowels.
+- Absolutive suffixes: -tl (after vowel), -tli (after consonant), -li (after l).
+- Do not borrow Spanish phonology (no loan words, no -ción, -ismo, etc.).
+
+## Compounding strategies (use in this priority order)
+1. NATIVE COMPOUND — modifier + head noun: tepoztli (metal/machine) + X, toca (spider) + mecatl (rope) = tocamecatl (web)
+2. CHINESE CALQUE — decompose concept semantically → map each component to a Nahuatl morpheme → compound them
+3. CLASSICAL ROOT + MODERN PATTERN — borrow a Classical Nahuatl root and apply Modern Huasteca morphological patterns
+4. THREE-ROOT COMPOUND — use sparingly; only when two roots are genuinely insufficient
+
+## Key combining-form rules (from Yale NNC structure chart)
+- tl-class nouns drop -tl before adding another root: amatl → ama- (amafolzah), tototl → toto-
+- Locative suffix -can/-yan = "place where": caltlamachtiloyan (school = place of house-teaching)
+- Nominalize verbs: verb + -liztli (action noun), verb + -yotl (abstract quality)
+- Agent noun: verb + -qui or -c
+
+## Output — MUST be valid JSON, no markdown fences, no extra text:
+{
+  "concept_en": "...",
+  "concept_es": "...",
+  "semantic_decomposition": {
+    "component_1": {"meaning_en": "...", "nahuatl_options": ["root1", "root2"]},
+    "component_2": {"meaning_en": "...", "nahuatl_options": ["root1"]}
+  },
+  "candidates": [
+    {
+      "nahuatl_form": "...",
+      "derivation": "De: morpheme1 \\"gloss\\" + morpheme2 \\"gloss\\"",
+      "nahuatl_definition": "In X quitoznequi ... (1–2 sentences in Modern Huasteca Nahuatl, IDIEZ prose style)",
+      "spanish_gloss": "...",
+      "english_gloss": "...",
+      "strategy": "native_compound|calque|classical_root|three_root",
+      "calque_parallel": "Chinese: 汉字 (pīnyīn) — translation; or null if none",
+      "morpheme_sources": ["morpheme — IDIEZ/Sullivan/Classical"],
+      "confidence": 0.70
+    }
+  ]
+}
+
+Rank candidates from highest to lowest confidence. \
+The nahuatl_definition MUST be in fluent Modern Huasteca Nahuatl prose — it will appear verbatim \
+in the community dictionary alongside IDIEZ entries, so quality matters.\
+"""
+
+
+def _build_user_message(term_en: str, term_es: str, palette: list[dict]) -> str:
+    lines = [
+        f"Concept to coin: **{term_en}** (ES: {term_es or 'not provided'})",
+        "",
+        "## Morpheme palette (from IDIEZ + Sullivan — use these as building blocks)",
+    ]
+    if palette:
+        for h in palette:
+            lines.append(f"  - {h['nahuatl']} [{h['source']}] — keyword '{h['keyword']}': {h['gloss'][:80]}")
+    else:
+        lines.append("  (No close matches found — rely on your knowledge of Huasteca Nahuatl morphology.)")
+
+    lines += [
+        "",
+        "## Also available as productive combining forms",
+        "  - tepoztli (metal, machine, iron — standard tech prefix)",
+        "  - toca (spider — web/network semantic field)",
+        "  - mecatl (rope, cord, cable)",
+        "  - cemanahuac (the whole world)",
+        "  - yollotl (heart, mind, seat of reason)",
+        "  - amatl (paper, page, document)",
+        "  - -liztli (nominalizer: action/process)",
+        "  - -yotl (nominalizer: abstract quality or essence)",
+        "  - -can/-yan (locative: place where)",
+        "  - -qui/-c (agent: one who does)",
+        "",
+        "Generate 3–5 candidates. Return ONLY the JSON object — no markdown, no preamble.",
+    ]
+    return "\n".join(lines)
+
+
+def _call_api(user_msg: str, retries: int = 3) -> str:
+    if not API_KEY:
+        raise RuntimeError("ANTHROPIC_API_KEY is not set in the environment.")
+
+    headers = {
+        "x-api-key": API_KEY,
+        "anthropic-version": "2023-06-01",
+        "content-type": "application/json",
+    }
+    body = {
+        "model": MODEL,
+        "max_tokens": MAX_TOKENS,
+        "system": _SYSTEM,
+        "messages": [{"role": "user", "content": user_msg}],
+    }
+
+    for attempt in range(retries):
+        try:
+            resp = requests.post(API_URL, headers=headers, json=body, timeout=60)
+            resp.raise_for_status()
+            return resp.json()["content"][0]["text"]
+        except requests.RequestException as e:
+            if attempt < retries - 1:
+                wait = 5 * (2 ** attempt)
+                log.warning(f"API error (attempt {attempt+1}): {e} — retrying in {wait}s")
+                time.sleep(wait)
+            else:
+                raise
+
+
+def _parse_response(raw: str) -> dict:
+    """Strip any accidental markdown fences and parse JSON."""
+    text = raw.strip()
+    # Remove ```json ... ``` or ``` ... ``` wrappers if present
+    text = re.sub(r"^```(?:json)?\s*", "", text)
+    text = re.sub(r"\s*```$", "", text)
+    return json.loads(text)
+
+
+# ── Public API ─────────────────────────────────────────────────────────────────
+
+def generate(term_en: str, term_es: str = "") -> dict:
+    """
+    Generate Nahuatl neologism candidates for a concept.
+
+    Args:
+        term_en:  English term (e.g. "artificial intelligence")
+        term_es:  Spanish term (e.g. "inteligencia artificial") — optional
+
+    Returns:
+        The full parsed generator response dict, with top-level keys:
+          concept_en, concept_es, semantic_decomposition, candidates
+        Each candidate is ready to pass to db.add_candidate().
+    """
+    palette  = _build_palette(term_en, term_es)
+    user_msg = _build_user_message(term_en, term_es, palette)
+
+    log.info(f"Generating candidates for: '{term_en}' ({len(palette)} palette hints)")
+    raw = _call_api(user_msg)
+
+    try:
+        result = _parse_response(raw)
+    except json.JSONDecodeError as e:
+        raise ValueError(f"API returned non-JSON response: {e}\n\nRaw:\n{raw[:500]}")
+
+    # Normalise: ensure required fields on each candidate
+    for c in result.get("candidates", []):
+        c.setdefault("strategy", "native_compound")
+        c.setdefault("calque_parallel", None)
+        c.setdefault("morpheme_sources", [])
+        c.setdefault("confidence", 0.75)
+        c.setdefault("nahuatl_definition", "")
+
+    return result
+
+
+# ── CLI smoke test ─────────────────────────────────────────────────────────────
+
+if __name__ == "__main__":
+    import sys
+
+    args   = sys.argv[1:]
+    term   = " ".join(args) if args else "artificial intelligence"
+    term_es = ""
+    if "/" in term:
+        parts   = term.split("/", 1)
+        term    = parts[0].strip()
+        term_es = parts[1].strip()
+
+    print(f"Generating candidates for: '{term}' / '{term_es}'")
+    print("-" * 60)
+
+    result = generate(term, term_es)
+
+    # Pretty-print candidates to terminal
+    print(f"\nSemantic decomposition:")
+    for k, v in result.get("semantic_decomposition", {}).items():
+        print(f"  {k}: {v['meaning_en']} → {v.get('nahuatl_options', [])}")
+
+    print(f"\n{len(result['candidates'])} candidates generated:\n")
+    for i, c in enumerate(result["candidates"], 1):
+        print(f"  [{i}] {c['nahuatl_form']}  ({c['strategy']}, confidence={c['confidence']})")
+        print(f"       {c['derivation']}")
+        print(f"       ES: {c['spanish_gloss']}")
+        print(f"       EN: {c['english_gloss']}")
+        if c.get("calque_parallel"):
+            print(f"       Calque: {c['calque_parallel']}")
+        print(f"       Def: {c['nahuatl_definition'][:120]}...")
+        print()
+
+    print("Full JSON:")
+    print(json.dumps(result, ensure_ascii=False, indent=2))

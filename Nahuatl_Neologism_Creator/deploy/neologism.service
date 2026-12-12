@@ -1,0 +1,17 @@
+[Unit]
+Description=Nahuatl Neologism Creator API
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/Macehualtlahtol/Nahuatl_Neologism_Creator
+ExecStart=/home/ubuntu/.local/bin/gunicorn api:app --bind 127.0.0.1:8001 --workers 2 --timeout 120
+Restart=on-failure
+RestartSec=5
+Environment=ANTHROPIC_API_KEY=REPLACE_ME
+Environment=NEOLOGISM_API_KEY=REPLACE_ME
+Environment=PORT=8001
+
+[Install]
+WantedBy=multi-user.target
