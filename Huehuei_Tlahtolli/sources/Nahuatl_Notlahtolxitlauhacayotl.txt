@@ -36,6 +36,7 @@
 * atequia: pour water
 * Atli: tomar agua
 * atocohua: inundar, ahogar
+* āxia: llegar, alcanzar, ganar; to arrive, reach, earn
 * Axoncah qualantli: sin problemas
 * ayi: limpiar
 * ayi: limpiar terrenos
@@ -883,6 +884,7 @@ ________________
 * axmelahuac: no verdad
 * Axoxohuilli: lago, presa
 * Ayauhitl (ayahuitl): bruma, llovizna
+* cemanahuactocamecatl: red mundial; the internet, worldwide web [CDN] — De: cemanahuac "el mundo entero" + toca "araña" + mecatl "cuerda"
    * quiyahuitl: rainstorm
 * ayoh: caldo
 * ayohtli: calabaza
@@ -1096,6 +1098,7 @@ ________________
 * nacaztatapal /nacaztapal: tlacatl axchihuaz “caso”
 * nahuatilli: law, obligation
    * tlanahuatilli
+* Tecpānaliztli: arreglo, orden; arrangement, ordering [CDN] — De: tecpāna "ordenar en filas" + -liztli (nominalizador de acción)
 * Namictli: esposo (DLN)
 * Nantli: madre (OND)
 * nauhyopan: en cuatro dias
@@ -1156,6 +1159,11 @@ ________________
 * Porque no calpulli?
 * Quechol ou tlauhquechol: red Bird - spoonbilL (OND)
 * quechtlan: garganta
+* Tlatlaliliztli: arreglo, acomodo; arrangement, layout [CDN] — De: tlatlalia "arreglar, colocar" + -liztli (nominalizador de acción)
+* Tlayeyecoliztli: plan, intento; a plan, trial strategy [CDN] — De: tla- (obj. inanm.) + yeyecoa "probar, intentar" + -liztli
+* Tlayocoyaliztli: plan, diseño; a plan, conceived design [CDN] — De: tla- (obj. inanm.) + yocoya "crear, diseñar" + -liztli
+* tocamecacanahya: sitio web; website, place on the web [CDN] — De: tocamecatl "telaraña digital" + -canahya (sufijo locativo "lugar de")
+* tocamecatl: red, telaraña digital; web, the World Wide Web [CDN] — De: toca "araña" + mecatl "cuerda, cable"
    * tzinquechtlan: cintura
 * Quilitl: yerba, quelite
 * quimichin: Raton
@@ -1298,7 +1306,8 @@ ________________
 * tlanehnehuiliztli: soluciones
 * Tlaneltoquetl: Creyente
 * Tlaneltoquitil: beliefs
-* Tlanempan: cleared land, patio 
+* Tlanempan: cleared land, patio
+* tlanequiliztli: deseo, anhelo, wish
 * tlanextli: object painted with cal, objeyo a ser exhibido
 * Tlanipa: norte 
 * tlanoquiya: diarrea

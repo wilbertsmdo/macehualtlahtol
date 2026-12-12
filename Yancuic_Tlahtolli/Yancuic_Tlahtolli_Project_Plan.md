@@ -177,3 +177,41 @@ The Claude thread is set up as a live Q&A space: user asks translation/grammar q
 
 - The blessing text structure (*ma an X ... ma an X ...*) follows the optative + 2pl pattern — useful template for other optative expressions.
 - `tazojta` → `titlazohtla` morpheme restoration is a good candidate for a future verb-conjugation paradigm table entry.
+
+---
+
+## Checkpoint — 2026-12-12
+
+### Work completed this session
+
+- **Translation Q&A — "earn money"**: identified `tlanilia` (already in vocab) and `āxia` (new) as the key verbs; added `āxia: llegar, alcanzar, ganar; to arrive, reach, earn` to `#Verb` in both Google Doc and local mirror.
+- **Translation Q&A — "a plan"**: brainstormed four nominalized forms from morphological roots; added `Tecpānaliztli`, `Tlatlaliliztli`, `Tlayeyecoliztli`, `Tlayocoyaliztli` to `#Nouns` as CDN entries.
+- **Neologism brainstorm — "website"**: five candidates generated (`Tepoztlamanextilcanahya`, `Tepozamacanahya`, `Tepoztlachiyayan`, `Tepoztocamecayotl`, `Tepozixamatl`).
+- **Neologism brainstorm — "internet"**: five candidates generated using `tepoz-`, `nehpanoa`, `cemanahuac`, `mecatl`, `nepantla` roots.
+- **Vocabulary family lock-in**: `tocamecatl` (web) chosen as the bridge concept; locked in `tocamecatl` → `cemanahuactocamecatl` (internet) → `tocamecacanahya` (website); all three added to `#Nouns` as CDN.
+- **`/yancuic-add-word` skill revised**: CDN entries now automatically include `[CDN] — De: morpheme "gloss" + ...` derivation string; both skill copies updated (`~/.claude/commands/` and project `.claude/commands/`).
+- **All 7 CDN entries retrofitted** with derivation strings in both Google Doc (via `replaceAllText` batch) and local mirror.
+- **Catch-up skills consolidated**: three overlapping skills (`catchup`, `catch-up`, `catchup-read`) merged into one canonical `~/.claude/commands/catchup.md`; ~20 project-level duplicate files deleted.
+- **CDN format memory saved**: `feedback_cdn_format.md` added to project memory index.
+
+### Current state
+
+- Vocabulary (`Nahuatl: Notlahtolxitlauhcayotl`) now has a coherent digital/tech family: `tocamecatl` (web) · `cemanahuactocamecatl` (internet) · `tocamecacanahya` (website), plus plan-related nominalizations and `āxia` (to earn).
+- All CDN entries carry `[CDN] — De: ...` derivation strings — both in Google Doc and local mirror.
+- 5 yellow-highlighted glottal-h corrections from the Nov 22 session remain pending user review in the Google Doc.
+- `/yancuic-add-word` skill is up to date in both global and project-level locations.
+- Single canonical `/catchup` skill active across all projects.
+
+### Next steps
+
+1. Review and confirm/revert the 5 yellow-highlighted glottal-h corrections in `Nahuatl: Notlahtolxitlauhcayotl`.
+2. Look up `mex` in IDIEZ N1/N2 materials — confirm whether it = ACK `no` (also) or another form.
+3. Continue Q&A and homework sessions — bring class vocabulary and grammar questions.
+4. Add more confirmed glottal-h corrections to `fix_glottal_h.py` CORRECTIONS list as they are identified.
+5. Address grammar guide gaps as they arise (verb conjugation paradigm table, directional prefixes, causative/reflexive morphology).
+
+### Notes
+
+- The CDN tag is a provisional marker — entries should be verified against IDIEZ course materials as they become available and the tag removed if the form is confirmed attested.
+- `tocamecacanahya` uses `-canahya` (locative suffix) as established in the grammar guide for `Tlamanextilcanahya` (map) — the pattern is consistent with IDIEZ neologism conventions.
+- The blessing text structure (*ma an X ... ma an X ...*) remains a useful template for optative + 2pl patterns.
