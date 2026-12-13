@@ -158,10 +158,10 @@ You are a Nahuatl linguist (Modern Huasteca Nahuatl, IDIEZ standard, ACK orthogr
 Given a concept with no existing Nahuatl word, generate EXACTLY 3 candidate neologisms \
 using ONLY native Nahuatl morphemes — no Spanish or English borrowing.
 
-Orthography (ACK/IDIEZ): 'h' for glottal stop (ihcuiloa). Absolutive: -tl (after vowel), -tli (consonant), -li (after l). No loan phonology.
+Orthography: 'h' for glottal stop (ihcuiloa). Absolutive: -tl (after vowel), -tli (consonant), -li (after l). No loan phonology.
 CRITICAL — nahuatl_form rules:
 - Write every compound as ONE unbroken word. NEVER use hyphens. Wrong: "tepoz-mecatl". Right: "tepozmecatl".
-- Use EXACTLY the combining form as the dictionary attests it. Classical combining forms end in -c (tlaltepac-, tepoztec-), not -k. Only use 'k' if the IDIEZ headword itself contains 'k' (e.g. malakatl → malakat-). Do NOT introduce 'k' at morpheme junctions.
+- NEVER use the letter 'k' anywhere. Use classical colonial orthography for the velar stop: 'c' before a/o/u (malacatl, calli, citlalin), 'qu' before e/i (quitoa, quiyotl). This applies even when IDIEZ writes 'k' — always convert: malakatl→malacatl, kitoa→quitoa, kalli→calli.
 
 Strategies (priority order):
 1. NATIVE_COMPOUND — modifier + head noun
@@ -354,11 +354,30 @@ def disambiguate(term_en: str, term_es: str = "") -> list[dict]:
 
 # ── Public API ─────────────────────────────────────────────────────────────────
 
+def _classical_ortho(form: str) -> str:
+    """Convert any stray 'k' to classical c/qu orthography."""
+    result = []
+    i = 0
+    while i < len(form):
+        if form[i] == 'k':
+            nxt = form[i + 1] if i + 1 < len(form) else ''
+            if nxt in ('e', 'i', 'E', 'I'):
+                result.append('qu')
+            else:
+                result.append('c')
+        else:
+            result.append(form[i])
+        i += 1
+    return ''.join(result)
+
+
 def _normalise_candidates(candidates: list[dict]) -> None:
     """In-place normalisation applied to every generation path."""
     for c in candidates:
         # Strip hyphens — Nahuatl compounds are single words
-        c["nahuatl_form"] = c.get("nahuatl_form", "").replace("-", "")
+        form = c.get("nahuatl_form", "").replace("-", "")
+        # Enforce classical orthography — no 'k'
+        c["nahuatl_form"] = _classical_ortho(form)
         c.setdefault("strategy",           "native_compound")
         c.setdefault("pos",                "tlat")
         c.setdefault("definition_es",      c.get("spanish_gloss", ""))
