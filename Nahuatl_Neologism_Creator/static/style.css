@@ -227,6 +227,14 @@ p { margin-bottom: 0.75rem; }
   font-family: system-ui, sans-serif;
   margin-top: 2px;
 }
+.calque-tile .zh-nahuatl {
+  font-size: 0.72rem;
+  color: var(--brown);
+  display: block;
+  font-family: var(--mono, monospace);
+  margin-top: 3px;
+  font-weight: 600;
+}
 .calque-gloss {
   font-size: 0.82rem;
   color: var(--brown-lt);

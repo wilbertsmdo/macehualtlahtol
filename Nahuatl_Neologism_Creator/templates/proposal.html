@@ -65,7 +65,7 @@
   </div>
   {% endif %}
 
-  {% if cand.calque_parallel %}
+  {% if cand.strategy == 'calque' and cand.calque_parallel %}
   <div class="calque-section">
     <div class="calque-label">Término chino establecido (calco semántico)</div>
     <div class="calque-word">{{ cand.calque_parallel }}</div>
@@ -76,6 +76,7 @@
         <span class="zh-char">{{ tile.char }}</span>
         <span class="zh-pinyin">{{ tile.pinyin }}</span>
         <span class="zh-meaning">{{ tile.meaning_es or tile.meaning_en }}</span>
+        {% if tile.nahuatl_part %}<span class="zh-nahuatl">→ {{ tile.nahuatl_part }}</span>{% endif %}
       </div>
       {% endfor %}
     </div>

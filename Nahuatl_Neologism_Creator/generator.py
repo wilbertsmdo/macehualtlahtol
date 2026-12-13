@@ -198,19 +198,19 @@ Output — MUST be valid JSON, no markdown fences, no extra text:
       "definition_es": "1 oración español ≤15 palabras.",
       "definition_en": "1 English sentence ≤15 words.",
       "strategy": "native_compound|calque|classical_root|three_root",
-      "calque_parallel": "汉字 (pīnyīn) — ES gloss; or null",
-      "calque_breakdown": [{"char":"汉","pinyin":"hàn","meaning_es":"...","meaning_en":"..."}],
+      "calque_parallel": "汉字 (pīnyīn) — ES gloss; or null — ONLY set when strategy=calque",
+      "calque_breakdown": [{"char":"汉","pinyin":"hàn","meaning_es":"...","meaning_en":"...","nahuatl_part":"the Nahuatl morpheme that maps to this character"}],
       "morpheme_sources": ["morpheme — IDIEZ/Sullivan/Classical"],
       "confidence": 0.70
     }
   ]
 }
 
-calque_parallel RULES (critical — do not invent):
-- Use ONLY a real, established modern Chinese technical term (e.g. 卫星 wèixīng = satellite; 电脑 diànnǎo = computer; 手机 shǒujī = mobile phone; 人工智能 réngōng zhìnéng = AI; 互联网 hùliánwǎng = internet).
-- If you are not certain the Chinese compound is a genuine established word in Mandarin, set calque_parallel to null.
+calque_parallel RULES (critical):
+- calque_parallel and calque_breakdown MUST be null for strategy=native_compound, classical_root, or three_root. Only a CALQUE candidate may have a Chinese parallel.
+- For strategy=calque: use ONLY a real, established modern Chinese technical term (e.g. 卫星 wèixīng = satellite; 电脑 diànnǎo = computer; 手机 shǒujī = mobile phone; 人工智能 réngōng zhìnéng = AI; 互联网 hùliánwǎng = internet). If uncertain, set null.
 - NEVER invent a Chinese compound. An invented calque is worse than no calque.
-- calque_breakdown: one object per character; meaning_es/en explain that character's semantic role. If calque_parallel is null → calque_breakdown null.
+- calque_breakdown: one object per character. Each tile must include "nahuatl_part" — the exact Nahuatl morpheme in this candidate's nahuatl_form that corresponds to that Chinese character. This mapping must be real: the morpheme must actually appear in the word and must carry the same semantic role as that character. If calque_parallel is null → calque_breakdown null.
 Rank candidates highest to lowest confidence. nahuatl_definition must be fluent IDIEZ-style prose.\
 """
 
