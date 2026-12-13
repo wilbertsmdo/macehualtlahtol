@@ -126,6 +126,18 @@
 
 </div>{% endfor %}
 
+{% if alternatives %}
+<div class="card" style="margin-top:1.25rem">
+  <h3 style="margin-top:0">Formas alternativas sugeridas por la comunidad</h3>
+  <p class="muted" style="margin-bottom:0.5rem">Enviadas como votos «Alternativa». Se usarán como inspiración en la próxima generación.</p>
+  <div class="morpheme-list">
+    {% for alt in alternatives %}
+    <span class="morpheme-pill" style="font-size:1rem">{{ alt }}</span>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}
+
 {% if concept.status == 'voting' %}
 <div class="card" style="border-left:4px solid var(--clay); margin-top:1.5rem">
   <h3 style="margin-top:0">¿No convence ninguna forma?</h3>

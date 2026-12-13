@@ -158,7 +158,10 @@ You are a Nahuatl linguist (Modern Huasteca Nahuatl, IDIEZ standard, ACK orthogr
 Given a concept with no existing Nahuatl word, generate EXACTLY 3 candidate neologisms \
 using ONLY native Nahuatl morphemes — no Spanish or English borrowing.
 
-Orthography: 'h' for glottal stop (ihcuiloa). Absolutive: -tl (after vowel), -tli (consonant), -li (after l). No loan phonology.
+Orthography (ACK/IDIEZ): 'h' for glottal stop (ihcuiloa). Absolutive: -tl (after vowel), -tli (consonant), -li (after l). No loan phonology.
+CRITICAL — nahuatl_form rules:
+- Write every compound as ONE unbroken word. NEVER use hyphens. Wrong: "tepoz-mecatl". Right: "tepozmecatl".
+- 'k' in ACK represents the native Nahuatl velar stop (IDIEZ writes: kalli, kitoa, kisa). Use 'k' only where IDIEZ attests it; do not use 'k' to transliterate Spanish/English sounds.
 
 Strategies (priority order):
 1. NATIVE_COMPOUND — modifier + head noun
@@ -205,7 +208,8 @@ Rank candidates highest to lowest confidence. nahuatl_definition must be fluent 
 
 
 def _build_user_message(term_en: str, term_es: str, palette: list[dict],
-                        sense_label: str = "", sense_definition: str = "") -> str:
+                        sense_label: str = "", sense_definition: str = "",
+                        previous_forms: list[str] = None) -> str:
     lines = [
         f"Concept to coin: **{term_en}** (ES: {term_es or 'not provided'})",
         "",
@@ -215,6 +219,12 @@ def _build_user_message(term_en: str, term_es: str, palette: list[dict],
             "## CHOSEN SENSE (user selected this specific meaning — generate candidates for THIS sense ONLY)",
             f"  Label: {sense_label}",
             f"  Definition: {sense_definition}",
+            "",
+        ]
+    if previous_forms:
+        lines += [
+            "## Previously proposed / community-suggested forms (do NOT repeat these; treat as inspiration)",
+            "  " + ", ".join(previous_forms),
             "",
         ]
     lines += [
@@ -240,7 +250,7 @@ def _build_user_message(term_en: str, term_es: str, palette: list[dict],
         "  - -can/-yan (locative: place where)",
         "  - -qui/-c (agent: one who does)",
         "",
-        "Generate EXACTLY 3 candidates. Return ONLY the JSON object — no markdown, no preamble.",
+        "Generate EXACTLY 3 candidates. NO hyphens in nahuatl_form. Return ONLY the JSON object — no markdown, no preamble.",
     ]
     return "\n".join(lines)
 
@@ -341,7 +351,26 @@ def disambiguate(term_en: str, term_es: str = "") -> list[dict]:
 
 # ── Public API ─────────────────────────────────────────────────────────────────
 
-def generate(term_en: str, term_es: str = "", sense_label: str = "", sense_definition: str = "") -> dict:
+def _normalise_candidates(candidates: list[dict]) -> None:
+    """In-place normalisation applied to every generation path."""
+    for c in candidates:
+        # Strip hyphens — Nahuatl compounds are single words
+        c["nahuatl_form"] = c.get("nahuatl_form", "").replace("-", "")
+        c.setdefault("strategy",           "native_compound")
+        c.setdefault("pos",                "tlat")
+        c.setdefault("definition_es",      c.get("spanish_gloss", ""))
+        c.setdefault("definition_en",      c.get("english_gloss", ""))
+        c.setdefault("calque_parallel",    None)
+        c.setdefault("calque_breakdown",   None)
+        c.setdefault("morpheme_sources",   [])
+        c.setdefault("confidence",         0.75)
+        c.setdefault("nahuatl_definition", "")
+        if not c.get("calque_parallel"):
+            c["calque_breakdown"] = None
+
+
+def generate(term_en: str, term_es: str = "", sense_label: str = "", sense_definition: str = "",
+             previous_forms: list[str] = None) -> dict:
     """
     Generate Nahuatl neologism candidates for a concept.
 
@@ -366,28 +395,14 @@ def generate(term_en: str, term_es: str = "", sense_label: str = "", sense_defin
         raise ValueError(f"API returned non-JSON response: {e}\n\nRaw:\n{raw[:500]}")
 
     result["usage"] = usage
-
-    # Normalise: ensure required fields on each candidate
-    for c in result.get("candidates", []):
-        c.setdefault("strategy", "native_compound")
-        c.setdefault("pos", "tlat")
-        c.setdefault("definition_es", c.get("spanish_gloss", ""))
-        c.setdefault("definition_en", c.get("english_gloss", ""))
-        c.setdefault("calque_parallel", None)
-        c.setdefault("calque_breakdown", None)
-        c.setdefault("morpheme_sources", [])
-        c.setdefault("confidence", 0.75)
-        c.setdefault("nahuatl_definition", "")
-        # If calque_parallel is null, ensure breakdown is also null
-        if not c.get("calque_parallel"):
-            c["calque_breakdown"] = None
-
+    _normalise_candidates(result.get("candidates", []))
     return result
 
 
 # ── Streaming generation ───────────────────────────────────────────────────────
 
-def generate_stream(term_en: str, term_es: str = "", sense_label: str = "", sense_definition: str = ""):
+def generate_stream(term_en: str, term_es: str = "", sense_label: str = "", sense_definition: str = "",
+                    previous_forms: list[str] = None):
     """
     Stream Nahuatl neologism generation via Anthropic SSE.
 
@@ -397,7 +412,7 @@ def generate_stream(term_en: str, term_es: str = "", sense_label: str = "", sens
     Raises on network or parse error.
     """
     palette  = _build_palette(term_en, term_es)
-    user_msg = _build_user_message(term_en, term_es, palette, sense_label, sense_definition)
+    user_msg = _build_user_message(term_en, term_es, palette, sense_label, sense_definition, previous_forms)
     log.info(f"Streaming candidates for: '{term_en}' ({len(palette)} palette hints)")
 
     if not API_KEY:
@@ -455,19 +470,7 @@ def generate_stream(term_en: str, term_es: str = "", sense_label: str = "", sens
     except json.JSONDecodeError as e:
         raise ValueError(f"API returned non-JSON: {e}\nRaw: {full_text[:400]}")
 
-    for c in result.get("candidates", []):
-        c.setdefault("strategy",          "native_compound")
-        c.setdefault("pos",               "tlat")
-        c.setdefault("definition_es",     c.get("spanish_gloss", ""))
-        c.setdefault("definition_en",     c.get("english_gloss", ""))
-        c.setdefault("calque_parallel",   None)
-        c.setdefault("calque_breakdown",  None)
-        c.setdefault("morpheme_sources",  [])
-        c.setdefault("confidence",        0.75)
-        c.setdefault("nahuatl_definition","")
-        if not c.get("calque_parallel"):
-            c["calque_breakdown"] = None
-
+    _normalise_candidates(result.get("candidates", []))
     result["usage"] = {"input_tokens": input_tokens, "output_tokens": output_tokens}
     yield {"type": "done", "result": result, "usage": result["usage"]}
 

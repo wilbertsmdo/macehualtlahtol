@@ -197,6 +197,21 @@ def add_candidate(concept_id: str, candidate: dict) -> dict:
     return {"id": cid, **candidate}
 
 
+def get_alternative_votes(concept_id: str) -> list[str]:
+    """Return unique alternative Nahuatl forms submitted by community voters for this concept."""
+    with _conn() as c:
+        rows = c.execute(
+            """SELECT DISTINCT v.alternative
+               FROM votes v
+               JOIN candidates ca ON v.candidate_id = ca.id
+               WHERE ca.concept_id = ? AND v.vote = 'alternative'
+                 AND v.alternative IS NOT NULL AND v.alternative != ''
+               ORDER BY v.voted_at""",
+            (concept_id,),
+        ).fetchall()
+    return [row["alternative"] for row in rows]
+
+
 def get_candidates(concept_id: str) -> list[dict]:
     with _conn() as c:
         rows = c.execute(

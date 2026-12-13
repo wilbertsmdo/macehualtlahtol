@@ -477,11 +477,15 @@ def ui_regenerate(concept_id: str):
 
     term_en  = concept["term_en"]
     term_es  = concept.get("term_es", "") or ""
-    # term_es may be "Label: definition" if stored from the propose flow
     sense_label = sense_definition = ""
     if ": " in term_es:
         parts = term_es.split(": ", 1)
         sense_label, sense_definition = parts[0], parts[1]
+
+    # Collect all previously generated forms + community alternatives as hints
+    existing_candidates = db.get_candidates(concept_id)
+    previous_forms = [c["nahuatl_form"] for c in existing_candidates if c.get("nahuatl_form")]
+    previous_forms += db.get_alternative_votes(concept_id)
 
     def _sse(obj):
         return f"data: {json.dumps(obj, ensure_ascii=False)}\n\n"
@@ -490,7 +494,8 @@ def ui_regenerate(concept_id: str):
         t0 = time.time()
         try:
             full_result = None
-            for event in gen.generate_stream(term_en, term_es, sense_label, sense_definition):
+            for event in gen.generate_stream(term_en, term_es, sense_label, sense_definition,
+                                             previous_forms=previous_forms or None):
                 if event["type"] == "delta":
                     yield _sse({"type": "token", "output_tokens": event["output_tokens"]})
                 elif event["type"] == "done":
@@ -534,8 +539,9 @@ def ui_proposal(concept_id: str):
     concept = db.get_concept(concept_id)
     if not concept:
         abort(404)
-    candidates = [_parse_candidate(c) for c in db.get_candidates(concept_id)]
-    return render_template("proposal.html", concept=concept, candidates=candidates)
+    candidates   = [_parse_candidate(c) for c in db.get_candidates(concept_id)]
+    alternatives = db.get_alternative_votes(concept_id)
+    return render_template("proposal.html", concept=concept, candidates=candidates, alternatives=alternatives)
 
 
 @app.post("/ui/vote")
