@@ -161,7 +161,7 @@ using ONLY native Nahuatl morphemes — no Spanish or English borrowing.
 Orthography (ACK/IDIEZ): 'h' for glottal stop (ihcuiloa). Absolutive: -tl (after vowel), -tli (consonant), -li (after l). No loan phonology.
 CRITICAL — nahuatl_form rules:
 - Write every compound as ONE unbroken word. NEVER use hyphens. Wrong: "tepoz-mecatl". Right: "tepozmecatl".
-- 'k' in ACK represents the native Nahuatl velar stop (IDIEZ writes: kalli, kitoa, kisa). Use 'k' only where IDIEZ attests it; do not use 'k' to transliterate Spanish/English sounds.
+- Use EXACTLY the combining form as the dictionary attests it. Classical combining forms end in -c (tlaltepac-, tepoztec-), not -k. Only use 'k' if the IDIEZ headword itself contains 'k' (e.g. malakatl → malakat-). Do NOT introduce 'k' at morpheme junctions.
 
 Strategies (priority order):
 1. NATIVE_COMPOUND — modifier + head noun
