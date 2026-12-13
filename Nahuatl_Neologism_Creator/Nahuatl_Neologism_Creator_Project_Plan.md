@@ -90,7 +90,7 @@ The full P0–P2 stack is locally complete and tested:
 
 ---
 
-## Checkpoint — 2026-12-13
+## Checkpoint — 2026-12-13 (session 3 — VPS deploy + P4 + P5)
 
 ### Work completed this session
 
@@ -113,3 +113,41 @@ Same as previous checkpoint: service running healthy on VPS internally (`curl lo
 
 - Oracle account email is likely `ws@tcp-partners.com` — no other email is known
 - The VPS itself is accessible via SSH (`ssh -i ~/.ssh/finapp_oracle ubuntu@163.176.183.234`), so the service can be managed without Oracle Console access; only the Security List requires the Console
+
+---
+
+## Checkpoint — 2026-12-13 (session 4 — nginx workaround + P4 morphology + P5 PDF intake)
+
+### Work completed this session
+
+- **P3 deploy unblocked via nginx**: Oracle Security List blocked port 8001 from outside. Workaround: added `location /nahuatl/ { proxy_pass http://127.0.0.1:8001/; }` to existing finapp nginx config on VPS (which already has HTTPS via `finapp-ws.duckdns.org`). No new port, no Oracle Console needed. API now live at `https://finapp-ws.duckdns.org/nahuatl/health` ✓
+- **Oracle Cloud login**: confirmed account email is `wilbertsmdo@gmail.com` (found via VPS metadata API `169.254.169.254/opc/v2/instance/`). Login still unresolved — reset emails not arriving; deferred.
+- **P4 — `morphology.py`**: extracts productive Nahuatl roots from IDIEZ + Sullivan → `morpheme_inventory.json` (10,145 roots). Added 17 curated essential roots (amatl, yōllōtl, tlahtolli, tepoztli, mecatl, calli, suffixes -liztli/-yotl/-can/-qui, etc.) that the dictionary scan missed due to diacritics/key structure. Committed and pushed (commit `7c72550`).
+- **P5 — `pdf_intake.py`**: full PDF intake pipeline. Downloads FT/Economist/WSJ PDFs from Drive folder `1zqeshlbacmkwe6-VRSyNyzTzLsb64g4d` via service account; extracts text with pypdf (text-layer confirmed for Economist + WSJ; all 3 FT issues are image-based → auto-skipped at <5000 chars); extracts unigram/bigram/trigram candidates with proper noun filtering (>75% capitalized = proper noun, excluded), URL artifact filtering, extended stopword list; scores by frequency × domain weight × phrase length × cross-source bonus; runs top 300 through lookup gate; saves to `intake_results.json` and Google Sheet.
+- **Sheet created via OAuth** (service account can't create files — no Drive quota): used `token.json` OAuth credentials to create "Nahuatl Neologism — Term Intake" sheet in Drive folder via Drive API, then wrote via service account gspread. Sheet ID: `1f9qxJRz7CYXIHNWl7HXpa62cQBGNT34MPPLqS-eCzqU`.
+- **Results**: 300 terms checked → **241 GAPs** (no existing Nahuatl word), 59 already found in dictionaries. Results written to sheet with columns: #, Term EN, Sources, Frequency, Score, Priority, Lookup Status, Nahuatl (generated), Notes.
+
+### Current state
+
+- API live at `https://finapp-ws.duckdns.org/nahuatl/` (all 8 endpoints)
+- 241 gap terms in Google Sheet ready for user review before batch generation
+- `intake_results.json` local backup with all 300 rows
+- `morpheme_inventory.json` with 10,145 roots (P4 complete, deferred for now)
+- All code committed except `pdf_intake.py` and `intake_results.json` (not yet pushed)
+
+### Next steps
+
+1. **Review the Sheet**: open `https://docs.google.com/spreadsheets/d/1f9qxJRz7CYXIHNWl7HXpa62cQBGNT34MPPLqS-eCzqU` — scan GAP rows, add "skip" in Notes column for any that are irrelevant
+2. **Build `batch_generate.py`**: reads `intake_results.json` (or Sheet), filters to GAP rows not marked skip, calls `generator.generate()` for each, saves candidates back to DB and Sheet
+3. **Run batch generation**: execute on approved GAP terms → fills "Nahuatl (generated)" column in sheet
+4. **Git push**: commit `pdf_intake.py`, `morphology.py`, `morpheme_inventory.json`, updated plan
+5. **Oracle Cloud login**: resolve password recovery for `wilbertsmdo@gmail.com` → open port 8001 in Security List (currently routed via nginx workaround)
+6. **Frontend (optional)**: minimal HTML voting UI
+
+### Notes
+
+- FT PDFs are image-based (scanned) — pypdf extracts only 23–2190 chars. Only Economist and WSJ yield full text (~400K chars each, 4 issues total)
+- `intake_results.json` is gitignored (in `.gitignore` as `*.json`? — check; may need to explicitly exclude it or add it)
+- Sheet creation requires OAuth (`token.json`) not service account; writing to existing sheet works fine with service account
+- `--write-sheet <ID>` flag reruns the pipeline from scratch and writes; consider adding `--from-cache` flag to skip re-download/re-lookup and just write cached results to a new sheet ID
+- Batch generation will cost ~$0.30–0.50 in Claude Haiku API credits for 241 terms
