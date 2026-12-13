@@ -149,6 +149,8 @@ def _add_expansions(keywords: set, term_en: str):
         keywords.update(["cure", "sick", "body"])
     if any(w in term for w in ["law", "legal", "court", "justice", "govern"]):
         keywords.update(["rule", "order", "command", "people"])
+    if any(w in term for w in ["satellite", "orbit", "space", "star", "sky", "celestial", "cosmos", "astro"]):
+        keywords.update(["star", "sky", "heaven", "circle", "revolve", "spin"])
 
 
 # ── Claude API call ────────────────────────────────────────────────────────────
@@ -170,7 +172,17 @@ CRITICAL — nahuatl_form rules:
 
 Strategies (priority order):
 1. NATIVE_COMPOUND — modifier + head noun
-2. CALQUE — decompose semantically → map each component to a Nahuatl morpheme → compound
+2. CALQUE — CONSTRUCTION ORDER IS MANDATORY:
+   a. Identify the Chinese term (e.g. 卫星 wèixīng).
+   b. For EACH character, write down its primary meaning (卫=orbit/guard around; 星=star/celestial body).
+   c. For EACH meaning, find the BEST attested Nahuatl morpheme by tier:
+      - Tier 3 first: same denotation. Examples: 星(star)→citlalin; 电(electric)→tlanextli; 脑(brain)→yōllōtl; 手(hand)→maitl; 机(machine)→tepoztli
+      - Tier 2 if no tier-3: captures the action/property. Examples: 卫(orbit around)→malacatl (that which revolves)
+      - Tier 1 only as last resort: evokes the domain (ilhuicatl "sky" for "star" ✗ — sky ≠ star, penalised)
+      WRONG: 星(star)→ilhuicatl — sky is not a star. RIGHT: 星(star)→citlalin — citlalin IS a star.
+   d. Assemble the compound from those morphemes IN CHARACTER ORDER.
+   e. nahuatl_part in each calque_breakdown tile = the morpheme you chose for that character.
+   NEVER assign morphemes to characters arbitrarily or after the fact. The character meaning DRIVES the morpheme choice.
 3. CLASSICAL_ROOT — Classical root with Modern Huasteca patterns
 4. THREE_ROOT — only when two roots are genuinely insufficient
 
