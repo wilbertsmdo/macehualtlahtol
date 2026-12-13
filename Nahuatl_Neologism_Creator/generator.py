@@ -28,7 +28,7 @@ log = logging.getLogger(__name__)
 API_KEY   = os.environ.get("ANTHROPIC_API_KEY", "")
 API_URL   = "https://api.anthropic.com/v1/messages"
 MODEL     = "claude-haiku-4-5-20251001"   # cost-efficient; upgrade to sonnet-4-6 if needed
-MAX_TOKENS = 2048
+MAX_TOKENS = 1500
 
 _BASE        = Path(__file__).parent.parent
 _IDIEZ_PATH  = _BASE / "Nahuatl_Translator2/dictionaries/dictionary_idiez.json"
@@ -156,7 +156,7 @@ def _add_expansions(keywords: set, term_en: str):
 _SYSTEM = """\
 You are a Nahuatl linguist specializing in Modern Huasteca Nahuatl (IDIEZ standard, \
 ACK orthography). Your task: given an English/Spanish concept with no existing Nahuatl word, \
-generate 3–5 candidate neologisms using ONLY native Nahuatl morphemes — no Spanish or English borrowing.
+generate EXACTLY 3 candidate neologisms using ONLY native Nahuatl morphemes — no Spanish or English borrowing.
 
 ## Orthography (ACK standard)
 - Use 'h' for glottal stop (ihcuiloa, not iicuiloa). Macrons optional but preferred for long vowels.
@@ -195,12 +195,12 @@ generate 3–5 candidate neologisms using ONLY native Nahuatl morphemes — no S
     {
       "nahuatl_form": "...",
       "derivation": "De: morpheme1 \\"gloss\\" + morpheme2 \\"gloss\\"",
-      "nahuatl_definition": "In X quitoznequi ... (1–2 sentences in Modern Huasteca Nahuatl, IDIEZ prose style)",
+      "nahuatl_definition": "In X quitoznequi ... (1 sentence in Modern Huasteca Nahuatl, IDIEZ prose style, ≤20 words)",
       "spanish_gloss": "...",
       "english_gloss": "...",
       "pos": "tlat|tlap|quen|tlach1|tlach2|tlach3",
-      "definition_es": "Definición completa en español (1-2 oraciones).",
-      "definition_en": "Full definition in English (1-2 sentences).",
+      "definition_es": "Definición en español, 1 oración, ≤15 palabras.",
+      "definition_en": "English definition, 1 sentence, ≤15 words.",
       "strategy": "native_compound|calque|classical_root|three_root",
       "calque_parallel": "汉字 (pīnyīn) — translation in ES; or null if none",
       "calque_breakdown": [
@@ -262,7 +262,7 @@ def _build_user_message(term_en: str, term_es: str, palette: list[dict],
         "  - -can/-yan (locative: place where)",
         "  - -qui/-c (agent: one who does)",
         "",
-        "Generate 3–5 candidates. Return ONLY the JSON object — no markdown, no preamble.",
+        "Generate EXACTLY 3 candidates. Return ONLY the JSON object — no markdown, no preamble.",
     ]
     return "\n".join(lines)
 
