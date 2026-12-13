@@ -27,7 +27,7 @@ log = logging.getLogger(__name__)
 
 API_KEY   = os.environ.get("ANTHROPIC_API_KEY", "")
 API_URL   = "https://api.anthropic.com/v1/messages"
-MODEL     = "claude-haiku-4-5-20251001"   # cost-efficient; upgrade to sonnet-4-6 if needed
+MODEL     = "claude-sonnet-4-6"
 MAX_TOKENS = 1500
 
 _BASE        = Path(__file__).parent.parent
