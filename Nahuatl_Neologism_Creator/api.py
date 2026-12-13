@@ -33,8 +33,9 @@ app = Flask(__name__)
 app.secret_key = os.environ.get("FLASK_SECRET", "nahuatl-neologism-dev-secret")
 
 # Inject base_url into every template so links include the nginx subpath prefix.
-# Set SCRIPT_NAME=/nahuatl in the environment when serving behind a proxy prefix.
-_BASE_URL = os.environ.get("SCRIPT_NAME", "").rstrip("/")
+# Set URL_PREFIX=/nahuatl in the environment when serving behind a proxy prefix.
+# (Do NOT use SCRIPT_NAME — gunicorn passes that into the WSGI environ causing errors.)
+_BASE_URL = os.environ.get("URL_PREFIX", "").rstrip("/")
 
 @app.context_processor
 def _inject_base_url():
