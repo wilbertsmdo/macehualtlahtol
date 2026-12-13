@@ -32,6 +32,13 @@
     <button type="button" class="btn btn-primary" id="disambig-btn" onclick="startDisambig()">Buscar significados</button>
   </div>
 
+  {# Loading indicator — disambiguation phase #}
+  <div class="loading-bar" id="disambig-bar"><div class="loading-bar-fill"></div></div>
+  <div class="loading-msg" id="disambig-msg">
+    <div class="spinner"><span></span><span></span><span></span></div>
+    Buscando significados del término…
+  </div>
+
   {# Hidden fields populated after user picks a sense #}
   <input type="hidden" name="sense_label"      id="sense_label">
   <input type="hidden" name="sense_definition" id="sense_definition">
@@ -39,12 +46,17 @@
   {# ── Sense picker (shown after first click) ── #}
   <div class="sense-picker" id="sense-picker">
     <h3>Selecciona el significado exacto:</h3>
-    <div class="sense-grid" id="sense-grid">
-      <p class="muted" id="sense-loading">Buscando significados…</p>
+    <div class="sense-grid" id="sense-grid"></div>
+
+    {# Loading indicator — generation phase #}
+    <div class="loading-bar" id="gen-bar"><div class="loading-bar-fill"></div></div>
+    <div class="loading-msg" id="gen-msg">
+      <div class="spinner"><span></span><span></span><span></span></div>
+      Claude está generando candidatos náhuatl… puede tardar 20–30 segundos.
     </div>
-    <div style="display:flex; gap:0.75rem; align-items:center; flex-wrap:wrap;">
+
+    <div style="margin-top:0.5rem">
       <button type="submit" class="btn btn-primary" id="generate-btn" disabled>Generar candidatos náhuatl</button>
-      <span class="muted" id="generate-status" style="display:none; font-size:0.88rem">Generando con Claude… 15–30 seg.</span>
     </div>
   </div>
 </form>
@@ -78,11 +90,13 @@ function startDisambig() {
   if (!termEn) { alert('Escribe el término en inglés primero.'); return; }
   if (!email)  { alert('Escribe tu correo electrónico.'); return; }
 
+  // Show disambiguation spinner
   document.getElementById('disambig-btn').disabled = true;
   document.getElementById('disambig-btn').textContent = 'Buscando…';
-  document.getElementById('sense-picker').classList.add('open');
-  document.getElementById('sense-loading').style.display = 'block';
-  document.getElementById('sense-grid').innerHTML = '<p class="muted" id="sense-loading">Buscando significados…</p>';
+  document.getElementById('disambig-bar').classList.add('active');
+  document.getElementById('disambig-msg').classList.add('active');
+  document.getElementById('sense-picker').classList.remove('open');
+  document.getElementById('sense-grid').innerHTML = '';
   document.getElementById('generate-btn').disabled = true;
   selectedSense = null;
 
@@ -95,19 +109,25 @@ function startDisambig() {
   .then(function(data) {
     document.getElementById('disambig-btn').disabled = false;
     document.getElementById('disambig-btn').textContent = 'Buscar significados';
+    document.getElementById('disambig-bar').classList.remove('active');
+    document.getElementById('disambig-msg').classList.remove('active');
+    document.getElementById('sense-picker').classList.add('open');
     renderSenses(data.senses || []);
   })
-  .catch(function(err) {
+  .catch(function() {
     document.getElementById('disambig-btn').disabled = false;
     document.getElementById('disambig-btn').textContent = 'Buscar significados';
-    document.getElementById('sense-grid').innerHTML = '<p class="muted">Error al buscar significados. Intenta de nuevo.</p>';
+    document.getElementById('disambig-bar').classList.remove('active');
+    document.getElementById('disambig-msg').classList.remove('active');
+    document.getElementById('sense-grid').innerHTML = '<p class="muted">Error al buscar. Intenta de nuevo.</p>';
+    document.getElementById('sense-picker').classList.add('open');
   });
 }
 
 function renderSenses(senses) {
   var grid = document.getElementById('sense-grid');
   if (!senses.length) {
-    grid.innerHTML = '<p class="muted">No se encontraron significados. Intenta con otro término.</p>';
+    grid.innerHTML = '<p class="muted">No se encontraron significados distintos.</p>';
     return;
   }
   grid.innerHTML = '';
@@ -131,8 +151,15 @@ function renderSenses(senses) {
 }
 
 document.getElementById('generate-btn').addEventListener('click', function() {
+  if (!selectedSense) return;
+  // Show generation spinner
   document.getElementById('generate-btn').disabled = true;
-  document.getElementById('generate-status').style.display = 'inline';
+  document.getElementById('generate-btn').textContent = 'Generando…';
+  document.getElementById('gen-bar').classList.add('active');
+  document.getElementById('gen-msg').classList.add('active');
+  // Disable sense cards
+  document.querySelectorAll('.sense-card').forEach(function(c) { c.style.pointerEvents = 'none'; });
+  // Let the form submit normally
 });
 </script>
 {% endblock %}
