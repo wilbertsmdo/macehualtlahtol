@@ -19,14 +19,12 @@
 
   <div class="card-row">
     <span class="card-title">{{ cand.nahuatl_form }}</span>
+    {% if cand.pos_abbr %}<em style="color:var(--muted); font-size:0.9rem">{{ cand.pos_abbr }}</em>{% endif %}
     <span class="tag">{{ cand.strategy | replace('_',' ') }}</span>
     {% if cand.status == 'ratified' %}
       <span class="tag ratified">ratificado ✓</span>
     {% elif cand.status == 'archived' %}
       <span class="tag" style="background:var(--muted)">archivado</span>
-    {% endif %}
-    {% if cand.english_gloss %}
-      <span class="card-gloss">— {{ cand.english_gloss }}</span>
     {% endif %}
   </div>
 
@@ -38,8 +36,11 @@
   <div class="nah-def">{{ cand.nahuatl_definition }}</div>
   {% endif %}
 
-  {% if cand.spanish_gloss %}
-  <p class="muted" style="margin:0.3rem 0 0.5rem">ES: {{ cand.spanish_gloss }}</p>
+  {% if cand.definition_es or cand.spanish_gloss %}
+  <p style="margin:0.25rem 0 0.1rem; font-size:0.92rem"><strong>ES</strong> {{ cand.definition_es or cand.spanish_gloss }}</p>
+  {% endif %}
+  {% if cand.definition_en or cand.english_gloss %}
+  <p style="margin:0 0 0.5rem; font-size:0.92rem"><strong>EN</strong> {{ cand.definition_en or cand.english_gloss }}</p>
   {% endif %}
 
   {% if cand.confidence %}

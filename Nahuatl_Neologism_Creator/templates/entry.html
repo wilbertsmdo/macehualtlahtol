@@ -6,8 +6,12 @@
 
 <div class="entry-card">
   <div class="entry-header">
-    <div class="nah-word">{{ entry.nahuatl }}</div>
+    <div class="nah-word">
+      {{ entry.nahuatl }}
+      {% if entry.pos_abbr %}<em style="font-size:1rem; opacity:0.75; font-weight:normal; margin-left:0.4rem">{{ entry.pos_abbr }}</em>{% endif %}
+    </div>
     <div class="glosses">
+      {% if entry.pos_label %}{{ entry.pos_label }} · {% endif %}
       {% if entry.spanish %}ES: {{ entry.spanish }}{% endif %}
       {% if entry.english %} · EN: {{ entry.english }}{% endif %}
     </div>
@@ -21,6 +25,13 @@
 
     {% if entry.nahuatl_definition %}
     <div class="nah-def">{{ entry.nahuatl_definition }}</div>
+    {% endif %}
+
+    {% if entry.definition_es %}
+    <p style="margin:0.25rem 0 0.1rem; font-size:0.92rem"><strong>ES</strong> {{ entry.definition_es }}</p>
+    {% endif %}
+    {% if entry.definition_en %}
+    <p style="margin:0 0 0.75rem; font-size:0.92rem"><strong>EN</strong> {{ entry.definition_en }}</p>
     {% endif %}
 
     {% if entry.calque_parallel %}

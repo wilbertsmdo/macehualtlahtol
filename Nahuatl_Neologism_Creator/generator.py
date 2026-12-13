@@ -175,6 +175,14 @@ generate 3–5 candidate neologisms using ONLY native Nahuatl morphemes — no S
 - Nominalize verbs: verb + -liztli (action noun), verb + -yotl (abstract quality)
 - Agent noun: verb + -qui or -c
 
+## Part-of-speech codes (IDIEZ standard)
+- tlat  = sustantivo / noun (most neologisms will be this)
+- tlap  = adjetivo / adjective
+- quen  = adverbio / adverb
+- tlach1 = verbo intransitivo / intransitive verb
+- tlach2 = verbo transitivo / transitive verb
+- tlach3 = verbo reflexivo / reflexive verb
+
 ## Output — MUST be valid JSON, no markdown fences, no extra text:
 {
   "concept_en": "...",
@@ -190,6 +198,9 @@ generate 3–5 candidate neologisms using ONLY native Nahuatl morphemes — no S
       "nahuatl_definition": "In X quitoznequi ... (1–2 sentences in Modern Huasteca Nahuatl, IDIEZ prose style)",
       "spanish_gloss": "...",
       "english_gloss": "...",
+      "pos": "tlat|tlap|quen|tlach1|tlach2|tlach3",
+      "definition_es": "Definición completa en español (1-2 oraciones).",
+      "definition_en": "Full definition in English (1-2 sentences).",
       "strategy": "native_compound|calque|classical_root|three_root",
       "calque_parallel": "汉字 (pīnyīn) — translation in ES; or null if none",
       "calque_breakdown": [
@@ -376,6 +387,9 @@ def generate(term_en: str, term_es: str = "", sense_label: str = "", sense_defin
     # Normalise: ensure required fields on each candidate
     for c in result.get("candidates", []):
         c.setdefault("strategy", "native_compound")
+        c.setdefault("pos", "tlat")
+        c.setdefault("definition_es", c.get("spanish_gloss", ""))
+        c.setdefault("definition_en", c.get("english_gloss", ""))
         c.setdefault("calque_parallel", None)
         c.setdefault("calque_breakdown", None)
         c.setdefault("morpheme_sources", [])

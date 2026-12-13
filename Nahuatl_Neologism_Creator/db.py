@@ -53,6 +53,9 @@ def init_db():
             nahuatl_definition  TEXT,
             spanish_gloss       TEXT,
             english_gloss       TEXT,
+            definition_es       TEXT,  -- full Spanish definition (1-2 sentences)
+            definition_en       TEXT,  -- full English definition (1-2 sentences)
+            pos                 TEXT,  -- 'tlat'=s. | 'tlap'=adj. | 'quen'=adv. | 'tlach1'=v.i. | 'tlach2'=v.t. | 'tlach3'=v.r.
             strategy            TEXT,
             -- 'native_compound' | 'calque' | 'classical_root' | 'three_root'
             calque_parallel     TEXT,
@@ -153,9 +156,9 @@ def add_candidate(concept_id: str, candidate: dict) -> dict:
         c.execute(
             """INSERT INTO candidates
                (id, concept_id, nahuatl_form, derivation, nahuatl_definition,
-                spanish_gloss, english_gloss, strategy, calque_parallel,
-                calque_breakdown, morpheme_sources, confidence)
-               VALUES (?,?,?,?,?,?,?,?,?,?,?,?)""",
+                spanish_gloss, english_gloss, definition_es, definition_en, pos,
+                strategy, calque_parallel, calque_breakdown, morpheme_sources, confidence)
+               VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
             (
                 cid,
                 concept_id,
@@ -164,6 +167,9 @@ def add_candidate(concept_id: str, candidate: dict) -> dict:
                 candidate.get("nahuatl_definition"),
                 candidate.get("spanish_gloss"),
                 candidate.get("english_gloss"),
+                candidate.get("definition_es"),
+                candidate.get("definition_en"),
+                candidate.get("pos"),
                 candidate.get("strategy"),
                 candidate.get("calque_parallel"),
                 json.dumps(breakdown) if breakdown else None,
@@ -270,6 +276,9 @@ def export_dictionary() -> list[dict]:
                 "term_en_input": r["term_en"],
                 "term_es_input": r["term_es"],
                 "nahuatl_definition": r["nahuatl_definition"],
+                "definition_es": r["definition_es"],
+                "definition_en": r["definition_en"],
+                "pos": r["pos"],
                 "derivation": r["derivation"],
                 "strategy": r["strategy"],
                 "calque_parallel": r["calque_parallel"],

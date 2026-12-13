@@ -283,14 +283,27 @@ def disambiguate_endpoint():
 
 # ── UI helpers ─────────────────────────────────────────────────────────────────
 
+_POS_LABELS = {
+    "tlat":   ("s.",      "sustantivo"),
+    "tlap":   ("adj.",    "adjetivo"),
+    "quen":   ("adv.",    "adverbio"),
+    "tlach1": ("v.i.",    "verbo intransitivo"),
+    "tlach2": ("v.t.",    "verbo transitivo"),
+    "tlach3": ("v.r.",    "verbo reflexivo"),
+}
+
 def _parse_candidate(c: dict) -> dict:
-    """Deserialise JSON text fields on a candidate row from the DB."""
+    """Deserialise JSON text fields and add pos_abbr / pos_label."""
     for field in ("calque_breakdown", "morpheme_sources"):
         if isinstance(c.get(field), str):
             try:
                 c[field] = json.loads(c[field])
             except (ValueError, TypeError):
                 c[field] = None
+    pos = c.get("pos") or "tlat"
+    abbr, label = _POS_LABELS.get(pos, ("s.", "sustantivo"))
+    c["pos_abbr"]  = abbr
+    c["pos_label"] = label
     return c
 
 
@@ -408,6 +421,10 @@ def ui_entry(concept_id: str):
     entry = next((e for e in entries if e["id"] == concept_id), None)
     if not entry:
         abort(404)
+    pos = entry.get("pos") or "tlat"
+    abbr, label = _POS_LABELS.get(pos, ("s.", "sustantivo"))
+    entry["pos_abbr"]  = abbr
+    entry["pos_label"] = label
     return render_template("entry.html", entry=entry)
 
 
