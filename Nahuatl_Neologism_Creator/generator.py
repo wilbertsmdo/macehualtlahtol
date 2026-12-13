@@ -281,7 +281,10 @@ def _call_api_body(body: dict, retries: int = 3) -> str:
         try:
             resp = requests.post(API_URL, headers=headers, json=body, timeout=60)
             resp.raise_for_status()
-            return resp.json()["content"][0]["text"]
+            data = resp.json()
+            text  = data["content"][0]["text"]
+            usage = data.get("usage", {})
+            return text, usage
         except requests.RequestException as e:
             if attempt < retries - 1:
                 wait = 5 * (2 ** attempt)
@@ -291,7 +294,7 @@ def _call_api_body(body: dict, retries: int = 3) -> str:
                 raise
 
 
-def _call_api(user_msg: str, retries: int = 3) -> str:
+def _call_api(user_msg: str, retries: int = 3) -> tuple[str, dict]:
     body = {
         "model": MODEL,
         "max_tokens": MAX_TOKENS,
@@ -350,7 +353,7 @@ def disambiguate(term_en: str, term_es: str = "") -> list[dict]:
         "system": _DISAMBIG_SYSTEM,
         "messages": [{"role": "user", "content": user_msg}],
     }
-    raw = _call_api_body(body)
+    raw, _usage = _call_api_body(body)
     try:
         result = _parse_response(raw)
         return result.get("senses", [])
@@ -377,12 +380,14 @@ def generate(term_en: str, term_es: str = "", sense_label: str = "", sense_defin
     user_msg = _build_user_message(term_en, term_es, palette, sense_label, sense_definition)
 
     log.info(f"Generating candidates for: '{term_en}' ({len(palette)} palette hints)")
-    raw = _call_api(user_msg)
+    raw, usage = _call_api(user_msg)
 
     try:
         result = _parse_response(raw)
     except json.JSONDecodeError as e:
         raise ValueError(f"API returned non-JSON response: {e}\n\nRaw:\n{raw[:500]}")
+
+    result["usage"] = usage
 
     # Normalise: ensure required fields on each candidate
     for c in result.get("candidates", []):

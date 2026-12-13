@@ -17,6 +17,7 @@ Auth:
 
 import json
 import os
+import time
 import logging
 from functools import wraps
 
@@ -359,12 +360,14 @@ def ui_propose():
         return redirect(_BASE_URL + url_for("ui_index"))
 
     user = _get_or_create_user(email)
+    t0 = time.time()
     try:
         gen_result = gen.generate(term_en, term_es, sense_label, sense_definition)
     except Exception as e:
         log.error(f"Generator error: {e}")
         flash(f"Error al generar candidatos: {e}", "error")
         return redirect(_BASE_URL + url_for("ui_index"))
+    elapsed = int(time.time() - t0)
 
     # Store chosen sense in concept term_es field if no Spanish term given
     concept_note = f"{sense_label}: {sense_definition}" if sense_label else term_es
@@ -373,7 +376,14 @@ def ui_propose():
     for c in gen_result.get("candidates", []):
         db.add_candidate(concept["id"], c)
 
-    flash(f"¡{len(gen_result.get('candidates', []))} candidatos generados para '{term_en}'! Ahora puedes votar.", "success")
+    usage = gen_result.get("usage", {})
+    tok_in  = usage.get("input_tokens", "?")
+    tok_out = usage.get("output_tokens", "?")
+    n_cands = len(gen_result.get("candidates", []))
+    flash(
+        f"¡{n_cands} candidatos generados en {elapsed}s — {tok_in} tokens entrada / {tok_out} salida!",
+        "success",
+    )
     return redirect(_BASE_URL + url_for("ui_proposal", concept_id=concept["id"]))
 
 

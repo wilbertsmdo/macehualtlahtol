@@ -55,7 +55,7 @@
     <div class="loading-bar" id="gen-bar"><div class="loading-bar-fill"></div></div>
     <div class="loading-msg" id="gen-msg">
       <div class="spinner"><span></span><span></span><span></span></div>
-      Claude está generando candidatos náhuatl… puede tardar 20–30 segundos.
+      <span id="gen-msg-text">Claude está generando candidatos náhuatl…</span>
     </div>
 
     <div style="margin-top:0.5rem">
@@ -178,6 +178,9 @@ function renderSenses(senses) {
   });
 }
 
+var _genTimer = null;
+var _genSeconds = 0;
+
 document.getElementById('generate-btn').addEventListener('click', function() {
   if (!selectedSense) return;
   // Show generation spinner
@@ -187,6 +190,14 @@ document.getElementById('generate-btn').addEventListener('click', function() {
   document.getElementById('gen-msg').classList.add('active');
   // Disable sense cards
   document.querySelectorAll('.sense-card').forEach(function(c) { c.style.pointerEvents = 'none'; });
+  // Start elapsed-time counter
+  _genSeconds = 0;
+  document.getElementById('gen-msg-text').textContent = 'Claude está generando candidatos náhuatl… 0s';
+  _genTimer = setInterval(function() {
+    _genSeconds++;
+    document.getElementById('gen-msg-text').textContent =
+      'Claude está generando candidatos náhuatl… ' + _genSeconds + 's';
+  }, 1000);
   // Let the form submit normally
 });
 </script>
