@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+{% block title %}Metodología — Neologismos Nahuas{% endblock %}
+
+{% block content %}
+<h1>Metodología y Fundamentos</h1>
+<p class="muted">Cómo y por qué creamos nuevas palabras náhuatl para el mundo moderno.</p>
+
+<h2>El problema</h2>
+<div class="card">
+  <p>El náhuatl moderno — especialmente el Náhuatl de la Huasteca (variante IDIEZ) — carece de vocabulario técnico consolidado para miles de conceptos contemporáneos: <em>satélite artificial</em>, <em>inteligencia artificial</em>, <em>red social</em>, <em>inflación</em>. En ausencia de términos nativos, los hablantes recurren a préstamos del español o el inglés, erosionando la lengua.</p>
+  <p>Este proyecto propone una alternativa: acuñar neologismos desde adentro — usando morfemas nahuas productivos — en lugar de importar palabras ajenas.</p>
+</div>
+
+<h2>El modelo</h2>
+<div class="card">
+  <p>Seguimos el modelo del <strong>Comité Léxico Hawaiano</strong> (Hā'aha'a Nīnau Hua'ōlelo) y el enfoque documentado en <em>Kuene et al. (ACL 2025)</em> para lenguas de baja densidad de recursos:</p>
+  <ul style="margin-left:1.4rem; margin-top:0.5rem; line-height:1.9">
+    <li>La comunidad de hablantes propone, evalúa y ratifica cada término.</li>
+    <li>Ningún neologismo entra al diccionario sin aprobación comunitaria (mínimo 5 votantes, ≥ 60 % de aprobación).</li>
+    <li>Las formas descartadas se conservan en el registro histórico, no se borran.</li>
+    <li>El sistema genera candidatos; los hablantes deciden.</li>
+  </ul>
+</div>
+
+<h2>Ortografía estándar</h2>
+<div class="card">
+  <p>Todos los neologismos siguen la ortografía <strong>ACK</strong> (Alfabeto para las Culturas y Conocimientos), estándar del IDIEZ (Instituto de Docencia e Investigación Etnológica de Zacatecas):</p>
+  <ul style="margin-left:1.4rem; margin-top:0.5rem; line-height:1.9">
+    <li><strong>h</strong> representa el saltillo (oclusiva glotal): <em>ihcuiloa</em>, no <em>iicuiloa</em>.</li>
+    <li>Sufijos absolutivos: <strong>-tl</strong> (tras vocal), <strong>-tli</strong> (tras consonante), <strong>-li</strong> (tras l).</li>
+    <li>No se admiten préstamos fonológicos del español: sin <em>-ción</em>, <em>-ismo</em>, <em>-aje</em>.</li>
+    <li>Las macronas (ā, ē, ī, ō) son opcionales pero preferibles para indicar vocal larga.</li>
+  </ul>
+</div>
+
+<h2>Principio fundamental</h2>
+<div class="card" style="border-left:4px solid var(--clay); padding-left:1.25rem">
+  <p style="font-size:1.05rem"><strong>Solo morfemas nahuas nativos.</strong> Ningún candidato puede contener préstamos del español o del inglés. Todo término nuevo debe poder descomponerse en raíces que ya existen en el náhuatl documentado (IDIEZ, Sullivan 2016, náhuatl clásico).</p>
+</div>
+
+<h2>Estrategias de formación de palabras</h2>
+<div class="card">
+  <p>El sistema aplica cuatro estrategias en orden de preferencia:</p>
+  <ol style="margin-left:1.4rem; margin-top:0.5rem; line-height:2">
+    <li><strong>Compuesto nativo</strong> — modificador + núcleo nominal. Ejemplo: <em>tepoztli</em> (metal/máquina) + raíz semántica. Es la estrategia más productiva y natural.</li>
+    <li><strong>Calco del chino</strong> — el concepto se descompone en componentes semánticos y cada uno se traduce a un morfema náhuatl. El chino mandarín es el modelo porque ha acuñado exitosamente miles de tecnicismos modernos usando solo caracteres Han nativos (p. ej. 人工智能 <em>réngōng zhìnéng</em> = inteligencia artificial).</li>
+    <li><strong>Raíz clásica + patrón moderno</strong> — se recupera una raíz del náhuatl clásico y se le aplican morfología y sufijos del náhuatl moderno de la Huasteca.</li>
+    <li><strong>Compuesto de tres raíces</strong> — solo cuando dos raíces son genuinamente insuficientes para capturar el concepto.</li>
+  </ol>
+</div>
+
+<h2>Morfología productiva</h2>
+<div class="card">
+  <p>Las reglas morfológicas más usadas en la formación de neologismos:</p>
+  <div class="morpheme-list" style="margin-bottom:0.75rem">
+    <span class="morpheme-pill">-liztli → sustantivo de acción/proceso</span>
+    <span class="morpheme-pill">-yotl → calidad abstracta o esencia</span>
+    <span class="morpheme-pill">-can / -yan → lugar donde ocurre algo</span>
+    <span class="morpheme-pill">-qui / -c → agente (el que hace)</span>
+    <span class="morpheme-pill">tl-class: pierde -tl antes de componer</span>
+  </div>
+  <p class="muted">Ejemplo: <em>amatl</em> (papel) → <em>ama-</em> como prefijo en compuestos.</p>
+  <p>Raíces de alta productividad disponibles como prefijos:</p>
+  <div class="morpheme-list">
+    <span class="morpheme-pill">tepoztli — metal, máquina</span>
+    <span class="morpheme-pill">toca — araña (campo semántico: red)</span>
+    <span class="morpheme-pill">mecatl — cuerda, cable</span>
+    <span class="morpheme-pill">yōllōtl — corazón, mente, razón</span>
+    <span class="morpheme-pill">amatl — papel, documento</span>
+    <span class="morpheme-pill">cemanahuac — el mundo entero</span>
+    <span class="morpheme-pill">tlahtolli — palabra, lengua</span>
+  </div>
+</div>
+
+<h2>El pipeline de generación</h2>
+<div class="card">
+  <ol style="margin-left:1.4rem; line-height:2.1">
+    <li><strong>Desambiguación</strong> — el usuario escribe un término; el sistema muestra 3–5 acepciones posibles (como el diccionario Pleco para chino). El usuario elige la acepción exacta que desea acuñar.</li>
+    <li><strong>Compuerta de certeza</strong> — antes de generar, el sistema consulta cuatro fuentes: diccionario IDIEZ (6,345 entradas EN→NAH), Sullivan 2016 (9,782 entradas NAH→NAH), el espejo de vocabulario, y el propio diccionario de neologismos ratificados. Si ya existe una palabra, se devuelve sin generar.</li>
+    <li><strong>Generación</strong> — si no hay palabra existente, Claude (modelo de lenguaje) recibe la acepción elegida, una paleta de morfemas extraídos de IDIEZ + Sullivan, y el prompt con las reglas ortográficas y morfológicas. Genera 3–5 candidatos con forma náhuatl, derivación, definición en náhuatl monolíngüe, glosas en español e inglés, y puntuación de confianza.</li>
+    <li><strong>Votación comunitaria</strong> — los candidatos se publican para votación. Cualquier persona con correo electrónico puede aprobar, rechazar, o proponer una forma alternativa.</li>
+    <li><strong>Ratificación automática</strong> — cuando un candidato alcanza ≥ 5 votantes únicos con ≥ 60 % de aprobación, entra automáticamente al diccionario. Los demás candidatos se archivan pero permanecen visibles.</li>
+  </ol>
+</div>
+
+<h2>Fuentes lexicográficas</h2>
+<div class="card">
+  <ul style="margin-left:1.4rem; line-height:2">
+    <li><strong>IDIEZ</strong> — Diccionario náhuatl–español en línea (6,345 entradas EN→NAH, Náhuatl de la Huasteca Potosina).</li>
+    <li><strong>Sullivan 2016</strong> — <em>Compendio de la gramática náhuatl</em>, Thelma D. Sullivan; versión enriquecida con 9,782 entradas NAH→NAH con glosas en español.</li>
+    <li><strong>Andrews 2003</strong> — <em>Introduction to Classical Nahuatl</em>; fuente para raíces clásicas recuperadas.</li>
+    <li><strong>Karttunen 1983</strong> — <em>An Analytical Dictionary of Nahuatl</em>; verificación de etimología.</li>
+    <li><strong>Inventario de morfemas</strong> — 10,145 raíces productivas extraídas automáticamente de IDIEZ + Sullivan, ampliadas con 17 raíces curadas de alta frecuencia.</li>
+  </ul>
+</div>
+
+<h2>El paralelo chino</h2>
+<div class="card">
+  <p>Cada neologismo generado por calco incluye el compuesto chino equivalente con desglose carácter por carácter. El chino moderno acuñó con éxito su vocabulario técnico sin préstamos fonéticos: <em>电脑</em> (diànnǎo, "cerebro eléctrico") para <em>computadora</em>; <em>手机</em> (shǒujī, "máquina de mano") para <em>teléfono celular</em>.</p>
+  <p>Mostrar el calco chino sirve dos propósitos: (1) ilustra que el método funciona en lenguas tipológicamente distintas, y (2) ayuda al votante a entender la lógica semántica del neologismo náhuatl propuesto.</p>
+  <div class="calque-section" style="margin-top:0.75rem">
+    <div class="calque-label">Ejemplo — inteligencia artificial</div>
+    <div class="calque-word">人工智能 (réngōng zhìnéng)</div>
+    <div class="calque-tiles">
+      <div class="calque-tile"><span class="zh-char">人</span><span class="zh-pinyin">rén</span><span class="zh-meaning">persona → tlahtoa-</span></div>
+      <div class="calque-tile"><span class="zh-char">工</span><span class="zh-pinyin">gōng</span><span class="zh-meaning">trabajo/arte → toltec-</span></div>
+      <div class="calque-tile"><span class="zh-char">智</span><span class="zh-pinyin">zhì</span><span class="zh-meaning">saber → ixmatili-</span></div>
+      <div class="calque-tile"><span class="zh-char">能</span><span class="zh-pinyin">néng</span><span class="zh-meaning">capacidad → -yotl</span></div>
+    </div>
+    <div class="calque-gloss">Náhuatl propuesto: <strong>tlahtolyōllōtl</strong> o <strong>toltecamatiliztli</strong></div>
+  </div>
+</div>
+
+<h2>Transparencia y revisión</h2>
+<div class="card">
+  <p>Todos los candidatos generados, todas las votaciones, y todas las formas descartadas son públicos y permanentes. El diccionario completo puede descargarse en formato JSON desde <a href="{{ base_url }}/dictionary/export.json">dictionary/export.json</a>. El código fuente del sistema es abierto.</p>
+  <p class="muted">Este proyecto no pretende ser una autoridad lingüística. Es una herramienta para que la comunidad de hablantes ejerza esa autoridad.</p>
+</div>
+{% endblock %}

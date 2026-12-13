@@ -391,6 +391,11 @@ def ui_vote():
     return redirect(_BASE_URL + url_for("ui_proposal", concept_id=concept_id))
 
 
+@app.get("/ui/methodology")
+def ui_methodology():
+    return render_template("methodology.html")
+
+
 @app.get("/ui/dictionary")
 def ui_dictionary():
     entries = db.export_dictionary()
