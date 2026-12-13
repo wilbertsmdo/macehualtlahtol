@@ -283,12 +283,12 @@ def ui_propose():
 
     if not term_en:
         flash("El término en inglés es obligatorio.", "error")
-        return redirect(url_for("ui_index"))
+        return redirect(_BASE_URL + url_for("ui_index"))
 
     result = lk.lookup(term_en, "en")
     if result.found:
         flash(f"Ya existe una palabra náhuatl: {result.nahuatl_form} — {result.gloss}", "info")
-        return redirect(url_for("ui_index"))
+        return redirect(_BASE_URL + url_for("ui_index"))
 
     user = _get_or_create_user(email)
     try:
@@ -296,7 +296,7 @@ def ui_propose():
     except Exception as e:
         log.error(f"Generator error: {e}")
         flash(f"Error al generar candidatos: {e}", "error")
-        return redirect(url_for("ui_index"))
+        return redirect(_BASE_URL + url_for("ui_index"))
 
     concept = db.create_concept(term_en, term_es, user["id"])
     db.update_concept_status(concept["id"], "voting")
@@ -304,7 +304,7 @@ def ui_propose():
         db.add_candidate(concept["id"], c)
 
     flash(f"¡{len(gen_result.get('candidates', []))} candidatos generados para '{term_en}'! Ahora puedes votar.", "success")
-    return redirect(url_for("ui_proposal", concept_id=concept["id"]))
+    return redirect(_BASE_URL + url_for("ui_proposal", concept_id=concept["id"]))
 
 
 @app.get("/ui/proposals")
@@ -332,26 +332,26 @@ def ui_vote():
 
     if not email or "@" not in email:
         flash("Correo electrónico inválido.", "error")
-        return redirect(url_for("ui_proposal", concept_id=concept_id))
+        return redirect(_BASE_URL + url_for("ui_proposal", concept_id=concept_id))
 
     if vote_val not in ("approve", "reject", "alternative"):
         flash("Voto inválido.", "error")
-        return redirect(url_for("ui_proposal", concept_id=concept_id))
+        return redirect(_BASE_URL + url_for("ui_proposal", concept_id=concept_id))
 
     user = _get_or_create_user(email)
     try:
         result = db.cast_vote(candidate_id, user["id"], vote_val, alternative)
     except ValueError as e:
         flash(str(e), "error")
-        return redirect(url_for("ui_proposal", concept_id=concept_id))
+        return redirect(_BASE_URL + url_for("ui_proposal", concept_id=concept_id))
 
     if result["ratified"]:
         flash("¡Candidato ratificado! Ha entrado al diccionario.", "success")
-        return redirect(url_for("ui_dictionary"))
+        return redirect(_BASE_URL + url_for("ui_dictionary"))
 
     action_label = {"approve": "aprobado", "reject": "rechazado", "alternative": "alternativa enviada"}
     flash(f"Voto registrado ({action_label.get(vote_val, vote_val)}).", "success")
-    return redirect(url_for("ui_proposal", concept_id=concept_id))
+    return redirect(_BASE_URL + url_for("ui_proposal", concept_id=concept_id))
 
 
 @app.get("/ui/dictionary")
