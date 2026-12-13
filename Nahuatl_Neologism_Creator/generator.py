@@ -201,10 +201,32 @@ Output — MUST be valid JSON, no markdown fences, no extra text:
       "calque_parallel": "汉字 (pīnyīn) — ES gloss; or null — ONLY set when strategy=calque",
       "calque_breakdown": [{"char":"汉","pinyin":"hàn","meaning_es":"...","meaning_en":"...","nahuatl_part":"the Nahuatl morpheme that maps to this character"}],
       "morpheme_sources": ["morpheme — IDIEZ/Sullivan/Classical"],
-      "confidence": 0.70
+      "morpheme_quality": [
+        {
+          "morpheme": "citlalin",
+          "component": "what semantic role this morpheme covers in the concept",
+          "tier": 3,
+          "label": "direct|functional|domain",
+          "justification": "one sentence explaining the mapping quality"
+        }
+      ],
+      "confidence": 0.78
     }
   ]
 }
+
+MORPHEME QUALITY TIERS — rate every morpheme used in nahuatl_form:
+  Tier 3 — DIRECT: the morpheme IS the concept component. Same denotation. (citlalin = star for 星 "star"; tepoztli = metal for "metal object")
+  Tier 2 — FUNCTIONAL: the morpheme captures the action or property, one step removed. (malacatl = spindle/that-which-revolves, for "orbital motion")
+  Tier 1 — DOMAIN: the morpheme evokes the semantic field but is not the target. Penalised. (ilhuicatl = sky for "star" — sky is where stars live, but it is not a star)
+
+CONFIDENCE FORMULA — you MUST derive confidence arithmetically:
+  confidence = sum(tier scores) / (3 × number_of_morphemes)
+  Example: morphemes with tiers [3, 2, 3] → confidence = 8 / 9 = 0.89
+  Example: tiers [3, 1, 2] → 6 / 9 = 0.67
+  Do not assign confidence by feel. Count the morphemes, sum the tiers, divide.
+
+For CALQUE candidates: the tier of each morpheme must match how well it maps to the corresponding Chinese character (nahuatl_part in calque_breakdown). A morpheme that IS the Chinese character's denotation = tier 3. One that captures its action = tier 2. One that evokes its domain = tier 1.
 
 calque_parallel RULES (critical):
 - calque_parallel and calque_breakdown MUST be null for strategy=native_compound, classical_root, or three_root. Only a CALQUE candidate may have a Chinese parallel.
@@ -379,9 +401,7 @@ def _classical_ortho(form: str) -> str:
 def _normalise_candidates(candidates: list[dict]) -> None:
     """In-place normalisation applied to every generation path."""
     for c in candidates:
-        # Strip hyphens — Nahuatl compounds are single words
         form = c.get("nahuatl_form", "").replace("-", "")
-        # Enforce classical orthography — no 'k'
         c["nahuatl_form"] = _classical_ortho(form)
         c.setdefault("strategy",           "native_compound")
         c.setdefault("pos",                "tlat")
@@ -390,10 +410,20 @@ def _normalise_candidates(candidates: list[dict]) -> None:
         c.setdefault("calque_parallel",    None)
         c.setdefault("calque_breakdown",   None)
         c.setdefault("morpheme_sources",   [])
-        c.setdefault("confidence",         0.75)
+        c.setdefault("morpheme_quality",   [])
         c.setdefault("nahuatl_definition", "")
         if not c.get("calque_parallel"):
             c["calque_breakdown"] = None
+        # Recompute confidence from morpheme_quality tiers (overrides model's gut-feel number)
+        mq = c.get("morpheme_quality") or []
+        if mq:
+            tiers = [m.get("tier", 2) for m in mq if isinstance(m, dict)]
+            if tiers:
+                c["confidence"] = round(sum(tiers) / (3 * len(tiers)), 3)
+            else:
+                c.setdefault("confidence", 0.75)
+        else:
+            c.setdefault("confidence", 0.75)
 
 
 def generate(term_en: str, term_es: str = "", sense_label: str = "", sense_definition: str = "",

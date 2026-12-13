@@ -61,6 +61,7 @@ def init_db():
             calque_parallel     TEXT,
             calque_breakdown    TEXT,  -- JSON array: [{char, pinyin, meaning_es, meaning_en}]
             morpheme_sources    TEXT,  -- JSON array stored as text
+            morpheme_quality    TEXT,  -- JSON array: [{morpheme, component, tier, label, justification}]
             confidence          REAL,
             votes_approve       INTEGER DEFAULT 0,
             votes_reject        INTEGER DEFAULT 0,
@@ -169,13 +170,15 @@ def add_candidate(concept_id: str, candidate: dict) -> dict:
     cid = str(uuid.uuid4())
     import json
     breakdown = candidate.get("calque_breakdown")
+    mq = candidate.get("morpheme_quality")
     with _conn() as c:
         c.execute(
             """INSERT INTO candidates
                (id, concept_id, nahuatl_form, derivation, nahuatl_definition,
                 spanish_gloss, english_gloss, definition_es, definition_en, pos,
-                strategy, calque_parallel, calque_breakdown, morpheme_sources, confidence)
-               VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                strategy, calque_parallel, calque_breakdown, morpheme_sources,
+                morpheme_quality, confidence)
+               VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
             (
                 cid,
                 concept_id,
@@ -191,6 +194,7 @@ def add_candidate(concept_id: str, candidate: dict) -> dict:
                 candidate.get("calque_parallel"),
                 json.dumps(breakdown) if breakdown else None,
                 json.dumps(candidate.get("morpheme_sources", [])),
+                json.dumps(mq) if mq else None,
                 candidate.get("confidence"),
             ),
         )
@@ -231,12 +235,20 @@ def get_alternative_votes(concept_id: str) -> list[str]:
 
 
 def get_candidates(concept_id: str) -> list[dict]:
+    import json
     with _conn() as c:
         rows = c.execute(
             "SELECT * FROM candidates WHERE concept_id = ? ORDER BY confidence DESC",
             (concept_id,),
         ).fetchall()
-    return [dict(r) for r in rows]
+    results = []
+    for r in rows:
+        d = dict(r)
+        d["calque_breakdown"]  = json.loads(d["calque_breakdown"])  if d.get("calque_breakdown")  else None
+        d["morpheme_sources"]  = json.loads(d["morpheme_sources"])  if d.get("morpheme_sources")  else []
+        d["morpheme_quality"]  = json.loads(d["morpheme_quality"])  if d.get("morpheme_quality")  else []
+        results.append(d)
+    return results
 
 
 def ratify_candidate(candidate_id: str):

@@ -85,7 +85,23 @@
   </div>
   {% endif %}
 
-  {% if cand.morpheme_sources %}
+  {% if cand.morpheme_quality %}
+  <div class="mq-table">
+    <div class="mq-header">
+      <span>Morfema</span><span>Componente semántico</span><span>Calidad</span>
+    </div>
+    {% for m in cand.morpheme_quality %}
+    <div class="mq-row">
+      <code class="mq-morpheme">{{ m.morpheme }}</code>
+      <span class="mq-component">{{ m.component }}</span>
+      <span class="mq-tier tier-{{ m.tier }}" title="{{ m.justification }}">
+        {% if m.tier == 3 %}directo{% elif m.tier == 2 %}funcional{% else %}dominio{% endif %}
+        <span class="mq-score">{{ m.tier }}/3</span>
+      </span>
+    </div>
+    {% endfor %}
+  </div>
+  {% elif cand.morpheme_sources %}
   <div class="morpheme-list">
     {% for m in cand.morpheme_sources %}
     <span class="morpheme-pill">{{ m }}</span>

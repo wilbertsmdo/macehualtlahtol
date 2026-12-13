@@ -378,6 +378,51 @@ p { margin-bottom: 0.75rem; }
   font-family: system-ui, sans-serif;
 }
 
+/* ── Morpheme quality table ── */
+.mq-table {
+  margin-top: 0.5rem;
+  border: 1px solid var(--clay-lt);
+  border-radius: var(--radius);
+  font-size: 0.8rem;
+  overflow: hidden;
+}
+.mq-header, .mq-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr auto;
+  gap: 0.5rem;
+  padding: 0.3rem 0.6rem;
+  align-items: center;
+}
+.mq-header {
+  background: var(--parch);
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.mq-row { border-top: 1px solid var(--clay-lt); }
+.mq-morpheme {
+  font-family: var(--mono, monospace);
+  color: var(--brown);
+  font-size: 0.82rem;
+}
+.mq-component { color: var(--brown-lt); }
+.mq-tier {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border-radius: 20px;
+  padding: 0.1rem 0.5rem;
+  font-weight: 600;
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+.tier-3 { background: #d4edda; color: #1a6630; }
+.tier-2 { background: #fff3cd; color: #856404; }
+.tier-1 { background: #fde8d8; color: #923b00; }
+.mq-score { opacity: 0.7; font-weight: 400; }
+
 /* ── Sense picker ── */
 .sense-picker {
   display: none;
