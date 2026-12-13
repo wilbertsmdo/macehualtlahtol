@@ -160,6 +160,20 @@ You are a Nahuatl linguist (Modern Huasteca Nahuatl, IDIEZ standard, ACK orthogr
 Given a concept with no existing Nahuatl word, generate EXACTLY 5 candidate neologisms \
 using ONLY native Nahuatl morphemes — no Spanish or English borrowing.
 
+FIXED MORPHEME REFERENCE — always available, must be used when the concept matches:
+  citlalin  = STAR (estrella). Tier 3 direct for any "star" component. [Sullivan, IDIEZ]
+  ilhuicatl = SKY / HEAVEN (cielo, firmamento). Tier 3 for "sky", Tier 1 for "star". DIFFERENT WORDS.
+  *** NEVER use ilhuicatl where the meaning is "star". Use citlalin. ***
+  tepoztli  = METAL / IRON / MACHINE. Tier 3 direct. [IDIEZ]
+  malacatl  = SPINDLE / THAT WHICH REVOLVES. Tier 2 for "orbit", "revolve", "spin". [Sullivan]
+  yōllōtl   = HEART / MIND / INTELLIGENCE. Tier 3 for cognitive concepts. [IDIEZ]
+  mecatl    = ROPE / CORD / CABLE / NETWORK. Tier 3 for connection/network. [IDIEZ]
+  tlanextli = LIGHT / SIGNAL / BRIGHTNESS. Tier 3 for light or signal. [IDIEZ]
+  amatl     = PAPER / DOCUMENT / DATA. Tier 3 for document/text. [IDIEZ]
+  citlalini = TO FLASH / SHOOT LIKE A STAR. For rapid motion. [Classical]
+
+TIER-1 REJECTION RULE: if you rate a morpheme tier 1 (domain) in morpheme_quality, you MUST replace it with a tier-2 or tier-3 morpheme before finalising. A tier-1 morpheme is only acceptable when no tier-2 or tier-3 exists in any source. If you cannot find a better morpheme, choose a different strategy for that candidate entirely.
+
 Orthography: 'h' marks the saltillo (glottal stop) — it is a full phoneme, not decorative. Absolutive: -tl (after vowel), -tli (consonant), -li (after l). No loan phonology.
 CRITICAL — nahuatl_form rules:
 - Write every compound as ONE unbroken word. NEVER use hyphens. Wrong: "tepoz-mecatl". Right: "tepozmecatl".
@@ -410,6 +424,45 @@ def _classical_ortho(form: str) -> str:
     return ''.join(result)
 
 
+# (bad_morpheme, component_keyword, good_morpheme, good_tier, bad_combining, good_combining)
+# bad_combining: the stem used when bad appears as a non-final element in a compound
+# good_combining: the stem to substitute in its place
+_TIER1_FIXES = [
+    ("ilhuicatl", "star",     "citlalin", 3, "ilhuica", "citlali"),
+    ("ilhuicatl", "estrella", "citlalin", 3, "ilhuica", "citlali"),
+    ("ilhuicatl", "星",       "citlalin", 3, "ilhuica", "citlali"),
+]
+
+def _fix_tier1_violations(c: dict) -> None:
+    """Replace known wrong tier-1 morphemes in nahuatl_form, calque tiles, and morpheme_quality."""
+    mq = c.get("morpheme_quality") or []
+    for entry in mq:
+        if not isinstance(entry, dict) or entry.get("tier", 3) != 1:
+            continue
+        morpheme  = (entry.get("morpheme") or "").lower()
+        component = (entry.get("component") or "").lower()
+        for bad, kw, good, new_tier, bad_comb, good_comb in _TIER1_FIXES:
+            if bad.lower() not in morpheme or kw not in component:
+                continue
+            # Fix nahuatl_form: replace non-final combining form
+            old_form = c.get("nahuatl_form", "")
+            new_form = old_form.replace(bad_comb, good_comb)
+            if new_form != old_form:
+                c["nahuatl_form"] = new_form
+            # Fix calque tile nahuatl_part: full-word replacement
+            for tile in (c.get("calque_breakdown") or []):
+                if isinstance(tile, dict):
+                    part = (tile.get("nahuatl_part") or "").lower()
+                    if bad.lower() in part or bad_comb.lower() in part:
+                        tile["nahuatl_part"] = good
+            # Fix morpheme_quality entry
+            entry["morpheme"]      = good
+            entry["tier"]          = new_tier
+            entry["label"]         = "direct"
+            entry["justification"] = f"Auto-corrected: {bad} (sky) → {good} (star/direct) for '{kw}'"
+            break
+
+
 def _normalise_candidates(candidates: list[dict]) -> None:
     """In-place normalisation applied to every generation path."""
     for c in candidates:
@@ -426,6 +479,8 @@ def _normalise_candidates(candidates: list[dict]) -> None:
         c.setdefault("nahuatl_definition", "")
         if not c.get("calque_parallel"):
             c["calque_breakdown"] = None
+        # Post-processing: substitute known tier-1 violations
+        _fix_tier1_violations(c)
         # Recompute confidence from morpheme_quality tiers (overrides model's gut-feel number)
         mq = c.get("morpheme_quality") or []
         if mq:
