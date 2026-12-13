@@ -50,3 +50,66 @@ The full P0–P2 stack is locally complete and tested:
 - Env vars `ANTHROPIC_API_KEY` / `NEOLOGISM_API_KEY` go in `[Service]` section of `neologism.service` (marked REPLACE_ME)
 - Generator model: `claude-haiku-4-5-20251001` (cost-efficient); upgrade constant `MODEL` in `generator.py` to `claude-sonnet-4-6` if output quality is insufficient
 - VPS SSH: `ssh -i ~/.ssh/finapp_oracle ubuntu@163.176.183.234`
+
+---
+
+## Checkpoint — 2026-12-12 (session 2)
+
+### Work completed this session
+
+- Smoke-tested `generator.py` end-to-end: "artificial intelligence / inteligencia artificial" → 5 candidates with fluent Nahuatl definitions, calque parallel on candidate 2, correct confidence ranking. P1 confirmed working.
+- Smoke-tested `api.py` with Flask test client: all 8 endpoints returning correct responses; auth guards (401, 400, 404, 409) all verified.
+- Installed Flask in Termux Python: `pip3 install flask`.
+- Wrote `deploy/neologism.service`, `deploy/neologism.nginx`, `deploy/deploy.sh`.
+- Wrote `CLAUDE.md` and `.gitignore` for the project.
+- Wrote `Nahuatl_Neologism_Creator_Project_Plan.md` (this file).
+- Committed and pushed all files to `https://github.com/wilbertsmdo/macehualtlahtol.git` (commit `91cabf4`).
+- **P3 VPS deploy — partial**: SSH'd to 163.176.183.234; `git clone` of Macehualtlahtol repo; edited `neologism.service` with real API keys; changed bind from `127.0.0.1:8001` to `0.0.0.0:8001` via `sed`; opened iptables: `sudo iptables -I INPUT -p tcp --dport 8001 -j ACCEPT`; installed deps + init'd DB + installed systemd service; `curl localhost:8001/health` returns ok on VPS.
+- **Blocker identified**: Oracle Security List (cloud-level firewall) is blocking port 8001 from outside. External `curl http://163.176.183.234:8001/health` times out. Need to add ingress rule in Oracle Cloud Console.
+
+### Current state
+
+- All code (P0–P2) working locally and on VPS internally
+- VPS service (`neologism`) running and healthy on port 8001
+- **Not yet reachable from internet** — Oracle Security List ingress rule for TCP 8001 not yet added
+
+### Next steps
+
+1. **Unblock port 8001**: cloud.oracle.com → Networking → VCN → Security Lists → Default → Add Ingress Rule (TCP, 0.0.0.0/0, port 8001) → retest `curl http://163.176.183.234:8001/health` from Termux
+2. **P4 — Morpheme inventory**: write `morphology.py` to extract productive roots from IDIEZ + Sullivan → `morpheme_inventory.json` for systematic generator seeding
+3. **P5 — FT/NYT batch intake**: extract technical terms from PDF samples → pipe through lookup → batch-propose gaps → initial ~200–300 word list
+4. **Subdomain + HTTPS**: set up DuckDNS or real domain; update `neologism.nginx`; run `certbot --nginx`
+5. **Frontend (optional)**: minimal HTML voting UI — concept submission form, candidate cards with Approve/Reject/Alternative buttons
+
+### Notes
+
+- Oracle Security List is separate from the VPS iptables firewall — both must allow port 8001
+- The finapp (port 8000) presumably already has a Security List rule; check if port 8001 can be added alongside it
+- ANTHROPIC_API_KEY is set in `/etc/systemd/system/neologism.service` on VPS — not in git
+- NEOLOGISM_API_KEY is the write-auth secret for `/propose` — keep it safe alongside the Anthropic key
+
+---
+
+## Checkpoint — 2026-12-13
+
+### Work completed this session
+
+- Attempted to open Oracle Security List ingress rule for port 8001 via cloud.oracle.com — blocked by inability to log in (password unknown, reset email not received at ws@tcp-partners.com)
+- No code changes this session
+
+### Current state
+
+Same as previous checkpoint: service running healthy on VPS internally (`curl localhost:8001/health` returns ok), but port 8001 not reachable from internet due to Oracle Security List blocking it.
+
+### Next steps
+
+1. **Recover Oracle Cloud access**: try "Forgot Password" at cloud.oracle.com with `ws@tcp-partners.com`; check spam folder; if no email arrives, contact Oracle support
+2. **Once logged in**: Networking → VCN → Security Lists → Default → Add Ingress Rule (TCP, 0.0.0.0/0, port 8001) → retest `curl http://163.176.183.234:8001/health` from Termux
+3. **P4 — Morpheme inventory**: write `morphology.py` → `morpheme_inventory.json`
+4. **P5 — FT/NYT batch intake**: extract terms from PDF samples → batch-propose gaps
+5. **Subdomain + HTTPS**: DuckDNS or real domain; update `neologism.nginx`; certbot
+
+### Notes
+
+- Oracle account email is likely `ws@tcp-partners.com` — no other email is known
+- The VPS itself is accessible via SSH (`ssh -i ~/.ssh/finapp_oracle ubuntu@163.176.183.234`), so the service can be managed without Oracle Console access; only the Security List requires the Console
