@@ -45,6 +45,9 @@
 
   {# ── Sense picker (shown after first click) ── #}
   <div class="sense-picker" id="sense-picker">
+    {# Duplicate warning — shown if term already in queue or dictionary #}
+    <div id="duplicate-warning" style="display:none; margin-bottom:0.75rem"></div>
+
     <h3>Selecciona el significado exacto:</h3>
     <div class="sense-grid" id="sense-grid"></div>
 
@@ -100,19 +103,25 @@ function startDisambig() {
   document.getElementById('generate-btn').disabled = true;
   selectedSense = null;
 
-  fetch('{{ base_url }}/disambiguate', {
-    method: 'POST',
-    headers: {'Content-Type': 'application/json'},
-    body: JSON.stringify({term_en: termEn, term_es: termEs})
-  })
-  .then(function(r) { return r.json(); })
-  .then(function(data) {
+  Promise.all([
+    fetch('{{ base_url }}/disambiguate', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({term_en: termEn, term_es: termEs})
+    }).then(function(r) { return r.json(); }),
+    fetch('{{ base_url }}/check-term?q=' + encodeURIComponent(termEn))
+      .then(function(r) { return r.json(); })
+  ])
+  .then(function(results) {
+    var disambigData = results[0];
+    var checkData    = results[1];
     document.getElementById('disambig-btn').disabled = false;
     document.getElementById('disambig-btn').textContent = 'Buscar significados';
     document.getElementById('disambig-bar').classList.remove('active');
     document.getElementById('disambig-msg').classList.remove('active');
     document.getElementById('sense-picker').classList.add('open');
-    renderSenses(data.senses || []);
+    renderDuplicateWarning(checkData.existing || []);
+    renderSenses(disambigData.senses || []);
   })
   .catch(function() {
     document.getElementById('disambig-btn').disabled = false;
@@ -122,6 +131,25 @@ function startDisambig() {
     document.getElementById('sense-grid').innerHTML = '<p class="muted">Error al buscar. Intenta de nuevo.</p>';
     document.getElementById('sense-picker').classList.add('open');
   });
+}
+
+function renderDuplicateWarning(existing) {
+  var box = document.getElementById('duplicate-warning');
+  if (!existing.length) { box.style.display = 'none'; return; }
+  var statusLabel = {'voting': 'en votación', 'ratified': 'ratificado', 'pending': 'pendiente'};
+  var html = '<div class="flash info" style="margin-bottom:0">' +
+    '<strong>⚠ Este término ya existe en el sistema:</strong><ul style="margin:0.4rem 0 0 1.2rem; padding:0">';
+  existing.forEach(function(c) {
+    var label = statusLabel[c.status] || c.status;
+    var url   = '{{ base_url }}/ui/proposals/' + c.id;
+    html += '<li>' + c.term_en +
+      (c.term_es ? ' / ' + c.term_es : '') +
+      ' — <span class="tag ' + (c.status === 'ratified' ? 'ratified' : 'voting') + '">' + label + '</span>' +
+      ' <a href="' + url + '" style="font-weight:bold">Ver propuesta →</a></li>';
+  });
+  html += '</ul><p style="margin:0.4rem 0 0">Puedes ir a votar esa propuesta, o continuar para generar candidatos alternativos.</p></div>';
+  box.innerHTML = html;
+  box.style.display = 'block';
 }
 
 function renderSenses(senses) {

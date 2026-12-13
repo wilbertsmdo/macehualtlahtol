@@ -250,6 +250,22 @@ def health():
 
 # ── POST /disambiguate ─────────────────────────────────────────────────────────
 
+@app.get("/check-term")
+def check_term():
+    """
+    Query: ?q=satellite
+    Returns any existing concepts in the DB whose term_en matches the query.
+    """
+    q = (request.args.get("q") or "").strip().lower()
+    if not q:
+        return jsonify({"existing": []})
+    matches = [
+        c for c in db.list_concepts()
+        if q in c["term_en"].lower() or q in (c.get("term_es") or "").lower()
+    ]
+    return jsonify({"existing": matches[:5]})
+
+
 @app.post("/disambiguate")
 def disambiguate_endpoint():
     """
