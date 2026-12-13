@@ -42,7 +42,8 @@ _BASE_URL = os.environ.get("URL_PREFIX", "").rstrip("/")
 def _inject_base_url():
     return {"base_url": _BASE_URL}
 
-API_KEY = os.environ.get("NEOLOGISM_API_KEY", "")
+API_KEY    = os.environ.get("NEOLOGISM_API_KEY", "")
+ADMIN_EMAIL = os.environ.get("ADMIN_EMAIL", "").strip().lower()
 
 
 # ── Auth helpers ───────────────────────────────────────────────────────────────
@@ -598,6 +599,36 @@ def ui_entry(concept_id: str):
     entry["pos_abbr"]  = abbr
     entry["pos_label"] = label
     return render_template("entry.html", entry=entry)
+
+
+# ── Admin routes ───────────────────────────────────────────────────────────────
+
+def _check_admin(email: str) -> bool:
+    return bool(ADMIN_EMAIL) and email.strip().lower() == ADMIN_EMAIL
+
+
+@app.post("/ui/admin/delete-concept/<concept_id>")
+def admin_delete_concept(concept_id: str):
+    email = request.form.get("email", "").strip().lower()
+    if not _check_admin(email):
+        flash("No autorizado.", "error")
+        return redirect(_BASE_URL + url_for("ui_proposal", concept_id=concept_id))
+    term = (db.get_concept(concept_id) or {}).get("term_en", concept_id)
+    db.delete_concept(concept_id)
+    flash(f"Propuesta '{term}' eliminada permanentemente.", "success")
+    return redirect(_BASE_URL + url_for("ui_proposals"))
+
+
+@app.post("/ui/admin/delete-candidate/<candidate_id>")
+def admin_delete_candidate(candidate_id: str):
+    email      = request.form.get("email", "").strip().lower()
+    concept_id = request.form.get("concept_id", "").strip()
+    if not _check_admin(email):
+        flash("No autorizado.", "error")
+        return redirect(_BASE_URL + url_for("ui_proposal", concept_id=concept_id))
+    db.delete_candidate(candidate_id)
+    flash("Candidato eliminado.", "success")
+    return redirect(_BASE_URL + url_for("ui_proposal", concept_id=concept_id))
 
 
 # ── Entry point ────────────────────────────────────────────────────────────────

@@ -197,6 +197,24 @@ def add_candidate(concept_id: str, candidate: dict) -> dict:
     return {"id": cid, **candidate}
 
 
+def delete_concept(concept_id: str):
+    """Hard-delete a concept and all its candidates and votes."""
+    with _conn() as c:
+        c.execute(
+            "DELETE FROM votes WHERE candidate_id IN (SELECT id FROM candidates WHERE concept_id = ?)",
+            (concept_id,),
+        )
+        c.execute("DELETE FROM candidates WHERE concept_id = ?", (concept_id,))
+        c.execute("DELETE FROM concepts WHERE id = ?", (concept_id,))
+
+
+def delete_candidate(candidate_id: str):
+    """Hard-delete a single candidate and its votes."""
+    with _conn() as c:
+        c.execute("DELETE FROM votes WHERE candidate_id = ?", (candidate_id,))
+        c.execute("DELETE FROM candidates WHERE id = ?", (candidate_id,))
+
+
 def get_alternative_votes(concept_id: str) -> list[str]:
     """Return unique alternative Nahuatl forms submitted by community voters for this concept."""
     with _conn() as c:
