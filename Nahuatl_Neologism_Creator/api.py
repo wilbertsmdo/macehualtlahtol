@@ -15,11 +15,12 @@ Auth:
   Voting also requires     X-User-Email: <email>  (auto-creates account)
 """
 
+import json
 import os
 import logging
 from functools import wraps
 
-from flask import Flask, request, jsonify, abort
+from flask import Flask, request, jsonify, abort, render_template, redirect, url_for, flash
 
 import db
 import lookup as lk
@@ -29,6 +30,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 log = logging.getLogger(__name__)
 
 app = Flask(__name__)
+app.secret_key = os.environ.get("FLASK_SECRET", "nahuatl-neologism-dev-secret")
 
 API_KEY = os.environ.get("NEOLOGISM_API_KEY", "")
 
@@ -235,6 +237,127 @@ def dictionary_export():
 @app.get("/health")
 def health():
     return jsonify({"status": "ok", "service": "nahuatl-neologism-creator"})
+
+
+# ── UI helpers ─────────────────────────────────────────────────────────────────
+
+def _parse_candidate(c: dict) -> dict:
+    """Deserialise JSON text fields on a candidate row from the DB."""
+    for field in ("calque_breakdown", "morpheme_sources"):
+        if isinstance(c.get(field), str):
+            try:
+                c[field] = json.loads(c[field])
+            except (ValueError, TypeError):
+                c[field] = None
+    return c
+
+
+# ── UI routes ──────────────────────────────────────────────────────────────────
+
+@app.get("/")
+def ui_index():
+    all_concepts = db.list_concepts()
+    stats = {
+        "total":    len(all_concepts),
+        "voting":   sum(1 for c in all_concepts if c["status"] == "voting"),
+        "ratified": sum(1 for c in all_concepts if c["status"] == "ratified"),
+    }
+    recent = all_concepts[:10]
+    return render_template("index.html", stats=stats, recent=recent)
+
+
+@app.post("/ui/propose")
+def ui_propose():
+    term_en = request.form.get("term_en", "").strip()
+    term_es = request.form.get("term_es", "").strip()
+    email   = request.form.get("email", "anonymous@nahuatl.community").strip().lower()
+
+    if not term_en:
+        flash("El término en inglés es obligatorio.", "error")
+        return redirect(url_for("ui_index"))
+
+    result = lk.lookup(term_en, "en")
+    if result.found:
+        flash(f"Ya existe una palabra náhuatl: {result.nahuatl_form} — {result.gloss}", "info")
+        return redirect(url_for("ui_index"))
+
+    user = _get_or_create_user(email)
+    try:
+        gen_result = gen.generate(term_en, term_es)
+    except Exception as e:
+        log.error(f"Generator error: {e}")
+        flash(f"Error al generar candidatos: {e}", "error")
+        return redirect(url_for("ui_index"))
+
+    concept = db.create_concept(term_en, term_es, user["id"])
+    db.update_concept_status(concept["id"], "voting")
+    for c in gen_result.get("candidates", []):
+        db.add_candidate(concept["id"], c)
+
+    flash(f"¡{len(gen_result.get('candidates', []))} candidatos generados para '{term_en}'! Ahora puedes votar.", "success")
+    return redirect(url_for("ui_proposal", concept_id=concept["id"]))
+
+
+@app.get("/ui/proposals")
+def ui_proposals():
+    proposals = db.list_concepts("voting") + db.list_concepts("pending")
+    return render_template("proposals.html", proposals=proposals)
+
+
+@app.get("/ui/proposals/<concept_id>")
+def ui_proposal(concept_id: str):
+    concept = db.get_concept(concept_id)
+    if not concept:
+        abort(404)
+    candidates = [_parse_candidate(c) for c in db.get_candidates(concept_id)]
+    return render_template("proposal.html", concept=concept, candidates=candidates)
+
+
+@app.post("/ui/vote")
+def ui_vote():
+    candidate_id = request.form.get("candidate_id", "").strip()
+    concept_id   = request.form.get("concept_id", "").strip()
+    vote_val     = request.form.get("vote", "").strip()
+    alternative  = request.form.get("alternative", "").strip() or None
+    email        = request.form.get("email", "").strip().lower()
+
+    if not email or "@" not in email:
+        flash("Correo electrónico inválido.", "error")
+        return redirect(url_for("ui_proposal", concept_id=concept_id))
+
+    if vote_val not in ("approve", "reject", "alternative"):
+        flash("Voto inválido.", "error")
+        return redirect(url_for("ui_proposal", concept_id=concept_id))
+
+    user = _get_or_create_user(email)
+    try:
+        result = db.cast_vote(candidate_id, user["id"], vote_val, alternative)
+    except ValueError as e:
+        flash(str(e), "error")
+        return redirect(url_for("ui_proposal", concept_id=concept_id))
+
+    if result["ratified"]:
+        flash("¡Candidato ratificado! Ha entrado al diccionario.", "success")
+        return redirect(url_for("ui_dictionary"))
+
+    action_label = {"approve": "aprobado", "reject": "rechazado", "alternative": "alternativa enviada"}
+    flash(f"Voto registrado ({action_label.get(vote_val, vote_val)}).", "success")
+    return redirect(url_for("ui_proposal", concept_id=concept_id))
+
+
+@app.get("/ui/dictionary")
+def ui_dictionary():
+    entries = db.export_dictionary()
+    return render_template("dictionary.html", entries=entries)
+
+
+@app.get("/ui/dictionary/<concept_id>")
+def ui_entry(concept_id: str):
+    entries = db.export_dictionary()
+    entry = next((e for e in entries if e["id"] == concept_id), None)
+    if not entry:
+        abort(404)
+    return render_template("entry.html", entry=entry)
 
 
 # ── Entry point ────────────────────────────────────────────────────────────────

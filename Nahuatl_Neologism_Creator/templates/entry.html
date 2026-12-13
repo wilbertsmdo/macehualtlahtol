@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% block title %}{{ entry.nahuatl }} — Diccionario Náhuatl{% endblock %}
+
+{% block content %}
+<p class="muted"><a href="/ui/dictionary">← Diccionario</a></p>
+
+<div class="entry-card">
+  <div class="entry-header">
+    <div class="nah-word">{{ entry.nahuatl }}</div>
+    <div class="glosses">
+      {% if entry.spanish %}ES: {{ entry.spanish }}{% endif %}
+      {% if entry.english %} · EN: {{ entry.english }}{% endif %}
+    </div>
+  </div>
+
+  <div class="entry-body">
+
+    {% if entry.derivation %}
+    <div class="derivation">{{ entry.derivation }}</div>
+    {% endif %}
+
+    {% if entry.nahuatl_definition %}
+    <div class="nah-def">{{ entry.nahuatl_definition }}</div>
+    {% endif %}
+
+    {% if entry.calque_parallel %}
+    <div class="calque-section">
+      <div class="calque-label">Paralelo chino (calco semántico)</div>
+      <div class="calque-word">{{ entry.calque_parallel }}</div>
+      {% if entry.calque_breakdown %}
+      <div class="calque-tiles">
+        {% for tile in entry.calque_breakdown %}
+        <div class="calque-tile">
+          <span class="zh-char">{{ tile.char }}</span>
+          <span class="zh-pinyin">{{ tile.pinyin }}</span>
+          <span class="zh-meaning">{{ tile.meaning_es or tile.meaning_en }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+    {% endif %}
+
+    {% if entry.morpheme_sources %}
+    <div class="morpheme-list" style="margin:0.75rem 0">
+      {% for m in entry.morpheme_sources %}
+      <span class="morpheme-pill">{{ m }}</span>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    <p class="muted" style="margin-top:0.75rem">
+      Concepto: <strong>{{ entry.term_en_input }}{% if entry.term_es_input %} / {{ entry.term_es_input }}{% endif %}</strong>
+      · Estrategia: {{ entry.strategy | replace('_',' ') }}
+      · <span class="tag ratified">CDN</span>
+    </p>
+
+    <div class="vote-counts" style="margin-top:0.5rem">
+      Votos: <span class="approve">▲ {{ entry.votes.approve }}</span>
+      &nbsp;<span class="reject">▼ {{ entry.votes.reject }}</span>
+    </div>
+
+    {% if entry.archived_candidates %}
+    <h3 style="margin-top:1.25rem">Candidatos descartados</h3>
+    <ul class="archived-list">
+      {% for a in entry.archived_candidates %}
+      <li>
+        <strong>{{ a.nahuatl_form }}</strong> — {{ a.derivation[:80] }}
+        <span class="muted">(▲{{ a.votes.approve }} ▼{{ a.votes.reject }})</span>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+
+  </div>
+</div>
+{% endblock %}

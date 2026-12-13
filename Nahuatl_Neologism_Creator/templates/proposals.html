@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Propuestas — Neologismos Nahuas{% endblock %}
+
+{% block content %}
+<h1>Propuestas en votación</h1>
+
+{% if not proposals %}
+<p class="muted">No hay propuestas activas. <a href="/">Proponer un concepto.</a></p>
+{% else %}
+<ul class="proposal-list">
+  {% for c in proposals %}
+  <li class="proposal-item">
+    <span class="concept">
+      {{ c.term_en }}{% if c.term_es %} / {{ c.term_es }}{% endif %}
+    </span>
+    <span class="meta">{{ c.created_at[:10] }}</span>
+    <span class="tag {% if c.status == 'ratified' %}ratified{% elif c.status == 'voting' %}voting{% else %}gap{% endif %}">
+      {{ c.status }}
+    </span>
+    <a class="btn btn-sm btn-alt" href="/ui/proposals/{{ c.id }}">Votar</a>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+{% endblock %}

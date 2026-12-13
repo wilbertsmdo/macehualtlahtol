@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+{% block title %}{{ concept.term_en }} — Neologismos Nahuas{% endblock %}
+
+{% block content %}
+<p class="muted"><a href="/ui/proposals">← Propuestas</a></p>
+
+<h1>
+  {{ concept.term_en }}
+  {% if concept.term_es %}<span class="muted">/ {{ concept.term_es }}</span>{% endif %}
+  <span class="tag {% if concept.status == 'ratified' %}ratified{% elif concept.status == 'voting' %}voting{% else %}gap{% endif %}" style="font-size:0.8rem; vertical-align:middle; margin-left:0.5rem">{{ concept.status }}</span>
+</h1>
+
+{% if not candidates %}
+<p class="muted">No hay candidatos generados aún.</p>
+{% endif %}
+
+{% for cand in candidates %}
+<div class="card" id="cand-{{ cand.id }}">
+
+  {# ── Header row ── #}
+  <div class="card-row">
+    <span class="card-title">{{ cand.nahuatl_form }}</span>
+    <span class="tag">{{ cand.strategy | replace('_',' ') }}</span>
+    {% if cand.status == 'ratified' %}
+      <span class="tag ratified">ratificado ✓</span>
+    {% elif cand.status == 'archived' %}
+      <span class="tag" style="background:var(--muted)">archivado</span>
+    {% endif %}
+    {% if cand.english_gloss %}
+      <span class="card-gloss">— {{ cand.english_gloss }}</span>
+    {% endif %}
+  </div>
+
+  {# ── Derivation ── #}
+  {% if cand.derivation %}
+  <div class="derivation">{{ cand.derivation }}</div>
+  {% endif %}
+
+  {# ── Nahuatl definition ── #}
+  {% if cand.nahuatl_definition %}
+  <div class="nah-def">{{ cand.nahuatl_definition }}</div>
+  {% endif %}
+
+  {# ── Spanish gloss ── #}
+  {% if cand.spanish_gloss %}
+  <p class="muted" style="margin:0.3rem 0 0.5rem">ES: {{ cand.spanish_gloss }}</p>
+  {% endif %}
+
+  {# ── Confidence bar ── #}
+  {% if cand.confidence %}
+  <div class="confidence-row">
+    <div class="conf-bar"><div class="conf-fill" style="width:{{ (cand.confidence * 100)|int }}%"></div></div>
+    <span>confianza {{ (cand.confidence * 100)|int }}%</span>
+  </div>
+  {% endif %}
+
+  {# ── Chinese calque ── #}
+  {% if cand.calque_parallel %}
+  <div class="calque-section">
+    <div class="calque-label">Paralelo chino (calco semántico)</div>
+    <div class="calque-word">{{ cand.calque_parallel }}</div>
+
+    {% if cand.calque_breakdown %}
+    <div class="calque-tiles">
+      {% for tile in cand.calque_breakdown %}
+      <div class="calque-tile">
+        <span class="zh-char">{{ tile.char }}</span>
+        <span class="zh-pinyin">{{ tile.pinyin }}</span>
+        <span class="zh-meaning">{{ tile.meaning_es or tile.meaning_en }}</span>
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    <div class="calque-gloss">Cada morfema náhuatl corresponde a un componente del compuesto chino.</div>
+  </div>
+  {% endif %}
+
+  {# ── Morpheme sources ── #}
+  {% if cand.morpheme_sources %}
+  <div class="morpheme-list">
+    {% for m in cand.morpheme_sources %}
+    <span class="morpheme-pill">{{ m }}</span>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {# ── Vote counts ── #}
+  <div class="vote-counts">
+    <span class="approve">▲ {{ cand.votes_approve }}</span>
+    &nbsp;
+    <span class="reject">▼ {{ cand.votes_reject }}</span>
+    <span style="color:var(--muted)"> votos (se necesitan 5 con ≥60% aprobación para ratificar)</span>
+  </div>
+
+  {# ── Vote form (only if still active) ── #}
+  {% if cand.status == 'active' and concept.status == 'voting' %}
+  <form class="vote-row" method="post" action="/ui/vote">
+    <input type="hidden" name="candidate_id" value="{{ cand.id }}">
+    <input type="hidden" name="concept_id"   value="{{ concept.id }}">
+    <input type="email"  name="email" placeholder="Tu correo" required
+           style="border:1px solid var(--clay-lt); border-radius:var(--radius); padding:0.4rem 0.6rem; font-size:0.88rem; min-width:180px;">
+    <button type="submit" name="vote" value="approve" class="btn btn-approve">▲ Aprobar</button>
+    <button type="submit" name="vote" value="reject"  class="btn btn-reject">▼ Rechazar</button>
+    <button type="button" class="btn btn-alt" onclick="toggleAlt('{{ cand.id }}')">↷ Alternativa</button>
+  </form>
+
+  <div class="alt-form" id="alt-{{ cand.id }}">
+    <form method="post" action="/ui/vote" style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
+      <input type="hidden" name="candidate_id" value="{{ cand.id }}">
+      <input type="hidden" name="concept_id"   value="{{ concept.id }}">
+      <input type="hidden" name="vote"          value="alternative">
+      <input type="email"  name="email" placeholder="Tu correo" required
+             style="border:1px solid var(--clay-lt); border-radius:var(--radius); padding:0.4rem 0.6rem; font-size:0.88rem; min-width:180px;">
+      <input type="text"   name="alternative" placeholder="Tu forma alternativa en náhuatl" required
+             style="border:1px solid var(--clay-lt); border-radius:var(--radius); padding:0.4rem 0.6rem; font-size:0.88rem; flex:1; min-width:200px;">
+      <button type="submit" class="btn btn-alt">Enviar alternativa</button>
+    </form>
+  </div>
+  {% endif %}
+
+</div>{% endfor %}
+
+<script>
+function toggleAlt(id) {
+  const el = document.getElementById('alt-' + id);
+  el.classList.toggle('open');
+}
+</script>
+{% endblock %}

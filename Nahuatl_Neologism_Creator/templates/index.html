@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}Inicio — Neologismos Nahuas{% endblock %}
+
+{% block content %}
+<h1>Diccionario de Neologismos Nahuas</h1>
+<p class="muted">Plataforma comunitaria para acuñar nuevas palabras náhuatl para conceptos modernos. Solo morfemas nahuas nativos — sin préstamos del español o inglés.</p>
+
+<div class="stats-bar">
+  <div class="stat">
+    <div class="num">{{ stats.total }}</div>
+    <div class="lbl">conceptos</div>
+  </div>
+  <div class="stat">
+    <div class="num">{{ stats.voting }}</div>
+    <div class="lbl">en votación</div>
+  </div>
+  <div class="stat">
+    <div class="num">{{ stats.ratified }}</div>
+    <div class="lbl">ratificados</div>
+  </div>
+</div>
+
+<h2>Proponer un nuevo concepto</h2>
+<form class="submit-form" method="post" action="/ui/propose" id="propose-form">
+  <div class="form-row">
+    <input type="text" name="term_en" placeholder="Término en inglés (p.ej. artificial intelligence)" required>
+    <input type="text" name="term_es" placeholder="Término en español (p.ej. inteligencia artificial)">
+  </div>
+  <div class="form-row">
+    <input type="email" name="email" placeholder="Tu correo electrónico" required>
+    <button type="submit" class="btn btn-primary" id="propose-btn">Generar candidatos</button>
+  </div>
+  <p class="muted" id="propose-status" style="display:none">Generando candidatos con Claude… esto puede tardar 15–30 segundos.</p>
+</form>
+
+{% if recent %}
+<h2>Propuestas recientes</h2>
+<ul class="proposal-list">
+  {% for c in recent %}
+  <li class="proposal-item">
+    <span class="concept">
+      {{ c.term_en }}{% if c.term_es %} / {{ c.term_es }}{% endif %}
+    </span>
+    <span class="meta">{{ c.created_at[:10] }}</span>
+    <span class="tag {% if c.status == 'ratified' %}ratified{% elif c.status == 'voting' %}voting{% else %}gap{% endif %}">
+      {{ c.status }}
+    </span>
+    <a class="btn btn-sm btn-alt" href="/ui/proposals/{{ c.id }}">Ver</a>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+<script>
+document.getElementById('propose-form').addEventListener('submit', function() {
+  document.getElementById('propose-btn').disabled = true;
+  document.getElementById('propose-status').style.display = 'block';
+});
+</script>
+{% endblock %}

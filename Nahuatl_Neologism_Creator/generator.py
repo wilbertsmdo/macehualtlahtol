@@ -191,12 +191,23 @@ generate 3–5 candidate neologisms using ONLY native Nahuatl morphemes — no S
       "spanish_gloss": "...",
       "english_gloss": "...",
       "strategy": "native_compound|calque|classical_root|three_root",
-      "calque_parallel": "Chinese: 汉字 (pīnyīn) — translation; or null if none",
+      "calque_parallel": "汉字 (pīnyīn) — translation in ES; or null if none",
+      "calque_breakdown": [
+        {"char": "汉", "pinyin": "hàn", "meaning_es": "...", "meaning_en": "..."},
+        {"char": "字", "pinyin": "zì",  "meaning_es": "...", "meaning_en": "..."}
+      ],
       "morpheme_sources": ["morpheme — IDIEZ/Sullivan/Classical"],
       "confidence": 0.70
     }
   ]
 }
+
+calque_breakdown rules:
+- Include ONLY when calque_parallel is not null.
+- One object per Chinese character (not per syllable).
+- meaning_es and meaning_en must explain the semantic role of THAT character in the compound
+  (e.g. 人 rén in 人工智能 = "persona → artificial/hecho por humano").
+- If calque_parallel is null, set calque_breakdown to null.
 
 Rank candidates from highest to lowest confidence. \
 The nahuatl_definition MUST be in fluent Modern Huasteca Nahuatl prose — it will appear verbatim \
@@ -304,9 +315,13 @@ def generate(term_en: str, term_es: str = "") -> dict:
     for c in result.get("candidates", []):
         c.setdefault("strategy", "native_compound")
         c.setdefault("calque_parallel", None)
+        c.setdefault("calque_breakdown", None)
         c.setdefault("morpheme_sources", [])
         c.setdefault("confidence", 0.75)
         c.setdefault("nahuatl_definition", "")
+        # If calque_parallel is null, ensure breakdown is also null
+        if not c.get("calque_parallel"):
+            c["calque_breakdown"] = None
 
     return result
 

@@ -56,7 +56,7 @@ def init_db():
             strategy            TEXT,
             -- 'native_compound' | 'calque' | 'classical_root' | 'three_root'
             calque_parallel     TEXT,
-            -- e.g. "机器智慧 (jīqì zhìhuì) — machine wisdom [Chinese]"
+            calque_breakdown    TEXT,  -- JSON array: [{char, pinyin, meaning_es, meaning_en}]
             morpheme_sources    TEXT,  -- JSON array stored as text
             confidence          REAL,
             votes_approve       INTEGER DEFAULT 0,
@@ -148,13 +148,14 @@ def update_concept_status(concept_id: str, status: str):
 def add_candidate(concept_id: str, candidate: dict) -> dict:
     cid = str(uuid.uuid4())
     import json
+    breakdown = candidate.get("calque_breakdown")
     with _conn() as c:
         c.execute(
             """INSERT INTO candidates
                (id, concept_id, nahuatl_form, derivation, nahuatl_definition,
                 spanish_gloss, english_gloss, strategy, calque_parallel,
-                morpheme_sources, confidence)
-               VALUES (?,?,?,?,?,?,?,?,?,?,?)""",
+                calque_breakdown, morpheme_sources, confidence)
+               VALUES (?,?,?,?,?,?,?,?,?,?,?,?)""",
             (
                 cid,
                 concept_id,
@@ -165,6 +166,7 @@ def add_candidate(concept_id: str, candidate: dict) -> dict:
                 candidate.get("english_gloss"),
                 candidate.get("strategy"),
                 candidate.get("calque_parallel"),
+                json.dumps(breakdown) if breakdown else None,
                 json.dumps(candidate.get("morpheme_sources", [])),
                 candidate.get("confidence"),
             ),
@@ -271,6 +273,7 @@ def export_dictionary() -> list[dict]:
                 "derivation": r["derivation"],
                 "strategy": r["strategy"],
                 "calque_parallel": r["calque_parallel"],
+                "calque_breakdown": json.loads(r["calque_breakdown"] or "null"),
                 "morpheme_sources": json.loads(r["morpheme_sources"] or "[]"),
                 "tag": "CDN",
                 "votes": {"approve": r["votes_approve"], "reject": r["votes_reject"]},

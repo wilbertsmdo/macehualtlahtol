@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Diccionario — Neologismos Nahuas{% endblock %}
+
+{% block content %}
+<h1>Diccionario de Neologismos Nahuas</h1>
+<p class="muted">Palabras ratificadas por la comunidad. <span class="tag ratified">CDN</span> = Creación del Diccionario Náhuatl.</p>
+
+{% if not entries %}
+<p class="muted">Aún no hay entradas ratificadas. <a href="/ui/proposals">Ve a votar.</a></p>
+{% else %}
+<div class="stats-bar" style="margin-bottom:1.5rem">
+  <div class="stat">
+    <div class="num">{{ entries|length }}</div>
+    <div class="lbl">entradas ratificadas</div>
+  </div>
+</div>
+
+{% for entry in entries %}
+<div class="card">
+  <div class="card-row">
+    <span class="card-title">{{ entry.nahuatl }}</span>
+    <span class="tag ratified">CDN</span>
+    {% if entry.english %}<span class="card-gloss">— {{ entry.english }}</span>{% endif %}
+  </div>
+  <div class="derivation">{{ entry.derivation[:100] }}{% if entry.derivation|length > 100 %}…{% endif %}</div>
+  {% if entry.nahuatl_definition %}
+  <div class="nah-def">{{ entry.nahuatl_definition[:160] }}{% if entry.nahuatl_definition|length > 160 %}…{% endif %}</div>
+  {% endif %}
+  <p style="margin-top:0.5rem">
+    <a class="btn btn-sm btn-alt" href="/ui/dictionary/{{ entry.id }}">Ver entrada completa</a>
+    &nbsp;<span class="muted" style="font-size:0.82rem">{{ entry.term_en_input }}{% if entry.term_es_input %} / {{ entry.term_es_input }}{% endif %}</span>
+  </p>
+</div>
+{% endfor %}
+
+<p style="margin-top:1rem">
+  <a href="/dictionary/export.json" class="btn btn-sm btn-primary">Descargar JSON completo</a>
+</p>
+{% endif %}
+{% endblock %}
