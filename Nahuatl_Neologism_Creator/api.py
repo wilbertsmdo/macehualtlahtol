@@ -32,27 +32,13 @@ log = logging.getLogger(__name__)
 app = Flask(__name__)
 app.secret_key = os.environ.get("FLASK_SECRET", "nahuatl-neologism-dev-secret")
 
-# When served behind nginx with a path prefix (e.g. /nahuatl/), set
-# SCRIPT_NAME so url_for() generates correct absolute links in HTML.
-_script_name = os.environ.get("SCRIPT_NAME", "").rstrip("/")
-if _script_name:
-    from werkzeug.middleware.proxy_fix import ProxyFix
+# Inject base_url into every template so links include the nginx subpath prefix.
+# Set SCRIPT_NAME=/nahuatl in the environment when serving behind a proxy prefix.
+_BASE_URL = os.environ.get("SCRIPT_NAME", "").rstrip("/")
 
-    class _PrefixMiddleware:
-        def __init__(self, wsgi_app, prefix):
-            self.app = wsgi_app
-            self.prefix = prefix
-
-        def __call__(self, environ, start_response):
-            environ["SCRIPT_NAME"] = self.prefix
-            path = environ.get("PATH_INFO", "")
-            if path.startswith(self.prefix + "/"):
-                environ["PATH_INFO"] = path[len(self.prefix):]
-            elif path == self.prefix:
-                environ["PATH_INFO"] = "/"
-            return self.app(environ, start_response)
-
-    app.wsgi_app = _PrefixMiddleware(app.wsgi_app, _script_name)
+@app.context_processor
+def _inject_base_url():
+    return {"base_url": _BASE_URL}
 
 API_KEY = os.environ.get("NEOLOGISM_API_KEY", "")
 

@@ -2,7 +2,7 @@
 {% block title %}{{ concept.term_en }} — Neologismos Nahuas{% endblock %}
 
 {% block content %}
-<p class="muted"><a href="{{ url_for('ui_proposals') }}">← Propuestas</a></p>
+<p class="muted"><a href="{{ base_url }}/ui/proposals">← Propuestas</a></p>
 
 <h1>
   {{ concept.term_en }}
@@ -17,7 +17,6 @@
 {% for cand in candidates %}
 <div class="card" id="cand-{{ cand.id }}">
 
-  {# ── Header row ── #}
   <div class="card-row">
     <span class="card-title">{{ cand.nahuatl_form }}</span>
     <span class="tag">{{ cand.strategy | replace('_',' ') }}</span>
@@ -31,22 +30,18 @@
     {% endif %}
   </div>
 
-  {# ── Derivation ── #}
   {% if cand.derivation %}
   <div class="derivation">{{ cand.derivation }}</div>
   {% endif %}
 
-  {# ── Nahuatl definition ── #}
   {% if cand.nahuatl_definition %}
   <div class="nah-def">{{ cand.nahuatl_definition }}</div>
   {% endif %}
 
-  {# ── Spanish gloss ── #}
   {% if cand.spanish_gloss %}
   <p class="muted" style="margin:0.3rem 0 0.5rem">ES: {{ cand.spanish_gloss }}</p>
   {% endif %}
 
-  {# ── Confidence bar ── #}
   {% if cand.confidence %}
   <div class="confidence-row">
     <div class="conf-bar"><div class="conf-fill" style="width:{{ (cand.confidence * 100)|int }}%"></div></div>
@@ -54,12 +49,10 @@
   </div>
   {% endif %}
 
-  {# ── Chinese calque ── #}
   {% if cand.calque_parallel %}
   <div class="calque-section">
     <div class="calque-label">Paralelo chino (calco semántico)</div>
     <div class="calque-word">{{ cand.calque_parallel }}</div>
-
     {% if cand.calque_breakdown %}
     <div class="calque-tiles">
       {% for tile in cand.calque_breakdown %}
@@ -71,12 +64,10 @@
       {% endfor %}
     </div>
     {% endif %}
-
     <div class="calque-gloss">Cada morfema náhuatl corresponde a un componente del compuesto chino.</div>
   </div>
   {% endif %}
 
-  {# ── Morpheme sources ── #}
   {% if cand.morpheme_sources %}
   <div class="morpheme-list">
     {% for m in cand.morpheme_sources %}
@@ -85,7 +76,6 @@
   </div>
   {% endif %}
 
-  {# ── Vote counts ── #}
   <div class="vote-counts">
     <span class="approve">▲ {{ cand.votes_approve }}</span>
     &nbsp;
@@ -93,9 +83,8 @@
     <span style="color:var(--muted)"> votos (se necesitan 5 con ≥60% aprobación para ratificar)</span>
   </div>
 
-  {# ── Vote form (only if still active) ── #}
   {% if cand.status == 'active' and concept.status == 'voting' %}
-  <form class="vote-row" method="post" action="{{ url_for('ui_vote') }}">
+  <form class="vote-row" method="post" action="{{ base_url }}/ui/vote">
     <input type="hidden" name="candidate_id" value="{{ cand.id }}">
     <input type="hidden" name="concept_id"   value="{{ concept.id }}">
     <input type="email"  name="email" placeholder="Tu correo" required
@@ -106,7 +95,7 @@
   </form>
 
   <div class="alt-form" id="alt-{{ cand.id }}">
-    <form method="post" action="{{ url_for('ui_vote') }}" style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
+    <form method="post" action="{{ base_url }}/ui/vote" style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
       <input type="hidden" name="candidate_id" value="{{ cand.id }}">
       <input type="hidden" name="concept_id"   value="{{ concept.id }}">
       <input type="hidden" name="vote"          value="alternative">
