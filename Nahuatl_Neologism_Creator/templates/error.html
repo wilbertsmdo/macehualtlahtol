@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}{{ code }} — Neologismos Nahuas{% endblock %}
+
+{% block content %}
+<div class="card" style="text-align:center; padding:2.5rem 1.5rem; margin-top:2rem">
+  <div style="font-size:3rem; color:var(--clay); font-weight:bold; margin-bottom:0.5rem">{{ code }}</div>
+  <h1 style="margin-bottom:0.75rem">{{ title }}</h1>
+  <p class="muted">{{ message }}</p>
+  <p style="margin-top:1.5rem">
+    <a class="btn btn-primary" href="{{ base_url }}/">Volver al inicio</a>
+    &nbsp;
+    <a class="btn btn-alt" href="{{ base_url }}/ui/proposals">Ver propuestas</a>
+  </p>
+</div>
+{% endblock %}

@@ -74,11 +74,31 @@ def _require_user():
 
 # ── Error handlers ─────────────────────────────────────────────────────────────
 
+_ERROR_TITLES = {
+    400: "Solicitud incorrecta",
+    401: "No autorizado",
+    404: "Página no encontrada",
+    409: "Conflicto",
+    500: "Error del servidor",
+}
+
 @app.errorhandler(400)
 @app.errorhandler(401)
 @app.errorhandler(404)
+@app.errorhandler(409)
 @app.errorhandler(500)
 def _handle_error(e):
+    # Return HTML for browser requests, JSON for API calls
+    if request.accept_mimetypes.accept_html and not request.path.startswith("/lookup") \
+            and not request.path.startswith("/propose") and not request.path.startswith("/vote") \
+            and not request.path.startswith("/dictionary") and not request.path.startswith("/disambiguate") \
+            and not request.path.startswith("/check-term"):
+        return render_template(
+            "error.html",
+            code=e.code,
+            title=_ERROR_TITLES.get(e.code, "Error"),
+            message=str(e.description),
+        ), e.code
     return jsonify({"error": str(e.description)}), e.code
 
 
