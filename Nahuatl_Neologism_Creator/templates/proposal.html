@@ -11,7 +11,7 @@
   if (elapsed) {
     var div = document.createElement('div');
     div.className = 'flash success';
-    div.textContent = '✓ ' + (p.get('n') || '3') + ' candidatos generados en ' + elapsed +
+    div.textContent = '✓ ' + (p.get('n') || '5') + ' candidatos generados en ' + elapsed +
       's — ' + tokIn + ' tokens entrada / ' + tokOut + ' tokens salida';
     document.currentScript.parentNode.insertBefore(div, document.currentScript.nextSibling);
     history.replaceState(null, '', window.location.pathname);

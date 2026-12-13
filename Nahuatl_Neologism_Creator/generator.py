@@ -28,7 +28,7 @@ log = logging.getLogger(__name__)
 API_KEY   = os.environ.get("ANTHROPIC_API_KEY", "")
 API_URL   = "https://api.anthropic.com/v1/messages"
 MODEL     = "claude-sonnet-4-6"
-MAX_TOKENS = 3000
+MAX_TOKENS = 5000
 
 _BASE        = Path(__file__).parent.parent
 _IDIEZ_PATH  = _BASE / "Nahuatl_Translator2/dictionaries/dictionary_idiez.json"
@@ -157,7 +157,7 @@ def _add_expansions(keywords: set, term_en: str):
 
 _SYSTEM = """\
 You are a Nahuatl linguist (Modern Huasteca Nahuatl, IDIEZ standard, ACK orthography). \
-Given a concept with no existing Nahuatl word, generate EXACTLY 3 candidate neologisms \
+Given a concept with no existing Nahuatl word, generate EXACTLY 5 candidate neologisms \
 using ONLY native Nahuatl morphemes — no Spanish or English borrowing.
 
 Orthography: 'h' marks the saltillo (glottal stop) — it is a full phoneme, not decorative. Absolutive: -tl (after vowel), -tli (consonant), -li (after l). No loan phonology.
@@ -292,7 +292,7 @@ def _build_user_message(term_en: str, term_es: str, palette: list[dict],
         "  - -can/-yan (locative: place where)",
         "  - -qui/-c (agent: one who does)",
         "",
-        "Generate EXACTLY 3 candidates. NO hyphens in nahuatl_form. Return ONLY the JSON object — no markdown, no preamble.",
+        "Generate EXACTLY 5 candidates. NO hyphens in nahuatl_form. Return ONLY the JSON object — no markdown, no preamble.",
     ]
     return "\n".join(lines)
 
