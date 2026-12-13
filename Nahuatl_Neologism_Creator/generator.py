@@ -28,7 +28,7 @@ log = logging.getLogger(__name__)
 API_KEY   = os.environ.get("ANTHROPIC_API_KEY", "")
 API_URL   = "https://api.anthropic.com/v1/messages"
 MODEL     = "claude-sonnet-4-6"
-MAX_TOKENS = 1500
+MAX_TOKENS = 3000
 
 _BASE        = Path(__file__).parent.parent
 _IDIEZ_PATH  = _BASE / "Nahuatl_Translator2/dictionaries/dictionary_idiez.json"
