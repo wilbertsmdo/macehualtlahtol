@@ -201,8 +201,11 @@ Output — MUST be valid JSON, no markdown fences, no extra text:
   ]
 }
 
-calque_breakdown: include only when calque_parallel is not null; one object per character; \
-meaning_es/en explain that character's semantic role. If calque_parallel is null → calque_breakdown null. \
+calque_parallel RULES (critical — do not invent):
+- Use ONLY a real, established modern Chinese technical term (e.g. 卫星 wèixīng = satellite; 电脑 diànnǎo = computer; 手机 shǒujī = mobile phone; 人工智能 réngōng zhìnéng = AI; 互联网 hùliánwǎng = internet).
+- If you are not certain the Chinese compound is a genuine established word in Mandarin, set calque_parallel to null.
+- NEVER invent a Chinese compound. An invented calque is worse than no calque.
+- calque_breakdown: one object per character; meaning_es/en explain that character's semantic role. If calque_parallel is null → calque_breakdown null.
 Rank candidates highest to lowest confidence. nahuatl_definition must be fluent IDIEZ-style prose.\
 """
 
