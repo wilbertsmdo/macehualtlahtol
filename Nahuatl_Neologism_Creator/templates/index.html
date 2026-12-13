@@ -21,7 +21,7 @@
 </div>
 
 <h2>Proponer un nuevo concepto</h2>
-<form class="submit-form" method="post" action="/ui/propose" id="propose-form">
+<form class="submit-form" method="post" action="{{ url_for('ui_propose') }}" id="propose-form">
   <div class="form-row">
     <input type="text" name="term_en" placeholder="Término en inglés (p.ej. artificial intelligence)" required>
     <input type="text" name="term_es" placeholder="Término en español (p.ej. inteligencia artificial)">
@@ -45,7 +45,7 @@
     <span class="tag {% if c.status == 'ratified' %}ratified{% elif c.status == 'voting' %}voting{% else %}gap{% endif %}">
       {{ c.status }}
     </span>
-    <a class="btn btn-sm btn-alt" href="/ui/proposals/{{ c.id }}">Ver</a>
+    <a class="btn btn-sm btn-alt" href="{{ url_for('ui_proposal', concept_id=c.id) }}">Ver</a>
   </li>
   {% endfor %}
 </ul>

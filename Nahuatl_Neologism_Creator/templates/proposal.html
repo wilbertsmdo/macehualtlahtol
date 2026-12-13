@@ -2,7 +2,7 @@
 {% block title %}{{ concept.term_en }} — Neologismos Nahuas{% endblock %}
 
 {% block content %}
-<p class="muted"><a href="/ui/proposals">← Propuestas</a></p>
+<p class="muted"><a href="{{ url_for('ui_proposals') }}">← Propuestas</a></p>
 
 <h1>
   {{ concept.term_en }}
@@ -95,7 +95,7 @@
 
   {# ── Vote form (only if still active) ── #}
   {% if cand.status == 'active' and concept.status == 'voting' %}
-  <form class="vote-row" method="post" action="/ui/vote">
+  <form class="vote-row" method="post" action="{{ url_for('ui_vote') }}">
     <input type="hidden" name="candidate_id" value="{{ cand.id }}">
     <input type="hidden" name="concept_id"   value="{{ concept.id }}">
     <input type="email"  name="email" placeholder="Tu correo" required
@@ -106,7 +106,7 @@
   </form>
 
   <div class="alt-form" id="alt-{{ cand.id }}">
-    <form method="post" action="/ui/vote" style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
+    <form method="post" action="{{ url_for('ui_vote') }}" style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
       <input type="hidden" name="candidate_id" value="{{ cand.id }}">
       <input type="hidden" name="concept_id"   value="{{ concept.id }}">
       <input type="hidden" name="vote"          value="alternative">

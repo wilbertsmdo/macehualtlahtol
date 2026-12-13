@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}Neologismos Nahuas{% endblock %}</title>
-  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
 
 <nav>
   <span class="brand">Neologismos Nahuas</span>
-  <a href="/">Inicio</a>
-  <a href="/ui/proposals">Propuestas</a>
-  <a href="/ui/dictionary">Diccionario</a>
+  <a href="{{ url_for('ui_index') }}">Inicio</a>
+  <a href="{{ url_for('ui_proposals') }}">Propuestas</a>
+  <a href="{{ url_for('ui_dictionary') }}">Diccionario</a>
 </nav>
 
 <main>
