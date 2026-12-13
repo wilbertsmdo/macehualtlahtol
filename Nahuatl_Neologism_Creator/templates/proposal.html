@@ -126,11 +126,10 @@
 
 </div>{% endfor %}
 
-{% set active_count = candidates | selectattr('status', 'equalto', 'active') | list | length %}
-{% if active_count == 0 and candidates | length > 0 and concept.status == 'voting' %}
+{% if concept.status == 'voting' %}
 <div class="card" style="border-left:4px solid var(--clay); margin-top:1.5rem">
-  <h3 style="margin-top:0">Todos los candidatos fueron rechazados</h3>
-  <p class="muted" style="margin-bottom:1rem">Puedes solicitar una nueva ronda de candidatos generados por Claude Sonnet 4.6.</p>
+  <h3 style="margin-top:0">¿No convence ninguna forma?</h3>
+  <p class="muted" style="margin-bottom:1rem">Genera una nueva ronda de candidatos con Claude Sonnet 4.6. Los candidatos anteriores se conservan.</p>
 
   <div class="loading-bar" id="regen-bar"><div class="loading-bar-fill"></div></div>
   <div class="loading-msg" id="regen-msg">
