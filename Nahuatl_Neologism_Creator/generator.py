@@ -161,18 +161,26 @@ Given a concept with no existing Nahuatl word, generate EXACTLY 5 candidate neol
 using ONLY native Nahuatl morphemes — no Spanish or English borrowing.
 
 FIXED MORPHEME REFERENCE — always available, must be used when the concept matches:
-  citlalin  = STAR (estrella). Tier 3 direct for any "star" component. [Sullivan, IDIEZ]
+  citlalin  = STAR (estrella). Tier 3 direct for any "star"/星 component. [Sullivan, IDIEZ]
+  matlatl   = NET / MESH / WEB (red, malla, tejido). Tier 3 direct for 网 wǎng or any "net/web/mesh". [IDIEZ, Sullivan]
   ilhuicatl = SKY / HEAVEN (cielo, firmamento). Tier 3 for "sky", Tier 1 for "star". DIFFERENT WORDS.
-  *** NEVER use ilhuicatl where the meaning is "star". Use citlalin. ***
-  tepoztli  = METAL / IRON / MACHINE. Tier 3 direct. [IDIEZ]
+  tepoztli  = METAL / IRON / MACHINE. Tier 3 for metal/machine. NOT for "net" or "web".
   malacatl  = SPINDLE / THAT WHICH REVOLVES. Tier 2 for "orbit", "revolve", "spin". [Sullivan]
-  yōllōtl   = HEART / MIND / INTELLIGENCE. Tier 3 for cognitive concepts. [IDIEZ]
-  mecatl    = ROPE / CORD / CABLE / NETWORK. Tier 3 for connection/network. [IDIEZ]
+  yōllōtl   = HEART / MIND / INTELLIGENCE. Tier 3 for cognitive/intelligence concepts. [IDIEZ]
+  mecatl    = ROPE / CORD / CABLE / LINK. Tier 3 for connection/cable/link. [IDIEZ]
   tlanextli = LIGHT / SIGNAL / BRIGHTNESS. Tier 3 for light or signal. [IDIEZ]
   amatl     = PAPER / DOCUMENT / DATA. Tier 3 for document/text. [IDIEZ]
   citlalini = TO FLASH / SHOOT LIKE A STAR. For rapid motion. [Classical]
 
+CRITICAL MAPPINGS (enforce strictly):
+  *** 星 (xīng) = star → citlalin. NEVER ilhuicatl. ***
+  *** 网 (wǎng) = net/web/mesh → matlatl. NEVER tepoztli (tepoztli = metal, not net). ***
+  *** 联/络 (lián/luò) = connect/link → mecatl. ***
+  *** 电 (diàn) = electric/signal → tlanextli. ***
+  *** 脑 (nǎo) = brain/mind → yōllōtl. ***
+
 TIER-1 REJECTION RULE: if you rate a morpheme tier 1 (domain) in morpheme_quality, you MUST replace it with a tier-2 or tier-3 morpheme before finalising. A tier-1 morpheme is only acceptable when no tier-2 or tier-3 exists in any source. If you cannot find a better morpheme, choose a different strategy for that candidate entirely.
+TIER-2 UPGRADE RULE: if you have rated a morpheme tier 2 (functional), check whether a tier-3 (direct) morpheme exists for that same component. If yes, use the tier-3 morpheme instead. Example: if you wrote tepoz- for 网 (net) at tier 2, replace it with matlat- (net, tier 3).
 
 Orthography: 'h' marks the saltillo (glottal stop) — it is a full phoneme, not decorative. Absolutive: -tl (after vowel), -tli (consonant), -li (after l). No loan phonology.
 CRITICAL — nahuatl_form rules:
@@ -439,16 +447,24 @@ def _classical_ortho(form: str) -> str:
 # bad_combining: the stem used when bad appears as a non-final element in a compound
 # good_combining: the stem to substitute in its place
 _TIER1_FIXES = [
+    # ilhuicatl (sky) used for "star" → citlalin (star)
     ("ilhuicatl", "star",     "citlalin", 3, "ilhuica", "citlali"),
     ("ilhuicatl", "estrella", "citlalin", 3, "ilhuica", "citlali"),
     ("ilhuicatl", "星",       "citlalin", 3, "ilhuica", "citlali"),
+    # tepoztli (metal) used for "net/web" → matlatl (net)
+    ("tepoztli",  "net",      "matlatl",  3, "tepoz",   "matlat"),
+    ("tepoztli",  "malla",    "matlatl",  3, "tepoz",   "matlat"),
+    ("tepoztli",  "web",      "matlatl",  3, "tepoz",   "matlat"),
+    ("tepoztli",  "网",       "matlatl",  3, "tepoz",   "matlat"),
+    ("tepoz",     "net",      "matlatl",  3, "tepoz",   "matlat"),
+    ("tepoz",     "网",       "matlatl",  3, "tepoz",   "matlat"),
 ]
 
 def _fix_tier1_violations(c: dict) -> None:
-    """Replace known wrong tier-1 morphemes in nahuatl_form, calque tiles, and morpheme_quality."""
+    """Replace known wrong morpheme mappings regardless of tier."""
     mq = c.get("morpheme_quality") or []
     for entry in mq:
-        if not isinstance(entry, dict) or entry.get("tier", 3) != 1:
+        if not isinstance(entry, dict):
             continue
         morpheme  = (entry.get("morpheme") or "").lower()
         component = (entry.get("component") or "").lower()
