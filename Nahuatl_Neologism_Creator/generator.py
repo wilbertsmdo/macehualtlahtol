@@ -139,8 +139,8 @@ def _add_expansions(keywords: set, term_en: str):
         keywords.update(["know", "think", "heart", "wise"])
     if any(w in term for w in ["machine", "computer", "digital", "tech", "device"]):
         keywords.update(["metal", "iron", "tool", "work"])
-    if any(w in term for w in ["net", "web", "network", "connect", "internet"]):
-        keywords.update(["rope", "thread", "spider", "join", "together"])
+    if any(w in term for w in ["net", "web", "network", "connect", "internet", "social"]):
+        keywords.update(["rope", "thread", "spider", "join", "together", "tie", "weave"])
     if any(w in term for w in ["money", "finance", "pay", "currency", "bank"]):
         keywords.update(["give", "pay", "silver", "count"])
     if any(w in term for w in ["climate", "weather", "earth", "environment"]):
@@ -200,6 +200,8 @@ Strategies (priority order):
 3. CLASSICAL_ROOT — Classical root with Modern Huasteca patterns
 4. THREE_ROOT — only when two roots are genuinely insufficient
 
+CANDIDATE MIX REQUIREMENT: of the 5 candidates, you MUST include AT LEAST 1 using strategy=calque (if a real Chinese parallel exists for this concept). Do not generate all 5 as native_compound.
+
 Morphology: tl-class nouns drop -tl before compounding (amatl → ama-). \
 -can/-yan = locative. -liztli = action noun. -yotl = abstract quality. -qui/-c = agent noun.
 
@@ -256,7 +258,15 @@ For CALQUE candidates: the tier of each morpheme must match how well it maps to 
 
 calque_parallel RULES (critical):
 - calque_parallel and calque_breakdown MUST be null for strategy=native_compound, classical_root, or three_root. Only a CALQUE candidate may have a Chinese parallel.
-- For strategy=calque: use ONLY a real, established modern Chinese technical term (e.g. 卫星 wèixīng = satellite; 电脑 diànnǎo = computer; 手机 shǒujī = mobile phone; 人工智能 réngōng zhìnéng = AI; 互联网 hùliánwǎng = internet). If uncertain, set null.
+- For strategy=calque: use ONLY a real, established modern Chinese technical term. Extended reference list:
+    卫星 wèixīng = satellite | 电脑 diànnǎo = computer | 手机 shǒujī = mobile phone
+    人工智能 réngōng zhìnéng = artificial intelligence | 互联网 hùliánwǎng = internet
+    网络 wǎngluò = network/web (网=net/web, 络=connection/links)
+    社交网络 shèjiāo wǎngluò = social network | 无线网络 wúxiàn wǎngluò = wireless network
+    经济 jīngjì = economy | 通货膨胀 tōnghuò péngzhàng = inflation
+    气候变化 qìhòu biànhuà = climate change | 民主 mínzhǔ = democracy
+    软件 ruǎnjiàn = software | 硬件 yìngjiàn = hardware | 数据 shùjù = data
+  If the concept has no established Chinese technical term, set calque_parallel to null.
 - NEVER invent a Chinese compound. An invented calque is worse than no calque.
 - calque_breakdown: one object per character. Each tile must include "nahuatl_part" — the exact Nahuatl morpheme in this candidate's nahuatl_form that corresponds to that Chinese character. This mapping must be real: the morpheme must actually appear in the word and must carry the same semantic role as that character. If calque_parallel is null → calque_breakdown null.
 Rank candidates highest to lowest confidence. nahuatl_definition must be fluent IDIEZ-style prose.\
