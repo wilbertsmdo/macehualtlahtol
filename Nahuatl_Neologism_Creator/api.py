@@ -21,7 +21,7 @@ import time
 import logging
 from functools import wraps
 
-from flask import Flask, request, jsonify, abort, render_template, redirect, url_for, flash
+from flask import Flask, request, jsonify, abort, render_template, redirect, url_for, flash, Response, stream_with_context
 
 import db
 import lookup as lk
@@ -385,6 +385,81 @@ def ui_propose():
         "success",
     )
     return redirect(_BASE_URL + url_for("ui_proposal", concept_id=concept["id"]))
+
+
+@app.post("/ui/propose-stream")
+def ui_propose_stream():
+    """
+    SSE endpoint for streaming generation.
+    Yields:
+      data: {"type":"token","output_tokens":N}
+      data: {"type":"done","concept_id":"...","elapsed":N,"usage":{...},"n_candidates":N}
+      data: {"type":"error","message":"..."}
+      data: {"type":"found","message":"..."}
+    """
+    term_en          = request.form.get("term_en", "").strip()
+    term_es          = request.form.get("term_es", "").strip()
+    email            = request.form.get("email", "anonymous@nahuatl.community").strip().lower()
+    sense_label      = request.form.get("sense_label", "").strip()
+    sense_definition = request.form.get("sense_definition", "").strip()
+
+    def _sse(obj):
+        return f"data: {json.dumps(obj, ensure_ascii=False)}\n\n"
+
+    def _error_stream(msg):
+        yield _sse({"type": "error", "message": msg})
+
+    if not term_en:
+        return Response(stream_with_context(_error_stream("El término en inglés es obligatorio.")),
+                        content_type="text/event-stream")
+
+    result_lk = lk.lookup(term_en, "en")
+    if result_lk.found:
+        def _found_stream():
+            yield _sse({"type": "found",
+                        "message": f"Ya existe: {result_lk.nahuatl_form} — {result_lk.gloss}"})
+        return Response(stream_with_context(_found_stream()), content_type="text/event-stream")
+
+    user = _get_or_create_user(email)
+
+    def _gen():
+        t0 = time.time()
+        try:
+            full_result = None
+            for event in gen.generate_stream(term_en, term_es, sense_label, sense_definition):
+                if event["type"] == "delta":
+                    yield _sse({"type": "token", "output_tokens": event["output_tokens"]})
+                elif event["type"] == "done":
+                    full_result = event["result"]
+
+            if full_result is None:
+                yield _sse({"type": "error", "message": "No se recibió respuesta del generador."})
+                return
+
+            elapsed      = int(time.time() - t0)
+            concept_note = f"{sense_label}: {sense_definition}" if sense_label else term_es
+            concept      = db.create_concept(term_en, concept_note or term_es, user["id"])
+            db.update_concept_status(concept["id"], "voting")
+            for c in full_result.get("candidates", []):
+                db.add_candidate(concept["id"], c)
+
+            yield _sse({
+                "type":         "done",
+                "concept_id":   concept["id"],
+                "elapsed":      elapsed,
+                "usage":        full_result.get("usage", {}),
+                "n_candidates": len(full_result.get("candidates", [])),
+            })
+
+        except Exception as e:
+            log.error(f"SSE stream error: {e}")
+            yield _sse({"type": "error", "message": str(e)})
+
+    return Response(
+        stream_with_context(_gen()),
+        content_type="text/event-stream",
+        headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"},
+    )
 
 
 @app.get("/ui/proposals")

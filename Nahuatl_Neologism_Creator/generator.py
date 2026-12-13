@@ -65,7 +65,7 @@ def _load_sullivan():
 
 # ── Morpheme palette builder ───────────────────────────────────────────────────
 
-def _build_palette(term_en: str, term_es: str, max_hints: int = 18) -> list[dict]:
+def _build_palette(term_en: str, term_es: str, max_hints: int = 10) -> list[dict]:
     """
     Extract keywords from the query and find their Nahuatl equivalents in
     IDIEZ and Sullivan.  Returns a list of hint dicts shown to Claude.
@@ -154,75 +154,53 @@ def _add_expansions(keywords: set, term_en: str):
 # ── Claude API call ────────────────────────────────────────────────────────────
 
 _SYSTEM = """\
-You are a Nahuatl linguist specializing in Modern Huasteca Nahuatl (IDIEZ standard, \
-ACK orthography). Your task: given an English/Spanish concept with no existing Nahuatl word, \
-generate EXACTLY 3 candidate neologisms using ONLY native Nahuatl morphemes — no Spanish or English borrowing.
+You are a Nahuatl linguist (Modern Huasteca Nahuatl, IDIEZ standard, ACK orthography). \
+Given a concept with no existing Nahuatl word, generate EXACTLY 3 candidate neologisms \
+using ONLY native Nahuatl morphemes — no Spanish or English borrowing.
 
-## Orthography (ACK standard)
-- Use 'h' for glottal stop (ihcuiloa, not iicuiloa). Macrons optional but preferred for long vowels.
-- Absolutive suffixes: -tl (after vowel), -tli (after consonant), -li (after l).
-- Do not borrow Spanish phonology (no loan words, no -ción, -ismo, etc.).
+Orthography: 'h' for glottal stop (ihcuiloa). Absolutive: -tl (after vowel), -tli (consonant), -li (after l). No loan phonology.
 
-## Compounding strategies (use in this priority order)
-1. NATIVE COMPOUND — modifier + head noun: tepoztli (metal/machine) + X, toca (spider) + mecatl (rope) = tocamecatl (web)
-2. CHINESE CALQUE — decompose concept semantically → map each component to a Nahuatl morpheme → compound them
-3. CLASSICAL ROOT + MODERN PATTERN — borrow a Classical Nahuatl root and apply Modern Huasteca morphological patterns
-4. THREE-ROOT COMPOUND — use sparingly; only when two roots are genuinely insufficient
+Strategies (priority order):
+1. NATIVE_COMPOUND — modifier + head noun
+2. CALQUE — decompose semantically → map each component to a Nahuatl morpheme → compound
+3. CLASSICAL_ROOT — Classical root with Modern Huasteca patterns
+4. THREE_ROOT — only when two roots are genuinely insufficient
 
-## Key combining-form rules (from Yale NNC structure chart)
-- tl-class nouns drop -tl before adding another root: amatl → ama- (amafolzah), tototl → toto-
-- Locative suffix -can/-yan = "place where": caltlamachtiloyan (school = place of house-teaching)
-- Nominalize verbs: verb + -liztli (action noun), verb + -yotl (abstract quality)
-- Agent noun: verb + -qui or -c
+Morphology: tl-class nouns drop -tl before compounding (amatl → ama-). \
+-can/-yan = locative. -liztli = action noun. -yotl = abstract quality. -qui/-c = agent noun.
 
-## Part-of-speech codes (IDIEZ standard)
-- tlat  = sustantivo / noun (most neologisms will be this)
-- tlap  = adjetivo / adjective
-- quen  = adverbio / adverb
-- tlach1 = verbo intransitivo / intransitive verb
-- tlach2 = verbo transitivo / transitive verb
-- tlach3 = verbo reflexivo / reflexive verb
+POS codes (IDIEZ): tlat=noun  tlap=adj  quen=adv  tlach1=v.i.  tlach2=v.t.  tlach3=v.r.
 
-## Output — MUST be valid JSON, no markdown fences, no extra text:
+Output — MUST be valid JSON, no markdown fences, no extra text:
 {
   "concept_en": "...",
   "concept_es": "...",
   "semantic_decomposition": {
-    "component_1": {"meaning_en": "...", "nahuatl_options": ["root1", "root2"]},
+    "component_1": {"meaning_en": "...", "nahuatl_options": ["root1"]},
     "component_2": {"meaning_en": "...", "nahuatl_options": ["root1"]}
   },
   "candidates": [
     {
       "nahuatl_form": "...",
       "derivation": "De: morpheme1 \\"gloss\\" + morpheme2 \\"gloss\\"",
-      "nahuatl_definition": "In X quitoznequi ... (1 sentence in Modern Huasteca Nahuatl, IDIEZ prose style, ≤20 words)",
+      "nahuatl_definition": "In X quitoznequi ... (1 sentence Modern Huasteca Nahuatl, ≤20 words)",
       "spanish_gloss": "...",
       "english_gloss": "...",
       "pos": "tlat|tlap|quen|tlach1|tlach2|tlach3",
-      "definition_es": "Definición en español, 1 oración, ≤15 palabras.",
-      "definition_en": "English definition, 1 sentence, ≤15 words.",
+      "definition_es": "1 oración español ≤15 palabras.",
+      "definition_en": "1 English sentence ≤15 words.",
       "strategy": "native_compound|calque|classical_root|three_root",
-      "calque_parallel": "汉字 (pīnyīn) — translation in ES; or null if none",
-      "calque_breakdown": [
-        {"char": "汉", "pinyin": "hàn", "meaning_es": "...", "meaning_en": "..."},
-        {"char": "字", "pinyin": "zì",  "meaning_es": "...", "meaning_en": "..."}
-      ],
+      "calque_parallel": "汉字 (pīnyīn) — ES gloss; or null",
+      "calque_breakdown": [{"char":"汉","pinyin":"hàn","meaning_es":"...","meaning_en":"..."}],
       "morpheme_sources": ["morpheme — IDIEZ/Sullivan/Classical"],
       "confidence": 0.70
     }
   ]
 }
 
-calque_breakdown rules:
-- Include ONLY when calque_parallel is not null.
-- One object per Chinese character (not per syllable).
-- meaning_es and meaning_en must explain the semantic role of THAT character in the compound
-  (e.g. 人 rén in 人工智能 = "persona → artificial/hecho por humano").
-- If calque_parallel is null, set calque_breakdown to null.
-
-Rank candidates from highest to lowest confidence. \
-The nahuatl_definition MUST be in fluent Modern Huasteca Nahuatl prose — it will appear verbatim \
-in the community dictionary alongside IDIEZ entries, so quality matters.\
+calque_breakdown: include only when calque_parallel is not null; one object per character; \
+meaning_es/en explain that character's semantic role. If calque_parallel is null → calque_breakdown null. \
+Rank candidates highest to lowest confidence. nahuatl_definition must be fluent IDIEZ-style prose.\
 """
 
 
@@ -279,7 +257,7 @@ def _call_api_body(body: dict, retries: int = 3) -> str:
 
     for attempt in range(retries):
         try:
-            resp = requests.post(API_URL, headers=headers, json=body, timeout=60)
+            resp = requests.post(API_URL, headers=headers, json=body, timeout=(10, 90))
             resp.raise_for_status()
             data = resp.json()
             text  = data["content"][0]["text"]
@@ -405,6 +383,93 @@ def generate(term_en: str, term_es: str = "", sense_label: str = "", sense_defin
             c["calque_breakdown"] = None
 
     return result
+
+
+# ── Streaming generation ───────────────────────────────────────────────────────
+
+def generate_stream(term_en: str, term_es: str = "", sense_label: str = "", sense_definition: str = ""):
+    """
+    Stream Nahuatl neologism generation via Anthropic SSE.
+
+    Yields dicts:
+      {"type": "delta",  "output_tokens": int}       — each text chunk received
+      {"type": "done",   "result": dict, "usage": {input_tokens, output_tokens}}
+    Raises on network or parse error.
+    """
+    palette  = _build_palette(term_en, term_es)
+    user_msg = _build_user_message(term_en, term_es, palette, sense_label, sense_definition)
+    log.info(f"Streaming candidates for: '{term_en}' ({len(palette)} palette hints)")
+
+    if not API_KEY:
+        raise RuntimeError("ANTHROPIC_API_KEY is not set")
+
+    body = {
+        "model":      MODEL,
+        "max_tokens": MAX_TOKENS,
+        "system":     _SYSTEM,
+        "messages":   [{"role": "user", "content": user_msg}],
+        "stream":     True,
+    }
+    headers = {
+        "x-api-key":           API_KEY,
+        "anthropic-version":   "2023-06-01",
+        "content-type":        "application/json",
+    }
+
+    full_text    = ""
+    input_tokens = 0
+    output_tokens = 0
+
+    with requests.post(API_URL, headers=headers, json=body,
+                       stream=True, timeout=(10, 180)) as resp:
+        resp.raise_for_status()
+        for raw_line in resp.iter_lines():
+            if not raw_line:
+                continue
+            line = raw_line.decode("utf-8") if isinstance(raw_line, bytes) else raw_line
+            if not line.startswith("data: "):
+                continue
+            data_str = line[6:]
+            if data_str == "[DONE]":
+                break
+            try:
+                event = json.loads(data_str)
+            except json.JSONDecodeError:
+                continue
+
+            etype = event.get("type")
+            if etype == "message_start":
+                input_tokens = event.get("message", {}).get("usage", {}).get("input_tokens", 0)
+            elif etype == "content_block_delta":
+                chunk = event.get("delta", {}).get("text", "")
+                if chunk:
+                    full_text += chunk
+                    output_tokens += 1  # approximate until message_delta
+                    yield {"type": "delta", "output_tokens": output_tokens}
+            elif etype == "message_delta":
+                output_tokens = event.get("usage", {}).get("output_tokens", output_tokens)
+
+    # Parse and normalise (same post-processing as generate())
+    try:
+        result = _parse_response(full_text)
+    except json.JSONDecodeError as e:
+        raise ValueError(f"API returned non-JSON: {e}\nRaw: {full_text[:400]}")
+
+    for c in result.get("candidates", []):
+        c.setdefault("strategy",          "native_compound")
+        c.setdefault("pos",               "tlat")
+        c.setdefault("definition_es",     c.get("spanish_gloss", ""))
+        c.setdefault("definition_en",     c.get("english_gloss", ""))
+        c.setdefault("calque_parallel",   None)
+        c.setdefault("calque_breakdown",  None)
+        c.setdefault("morpheme_sources",  [])
+        c.setdefault("confidence",        0.75)
+        c.setdefault("nahuatl_definition","")
+        if not c.get("calque_parallel"):
+            c["calque_breakdown"] = None
+
+    result["usage"] = {"input_tokens": input_tokens, "output_tokens": output_tokens}
+    yield {"type": "done", "result": result, "usage": result["usage"]}
 
 
 # ── CLI smoke test ─────────────────────────────────────────────────────────────

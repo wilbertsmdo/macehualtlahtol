@@ -4,6 +4,21 @@
 {% block content %}
 <p class="muted"><a href="{{ base_url }}/ui/proposals">← Propuestas</a></p>
 
+<script>
+(function() {
+  var p = new URLSearchParams(window.location.search);
+  var elapsed = p.get('elapsed'), tokIn = p.get('tok_in'), tokOut = p.get('tok_out');
+  if (elapsed) {
+    var div = document.createElement('div');
+    div.className = 'flash success';
+    div.textContent = '✓ ' + (p.get('n') || '3') + ' candidatos generados en ' + elapsed +
+      's — ' + tokIn + ' tokens entrada / ' + tokOut + ' tokens salida';
+    document.currentScript.parentNode.insertBefore(div, document.currentScript.nextSibling);
+    history.replaceState(null, '', window.location.pathname);
+  }
+})();
+</script>
+
 <h1>
   {{ concept.term_en }}
   {% if concept.term_es %}<span class="muted">/ {{ concept.term_es }}</span>{% endif %}

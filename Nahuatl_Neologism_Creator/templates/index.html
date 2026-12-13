@@ -59,7 +59,7 @@
     </div>
 
     <div style="margin-top:0.5rem">
-      <button type="submit" class="btn btn-primary" id="generate-btn" disabled>Generar candidatos náhuatl</button>
+      <button type="button" class="btn btn-primary" id="generate-btn" disabled>Generar candidatos náhuatl</button>
     </div>
   </div>
 </form>
@@ -178,27 +178,91 @@ function renderSenses(senses) {
   });
 }
 
-var _genTimer = null;
+var _genTimer   = null;
 var _genSeconds = 0;
+var _outTokens  = 0;
+
+function _updateGenMsg() {
+  document.getElementById('gen-msg-text').textContent =
+    'Generando… ' + _genSeconds + 's · ' + _outTokens + ' tokens';
+}
+
+function _resetGenUI() {
+  clearInterval(_genTimer);
+  document.getElementById('generate-btn').disabled = false;
+  document.getElementById('generate-btn').textContent = 'Generar candidatos náhuatl';
+  document.getElementById('gen-bar').classList.remove('active');
+  document.getElementById('gen-msg').classList.remove('active');
+  document.querySelectorAll('.sense-card').forEach(function(c) { c.style.pointerEvents = ''; });
+}
 
 document.getElementById('generate-btn').addEventListener('click', function() {
   if (!selectedSense) return;
-  // Show generation spinner
+
+  // Lock UI
   document.getElementById('generate-btn').disabled = true;
   document.getElementById('generate-btn').textContent = 'Generando…';
   document.getElementById('gen-bar').classList.add('active');
   document.getElementById('gen-msg').classList.add('active');
-  // Disable sense cards
   document.querySelectorAll('.sense-card').forEach(function(c) { c.style.pointerEvents = 'none'; });
-  // Start elapsed-time counter
-  _genSeconds = 0;
-  document.getElementById('gen-msg-text').textContent = 'Claude está generando candidatos náhuatl… 0s';
-  _genTimer = setInterval(function() {
-    _genSeconds++;
-    document.getElementById('gen-msg-text').textContent =
-      'Claude está generando candidatos náhuatl… ' + _genSeconds + 's';
-  }, 1000);
-  // Let the form submit normally
+
+  // Start elapsed + token counter
+  _genSeconds = 0; _outTokens = 0;
+  _updateGenMsg();
+  _genTimer = setInterval(function() { _genSeconds++; _updateGenMsg(); }, 1000);
+
+  // POST form data via fetch → SSE stream
+  var formData = new FormData(document.getElementById('propose-form'));
+  fetch('{{ base_url }}/ui/propose-stream', { method: 'POST', body: formData })
+    .then(function(response) {
+      var reader  = response.body.getReader();
+      var decoder = new TextDecoder();
+      var buf     = '';
+
+      function read() {
+        return reader.read().then(function(chunk) {
+          if (chunk.done) return;
+          buf += decoder.decode(chunk.value, { stream: true });
+          var lines = buf.split('\n');
+          buf = lines.pop();
+          for (var i = 0; i < lines.length; i++) {
+            var line = lines[i].trim();
+            if (!line.startsWith('data: ')) continue;
+            var evt;
+            try { evt = JSON.parse(line.slice(6)); } catch(e) { continue; }
+
+            if (evt.type === 'token') {
+              _outTokens = evt.output_tokens;
+              _updateGenMsg();
+
+            } else if (evt.type === 'done') {
+              clearInterval(_genTimer);
+              window.location.href = '{{ base_url }}/ui/proposals/' + evt.concept_id +
+                '?elapsed=' + evt.elapsed +
+                '&tok_in='  + (evt.usage.input_tokens  || 0) +
+                '&tok_out=' + (evt.usage.output_tokens || 0);
+
+            } else if (evt.type === 'found') {
+              _resetGenUI();
+              alert(evt.message);
+
+            } else if (evt.type === 'error') {
+              _resetGenUI();
+              document.getElementById('gen-msg-text').textContent =
+                'Error: ' + evt.message;
+              document.getElementById('gen-msg').classList.add('active');
+            }
+          }
+          return read();
+        });
+      }
+      return read();
+    })
+    .catch(function(err) {
+      _resetGenUI();
+      document.getElementById('gen-msg-text').textContent = 'Error de conexión: ' + err.message;
+      document.getElementById('gen-msg').classList.add('active');
+    });
 });
 </script>
 {% endblock %}
