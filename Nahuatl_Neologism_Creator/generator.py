@@ -215,10 +215,20 @@ in the community dictionary alongside IDIEZ entries, so quality matters.\
 """
 
 
-def _build_user_message(term_en: str, term_es: str, palette: list[dict]) -> str:
+def _build_user_message(term_en: str, term_es: str, palette: list[dict],
+                        sense_label: str = "", sense_definition: str = "") -> str:
     lines = [
         f"Concept to coin: **{term_en}** (ES: {term_es or 'not provided'})",
         "",
+    ]
+    if sense_label or sense_definition:
+        lines += [
+            "## CHOSEN SENSE (user selected this specific meaning — generate candidates for THIS sense ONLY)",
+            f"  Label: {sense_label}",
+            f"  Definition: {sense_definition}",
+            "",
+        ]
+    lines += [
         "## Morpheme palette (from IDIEZ + Sullivan — use these as building blocks)",
     ]
     if palette:
@@ -246,7 +256,7 @@ def _build_user_message(term_en: str, term_es: str, palette: list[dict]) -> str:
     return "\n".join(lines)
 
 
-def _call_api(user_msg: str, retries: int = 3) -> str:
+def _call_api_body(body: dict, retries: int = 3) -> str:
     if not API_KEY:
         raise RuntimeError("ANTHROPIC_API_KEY is not set in the environment.")
 
@@ -254,12 +264,6 @@ def _call_api(user_msg: str, retries: int = 3) -> str:
         "x-api-key": API_KEY,
         "anthropic-version": "2023-06-01",
         "content-type": "application/json",
-    }
-    body = {
-        "model": MODEL,
-        "max_tokens": MAX_TOKENS,
-        "system": _SYSTEM,
-        "messages": [{"role": "user", "content": user_msg}],
     }
 
     for attempt in range(retries):
@@ -276,6 +280,16 @@ def _call_api(user_msg: str, retries: int = 3) -> str:
                 raise
 
 
+def _call_api(user_msg: str, retries: int = 3) -> str:
+    body = {
+        "model": MODEL,
+        "max_tokens": MAX_TOKENS,
+        "system": _SYSTEM,
+        "messages": [{"role": "user", "content": user_msg}],
+    }
+    return _call_api_body(body, retries)
+
+
 def _parse_response(raw: str) -> dict:
     """Strip any accidental markdown fences and parse JSON."""
     text = raw.strip()
@@ -285,9 +299,57 @@ def _parse_response(raw: str) -> dict:
     return json.loads(text)
 
 
+# ── Disambiguation ─────────────────────────────────────────────────────────────
+
+_DISAMBIG_SYSTEM = """\
+You are a semantic disambiguation assistant for a Nahuatl neologism project.
+Given a word or phrase, return 3–5 clearly distinct meanings that would each
+lead to a DIFFERENT Nahuatl translation. Focus on senses that are semantically
+distinct enough to require different morphemes.
+
+Output ONLY valid JSON, no markdown fences, no extra text:
+{
+  "senses": [
+    {
+      "id": 1,
+      "domain": "technology",
+      "label": "Artificial satellite",
+      "definition_en": "Man-made object orbiting Earth to relay signals",
+      "definition_es": "Objeto artificial que orbita la Tierra para transmitir señales"
+    }
+  ]
+}
+
+Domains (use one per sense): technology, astronomy, biology, politics, economics,
+law, medicine, telecommunications, culture, linguistics, mathematics, general.
+Keep definition_en under 15 words. definition_es must be natural Spanish.
+Return 3 senses minimum, 5 maximum.\
+"""
+
+
+def disambiguate(term_en: str, term_es: str = "") -> list[dict]:
+    """Return 3–5 sense options for user to choose from before generation."""
+    user_msg = f"Word/phrase to disambiguate: {term_en}"
+    if term_es:
+        user_msg += f" (Spanish: {term_es})"
+
+    body = {
+        "model": MODEL,
+        "max_tokens": 600,
+        "system": _DISAMBIG_SYSTEM,
+        "messages": [{"role": "user", "content": user_msg}],
+    }
+    raw = _call_api_body(body)
+    try:
+        result = _parse_response(raw)
+        return result.get("senses", [])
+    except (json.JSONDecodeError, KeyError):
+        return []
+
+
 # ── Public API ─────────────────────────────────────────────────────────────────
 
-def generate(term_en: str, term_es: str = "") -> dict:
+def generate(term_en: str, term_es: str = "", sense_label: str = "", sense_definition: str = "") -> dict:
     """
     Generate Nahuatl neologism candidates for a concept.
 
@@ -301,7 +363,7 @@ def generate(term_en: str, term_es: str = "") -> dict:
         Each candidate is ready to pass to db.add_candidate().
     """
     palette  = _build_palette(term_en, term_es)
-    user_msg = _build_user_message(term_en, term_es, palette)
+    user_msg = _build_user_message(term_en, term_es, palette, sense_label, sense_definition)
 
     log.info(f"Generating candidates for: '{term_en}' ({len(palette)} palette hints)")
     raw = _call_api(user_msg)

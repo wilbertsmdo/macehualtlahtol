@@ -21,16 +21,32 @@
 </div>
 
 <h2>Proponer un nuevo concepto</h2>
+
 <form class="submit-form" method="post" action="{{ base_url }}/ui/propose" id="propose-form">
   <div class="form-row">
-    <input type="text" name="term_en" placeholder="Término en inglés (p.ej. artificial intelligence)" required>
-    <input type="text" name="term_es" placeholder="Término en español (p.ej. inteligencia artificial)">
+    <input type="text" name="term_en" id="term_en" placeholder="Término en inglés (p.ej. satellite)" required>
+    <input type="text" name="term_es" id="term_es" placeholder="Término en español (opcional)">
   </div>
   <div class="form-row">
-    <input type="email" name="email" placeholder="Tu correo electrónico" required>
-    <button type="submit" class="btn btn-primary" id="propose-btn">Generar candidatos</button>
+    <input type="email" name="email" id="email" placeholder="Tu correo electrónico" required>
+    <button type="button" class="btn btn-primary" id="disambig-btn" onclick="startDisambig()">Buscar significados</button>
   </div>
-  <p class="muted" id="propose-status" style="display:none">Generando candidatos con Claude… esto puede tardar 15–30 segundos.</p>
+
+  {# Hidden fields populated after user picks a sense #}
+  <input type="hidden" name="sense_label"      id="sense_label">
+  <input type="hidden" name="sense_definition" id="sense_definition">
+
+  {# ── Sense picker (shown after first click) ── #}
+  <div class="sense-picker" id="sense-picker">
+    <h3>Selecciona el significado exacto:</h3>
+    <div class="sense-grid" id="sense-grid">
+      <p class="muted" id="sense-loading">Buscando significados…</p>
+    </div>
+    <div style="display:flex; gap:0.75rem; align-items:center; flex-wrap:wrap;">
+      <button type="submit" class="btn btn-primary" id="generate-btn" disabled>Generar candidatos náhuatl</button>
+      <span class="muted" id="generate-status" style="display:none; font-size:0.88rem">Generando con Claude… 15–30 seg.</span>
+    </div>
+  </div>
 </form>
 
 {% if recent %}
@@ -52,9 +68,71 @@
 {% endif %}
 
 <script>
-document.getElementById('propose-form').addEventListener('submit', function() {
-  document.getElementById('propose-btn').disabled = true;
-  document.getElementById('propose-status').style.display = 'block';
+var selectedSense = null;
+
+function startDisambig() {
+  var termEn = document.getElementById('term_en').value.trim();
+  var termEs = document.getElementById('term_es').value.trim();
+  var email  = document.getElementById('email').value.trim();
+
+  if (!termEn) { alert('Escribe el término en inglés primero.'); return; }
+  if (!email)  { alert('Escribe tu correo electrónico.'); return; }
+
+  document.getElementById('disambig-btn').disabled = true;
+  document.getElementById('disambig-btn').textContent = 'Buscando…';
+  document.getElementById('sense-picker').classList.add('open');
+  document.getElementById('sense-loading').style.display = 'block';
+  document.getElementById('sense-grid').innerHTML = '<p class="muted" id="sense-loading">Buscando significados…</p>';
+  document.getElementById('generate-btn').disabled = true;
+  selectedSense = null;
+
+  fetch('{{ base_url }}/disambiguate', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({term_en: termEn, term_es: termEs})
+  })
+  .then(function(r) { return r.json(); })
+  .then(function(data) {
+    document.getElementById('disambig-btn').disabled = false;
+    document.getElementById('disambig-btn').textContent = 'Buscar significados';
+    renderSenses(data.senses || []);
+  })
+  .catch(function(err) {
+    document.getElementById('disambig-btn').disabled = false;
+    document.getElementById('disambig-btn').textContent = 'Buscar significados';
+    document.getElementById('sense-grid').innerHTML = '<p class="muted">Error al buscar significados. Intenta de nuevo.</p>';
+  });
+}
+
+function renderSenses(senses) {
+  var grid = document.getElementById('sense-grid');
+  if (!senses.length) {
+    grid.innerHTML = '<p class="muted">No se encontraron significados. Intenta con otro término.</p>';
+    return;
+  }
+  grid.innerHTML = '';
+  senses.forEach(function(s) {
+    var card = document.createElement('div');
+    card.className = 'sense-card';
+    card.innerHTML =
+      '<div class="sense-domain">' + (s.domain || '') + '</div>' +
+      '<div class="sense-label">' + s.label + '</div>' +
+      '<div class="sense-def">' + (s.definition_es || s.definition_en || '') + '</div>';
+    card.addEventListener('click', function() {
+      document.querySelectorAll('.sense-card').forEach(function(c) { c.classList.remove('selected'); });
+      card.classList.add('selected');
+      selectedSense = s;
+      document.getElementById('sense_label').value      = s.label;
+      document.getElementById('sense_definition').value = s.definition_en;
+      document.getElementById('generate-btn').disabled  = false;
+    });
+    grid.appendChild(card);
+  });
+}
+
+document.getElementById('generate-btn').addEventListener('click', function() {
+  document.getElementById('generate-btn').disabled = true;
+  document.getElementById('generate-status').style.display = 'inline';
 });
 </script>
 {% endblock %}

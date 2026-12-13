@@ -370,6 +370,55 @@ p { margin-bottom: 0.75rem; }
   font-family: system-ui, sans-serif;
 }
 
+/* ── Sense picker ── */
+.sense-picker {
+  display: none;
+  margin-top: 1rem;
+}
+.sense-picker.open { display: block; }
+.sense-picker h3 {
+  font-size: 1rem;
+  color: var(--brown);
+  margin-bottom: 0.75rem;
+}
+.sense-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+.sense-card {
+  border: 2px solid var(--parch);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  background: white;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  text-align: left;
+}
+.sense-card:hover { border-color: var(--clay-lt); box-shadow: var(--shadow); }
+.sense-card.selected { border-color: var(--clay); background: #FDF6F0; box-shadow: 0 0 0 3px rgba(196,98,45,0.15); }
+.sense-card .sense-domain {
+  font-size: 0.7rem;
+  font-family: system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 0.25rem;
+}
+.sense-card .sense-label {
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: var(--brown);
+  margin-bottom: 0.25rem;
+}
+.sense-card .sense-def {
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-family: system-ui, sans-serif;
+  line-height: 1.4;
+}
+
 /* ── Responsive ── */
 @media (max-width: 600px) {
   nav { gap: 1rem; }

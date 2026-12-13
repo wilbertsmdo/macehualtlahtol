@@ -248,6 +248,23 @@ def health():
     return jsonify({"status": "ok", "service": "nahuatl-neologism-creator"})
 
 
+# ── POST /disambiguate ─────────────────────────────────────────────────────────
+
+@app.post("/disambiguate")
+def disambiguate_endpoint():
+    """
+    Body: {"term_en": "satellite", "term_es": "satélite"}
+    Returns: {"senses": [{id, domain, label, definition_en, definition_es}]}
+    """
+    body = request.get_json(force=True, silent=True) or {}
+    term_en = (body.get("term_en") or "").strip()
+    term_es = (body.get("term_es") or "").strip()
+    if not term_en:
+        abort(400, "term_en required")
+    senses = gen.disambiguate(term_en, term_es)
+    return jsonify({"senses": senses})
+
+
 # ── UI helpers ─────────────────────────────────────────────────────────────────
 
 def _parse_candidate(c: dict) -> dict:
@@ -277,9 +294,11 @@ def ui_index():
 
 @app.post("/ui/propose")
 def ui_propose():
-    term_en = request.form.get("term_en", "").strip()
-    term_es = request.form.get("term_es", "").strip()
-    email   = request.form.get("email", "anonymous@nahuatl.community").strip().lower()
+    term_en         = request.form.get("term_en", "").strip()
+    term_es         = request.form.get("term_es", "").strip()
+    email           = request.form.get("email", "anonymous@nahuatl.community").strip().lower()
+    sense_label     = request.form.get("sense_label", "").strip()
+    sense_definition= request.form.get("sense_definition", "").strip()
 
     if not term_en:
         flash("El término en inglés es obligatorio.", "error")
@@ -292,13 +311,15 @@ def ui_propose():
 
     user = _get_or_create_user(email)
     try:
-        gen_result = gen.generate(term_en, term_es)
+        gen_result = gen.generate(term_en, term_es, sense_label, sense_definition)
     except Exception as e:
         log.error(f"Generator error: {e}")
         flash(f"Error al generar candidatos: {e}", "error")
         return redirect(_BASE_URL + url_for("ui_index"))
 
-    concept = db.create_concept(term_en, term_es, user["id"])
+    # Store chosen sense in concept term_es field if no Spanish term given
+    concept_note = f"{sense_label}: {sense_definition}" if sense_label else term_es
+    concept = db.create_concept(term_en, concept_note or term_es, user["id"])
     db.update_concept_status(concept["id"], "voting")
     for c in gen_result.get("candidates", []):
         db.add_candidate(concept["id"], c)
