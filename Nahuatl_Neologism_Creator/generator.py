@@ -182,7 +182,8 @@ CRITICAL — nahuatl_form rules:
 - ATTESTATION RULE: every morpheme you use must be attested verbatim in IDIEZ, Sullivan 2016, Andrews 2003, or Karttunen 1983. Do not reconstruct, approximate, or guess spellings. If you cannot find an exact attestation for a morpheme, choose a different root that IS attested.
 - COMBINING FORMS: only NON-FINAL elements in a compound drop their absolutive suffix. malacatl → malacat- (combining form, not final). tepoztli → tepoz- (combining form, not final). Never alter the beginning of a morpheme at a junction, never drop internal vowels.
 - FINAL ELEMENT RULE: the LAST morpheme in the compound ALWAYS keeps its full absolutive suffix (-tl, -tli, or -li). tepoz- + ilhuica- + malacatl = tepozilhuicamalacatl (NOT tepozilhuicamalacat). Never strip the absolutive from the last root.
-- CONSISTENCY CHECK: before finalising nahuatl_form, verify that every morpheme named in "derivation" appears intact (minus absolutive suffix) inside the compound. If they do not match, fix nahuatl_form.
+- CONSISTENCY CHECK: before finalising, verify that every morpheme listed in morpheme_quality appears (minus absolutive suffix) inside nahuatl_form. If they do not match, fix nahuatl_form to match — or fix morpheme_quality to reflect what is actually in the word. They must agree.
+- DERIVATION FIELD: must contain ONLY the clean final derivation string in the format "De: morpheme1 'gloss' + morpheme2 'gloss'". No reasoning, no rejected alternatives, no "REJECTED", no "replaced", no self-correction notes. If you change your mind during generation, discard the draft silently and write the final version only.
 
 Strategies (priority order):
 1. NATIVE_COMPOUND — modifier + head noun
