@@ -164,7 +164,8 @@ CRITICAL — nahuatl_form rules:
 - NEVER use the letter 'k' anywhere. Use classical colonial orthography for the velar stop: 'c' before a/o/u (malacatl, calli, citlalin), 'qu' before e/i (quitoa, quiyotl). Always convert: malakatl→malacatl, kitoa→quitoa, kalli→calli.
 - NEVER drop the 'h' (saltillo). Copy every morpheme EXACTLY as it appears in its source. Wrong: "iluicatl", "icuiloa", "iciuhca". Right: "ilhuicatl", "ihcuiloa", "ihciuhca". When in doubt, spell exactly as IDIEZ or Sullivan attests the headword.
 - ATTESTATION RULE: every morpheme you use must be attested verbatim in IDIEZ, Sullivan 2016, Andrews 2003, or Karttunen 1983. Do not reconstruct, approximate, or guess spellings. If you cannot find an exact attestation for a morpheme, choose a different root that IS attested.
-- COMBINING FORMS: a tl-class noun drops ONLY its final -tl suffix before compounding — the rest of the stem is unchanged. malacatl → malacat- (not nalact-, not malactl-). tepoztli → tepoz-. Never alter the beginning of a morpheme at a junction, never drop internal vowels.
+- COMBINING FORMS: only NON-FINAL elements in a compound drop their absolutive suffix. malacatl → malacat- (combining form, not final). tepoztli → tepoz- (combining form, not final). Never alter the beginning of a morpheme at a junction, never drop internal vowels.
+- FINAL ELEMENT RULE: the LAST morpheme in the compound ALWAYS keeps its full absolutive suffix (-tl, -tli, or -li). tepoz- + ilhuica- + malacatl = tepozilhuicamalacatl (NOT tepozilhuicamalacat). Never strip the absolutive from the last root.
 - CONSISTENCY CHECK: before finalising nahuatl_form, verify that every morpheme named in "derivation" appears intact (minus absolutive suffix) inside the compound. If they do not match, fix nahuatl_form.
 
 Strategies (priority order):
