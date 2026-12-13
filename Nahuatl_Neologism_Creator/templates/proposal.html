@@ -126,6 +126,81 @@
 
 </div>{% endfor %}
 
+{% set active_count = candidates | selectattr('status', 'equalto', 'active') | list | length %}
+{% if active_count == 0 and candidates | length > 0 and concept.status == 'voting' %}
+<div class="card" style="border-left:4px solid var(--clay); margin-top:1.5rem">
+  <h3 style="margin-top:0">Todos los candidatos fueron rechazados</h3>
+  <p class="muted" style="margin-bottom:1rem">Puedes solicitar una nueva ronda de candidatos generados por Claude Sonnet 4.6.</p>
+
+  <div class="loading-bar" id="regen-bar"><div class="loading-bar-fill"></div></div>
+  <div class="loading-msg" id="regen-msg">
+    <div class="spinner"><span></span><span></span><span></span></div>
+    <span id="regen-msg-text">Generando nuevos candidatos…</span>
+  </div>
+
+  <button class="btn btn-primary" id="regen-btn" onclick="startRegen()">↺ Generar nuevos candidatos</button>
+</div>
+
+<script>
+var _regenTimer = null, _regenSecs = 0, _regenTok = 0;
+
+function startRegen() {
+  document.getElementById('regen-btn').disabled = true;
+  document.getElementById('regen-btn').textContent = 'Generando…';
+  document.getElementById('regen-bar').classList.add('active');
+  document.getElementById('regen-msg').classList.add('active');
+  _regenSecs = 0; _regenTok = 0;
+  _updateRegen();
+  _regenTimer = setInterval(function() { _regenSecs++; _updateRegen(); }, 1000);
+
+  fetch('{{ base_url }}/ui/regenerate/{{ concept.id }}', { method: 'POST' })
+    .then(function(response) {
+      var reader = response.body.getReader();
+      var decoder = new TextDecoder();
+      var buf = '';
+      function read() {
+        return reader.read().then(function(chunk) {
+          if (chunk.done) return;
+          buf += decoder.decode(chunk.value, { stream: true });
+          var lines = buf.split('\n'); buf = lines.pop();
+          for (var i = 0; i < lines.length; i++) {
+            var line = lines[i].trim();
+            if (!line.startsWith('data: ')) continue;
+            var evt; try { evt = JSON.parse(line.slice(6)); } catch(e) { continue; }
+            if (evt.type === 'token') {
+              _regenTok = evt.output_tokens; _updateRegen();
+            } else if (evt.type === 'done') {
+              clearInterval(_regenTimer);
+              window.location.reload();
+            } else if (evt.type === 'error') {
+              clearInterval(_regenTimer);
+              document.getElementById('regen-btn').disabled = false;
+              document.getElementById('regen-btn').textContent = '↺ Generar nuevos candidatos';
+              document.getElementById('regen-bar').classList.remove('active');
+              document.getElementById('regen-msg-text').textContent = 'Error: ' + evt.message;
+            }
+          }
+          return read();
+        });
+      }
+      return read();
+    })
+    .catch(function(err) {
+      clearInterval(_regenTimer);
+      document.getElementById('regen-btn').disabled = false;
+      document.getElementById('regen-btn').textContent = '↺ Generar nuevos candidatos';
+      document.getElementById('regen-bar').classList.remove('active');
+      document.getElementById('regen-msg-text').textContent = 'Error de conexión: ' + err.message;
+    });
+}
+
+function _updateRegen() {
+  document.getElementById('regen-msg-text').textContent =
+    'Generando… ' + _regenSecs + 's · ' + _regenTok + ' tokens';
+}
+</script>
+{% endif %}
+
 <script>
 function toggleAlt(id) {
   const el = document.getElementById('alt-' + id);

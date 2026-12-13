@@ -146,6 +146,23 @@ def update_concept_status(concept_id: str, status: str):
         c.execute("UPDATE concepts SET status = ? WHERE id = ?", (status, concept_id))
 
 
+def get_concept_by_term(term_en: str, status: str = None) -> dict | None:
+    """Return the most recent concept matching term_en (case-insensitive), optionally filtered by status."""
+    q = term_en.strip().lower()
+    with _conn() as c:
+        if status:
+            row = c.execute(
+                "SELECT * FROM concepts WHERE LOWER(term_en) = ? AND status = ? ORDER BY created_at DESC LIMIT 1",
+                (q, status),
+            ).fetchone()
+        else:
+            row = c.execute(
+                "SELECT * FROM concepts WHERE LOWER(term_en) = ? ORDER BY created_at DESC LIMIT 1",
+                (q,),
+            ).fetchone()
+    return dict(row) if row else None
+
+
 # ── Candidates ─────────────────────────────────────────────────────────────────
 
 def add_candidate(concept_id: str, candidate: dict) -> dict:

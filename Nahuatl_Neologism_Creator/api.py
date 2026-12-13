@@ -421,6 +421,8 @@ def ui_propose_stream():
         return Response(stream_with_context(_found_stream()), content_type="text/event-stream")
 
     user = _get_or_create_user(email)
+    # Reuse existing voting concept instead of creating a duplicate
+    existing_concept = db.get_concept_by_term(term_en, status="voting")
 
     def _gen():
         t0 = time.time()
@@ -436,10 +438,14 @@ def ui_propose_stream():
                 yield _sse({"type": "error", "message": "No se recibió respuesta del generador."})
                 return
 
-            elapsed      = int(time.time() - t0)
-            concept_note = f"{sense_label}: {sense_definition}" if sense_label else term_es
-            concept      = db.create_concept(term_en, concept_note or term_es, user["id"])
-            db.update_concept_status(concept["id"], "voting")
+            elapsed = int(time.time() - t0)
+            if existing_concept:
+                concept = existing_concept
+            else:
+                concept_note = f"{sense_label}: {sense_definition}" if sense_label else term_es
+                concept = db.create_concept(term_en, concept_note or term_es, user["id"])
+                db.update_concept_status(concept["id"], "voting")
+
             for c in full_result.get("candidates", []):
                 db.add_candidate(concept["id"], c)
 
@@ -453,6 +459,61 @@ def ui_propose_stream():
 
         except Exception as e:
             log.error(f"SSE stream error: {e}")
+            yield _sse({"type": "error", "message": str(e)})
+
+    return Response(
+        stream_with_context(_gen()),
+        content_type="text/event-stream",
+        headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"},
+    )
+
+
+@app.post("/ui/regenerate/<concept_id>")
+def ui_regenerate(concept_id: str):
+    """SSE endpoint: generate new candidates and append them to an existing concept."""
+    concept = db.get_concept(concept_id)
+    if not concept:
+        abort(404)
+
+    term_en  = concept["term_en"]
+    term_es  = concept.get("term_es", "") or ""
+    # term_es may be "Label: definition" if stored from the propose flow
+    sense_label = sense_definition = ""
+    if ": " in term_es:
+        parts = term_es.split(": ", 1)
+        sense_label, sense_definition = parts[0], parts[1]
+
+    def _sse(obj):
+        return f"data: {json.dumps(obj, ensure_ascii=False)}\n\n"
+
+    def _gen():
+        t0 = time.time()
+        try:
+            full_result = None
+            for event in gen.generate_stream(term_en, term_es, sense_label, sense_definition):
+                if event["type"] == "delta":
+                    yield _sse({"type": "token", "output_tokens": event["output_tokens"]})
+                elif event["type"] == "done":
+                    full_result = event["result"]
+
+            if full_result is None:
+                yield _sse({"type": "error", "message": "No se recibió respuesta del generador."})
+                return
+
+            elapsed = int(time.time() - t0)
+            for c in full_result.get("candidates", []):
+                db.add_candidate(concept_id, c)
+
+            yield _sse({
+                "type":         "done",
+                "concept_id":   concept_id,
+                "elapsed":      elapsed,
+                "usage":        full_result.get("usage", {}),
+                "n_candidates": len(full_result.get("candidates", [])),
+            })
+
+        except Exception as e:
+            log.error(f"Regenerate error: {e}")
             yield _sse({"type": "error", "message": str(e)})
 
     return Response(
