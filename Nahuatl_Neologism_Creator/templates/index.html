@@ -64,23 +64,6 @@
   </div>
 </form>
 
-{% if recent %}
-<h2>Propuestas recientes</h2>
-<ul class="proposal-list">
-  {% for c in recent %}
-  <li class="proposal-item">
-    <span class="concept">
-      {{ c.term_en }}{% if c.term_es %} / {{ c.term_es }}{% endif %}
-    </span>
-    <span class="meta">{{ c.created_at[:10] }}</span>
-    <span class="tag {% if c.status == 'ratified' %}ratified{% elif c.status == 'voting' %}voting{% else %}gap{% endif %}">
-      {{ c.status }}
-    </span>
-    <a class="btn btn-sm btn-alt" href="{{ base_url }}/ui/proposals/{{ c.id }}">Ver</a>
-  </li>
-  {% endfor %}
-</ul>
-{% endif %}
 
 <script>
 var selectedSense = null;
