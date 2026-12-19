@@ -314,7 +314,8 @@
 * maneltic: mixed / revuelto
 * manextia: mostrar (OND)
 * manextia: representar
-* mani: colocar en el fuego        
+* mani: colocar en el fuego
+* manotza: llamar con la mano, hacer señas; to beckon [CDN] — De: ma- "mano" (< maitl) + notza "llamar/convocar"
 * Mantoc: preteritum
 * mapaca: : lavar 
 * maquilia: pegarle a alguien
@@ -626,6 +627,7 @@
 * Tlahpohuilia: contarle algo a alguien
 * Tlahtlachilia: examinar, analisar, analyze, research
 * Tlahtlachilia: investigar
+* tlahtlacolmaca: dar el pecado a alguien, hacer pecar; to cause to sin, to lead into temptation
 * tlahtlacoltia: hecharle la culpa a alguien
 * tlahtlanilia: cuestionar
 * tlahtolxitlauhcayotl: diccionario

@@ -151,3 +151,97 @@ Same as previous checkpoint: service running healthy on VPS internally (`curl lo
 - Sheet creation requires OAuth (`token.json`) not service account; writing to existing sheet works fine with service account
 - `--write-sheet <ID>` flag reruns the pipeline from scratch and writes; consider adding `--from-cache` flag to skip re-download/re-lookup and just write cached results to a new sheet ID
 - Batch generation will cost ~$0.30–0.50 in Claude Haiku API credits for 241 terms
+
+---
+
+## Checkpoint — 2026-12-13 (session 5 — UI build + streaming + orthography hardening)
+
+### Work completed this session
+
+- **P6 — Full HTML/CSS UI** (`templates/` + `static/style.css`): built `base.html`, `index.html` (concept submission), `proposals.html` (listing), `proposal.html` (single concept with candidates + voting), `entry.html` (ratified dictionary view), `methodology.html` (explainer page). All pages use `base_url` context processor to handle `/nahuatl/` prefix.
+- **SSE streaming for generation** (`api.py` + `index.html`): replaced blocking form POST with `fetch()` + `ReadableStream`. Client reads SSE events (`token`, `done`, `error`), updates live counter ("Generando… 14s · 234 tokens"), redirects to proposal on `done`. Server-side: `POST /ui/propose-stream` streams via `Response(stream_with_context(...), content_type='text/event-stream')` with `X-Accel-Buffering: no` header.
+- **nginx + gunicorn tuning** (VPS): `proxy_read_timeout 300s`, `proxy_buffering off` in `/etc/nginx/sites-enabled/finapp`; `--timeout 360` in `neologism.service`. Both required to prevent SSE worker being killed mid-stream.
+- **Model upgrade** (`generator.py`): switched `MODEL` from `claude-haiku-4-5-20251001` to `claude-sonnet-4-6`. `MAX_TOKENS` raised 1500 → 3000 (Sonnet more verbose). Methodology page updated to name Sonnet and explain the choice.
+- **Elapsed-time + token display** (`proposal.html`): on arrival at proposal URL after generation, JS reads `?elapsed=N&tok_in=N&tok_out=N` from URL, shows green flash banner, then cleans URL with `history.replaceState`.
+- **Regenerate button** (`proposal.html` + `api.py`): "¿No convence ninguna forma?" card shown when `concept.status == 'voting'` (regardless of vote counts). `POST /ui/regenerate/<concept_id>` streams new candidates, appends them to the same concept without deleting existing ones.
+- **Duplicate concept prevention** (`api.py` + `db.py`): `ui_propose_stream` now calls `db.get_concept_by_term(term_en, status="voting")` before creating a new concept; reuses existing concept if found. `get_concept_by_term()` added to `db.py` with case-insensitive LOWER() match.
+- **Hyphen elimination** (`generator.py` + DB migration): prompt rule "NEVER use hyphens — write compounds as one word"; post-processing `.replace("-", "")` in `_normalise_candidates()`; SSH'd to VPS and ran one-off SQL to strip hyphens from 3 existing DB rows.
+- **Classical orthography — zero 'k'** (`generator.py`): prompt rule updated to "NEVER use the letter 'k'; use classical colonial orthography: 'c' before a/o/u, 'qu' before e/i; always convert malakatl→malacatl, kalli→calli, kitoa→quitoa". Added `_classical_ortho(form)` post-processing function that converts any residual 'k' character. `_normalise_candidates()` now pipes each form through hyphen-strip then `_classical_ortho()`.
+- **Community alternatives surface** (`api.py` + `db.py` + `proposal.html`): `get_alternative_votes(concept_id)` added to `db.py`; `ui_proposal` route passes `alternatives` list to template; shown in a pill-list panel on the proposal page. On regeneration, existing candidate forms + community alternative forms are passed to `_build_user_message(previous_forms=...)` as "Previously proposed / community-suggested forms" for the prompt.
+- **Chinese calque guard** (`generator.py` prompt): strict rule added — only real, established modern Chinese technical terms may appear in `calque_parallel`; if uncertain, set to null; never invent compounds. UI label updated to "Término chino establecido (calco semántico)".
+- **Admin delete** (`api.py` + `db.py` + `proposal.html`): `ADMIN_EMAIL` env var set in `neologism.service`; `_check_admin(email)` helper in `api.py`; `POST /ui/admin/delete-concept/<id>` and `POST /ui/admin/delete-candidate/<id>` routes; collapsed `<details>` admin panel at bottom of proposal page with email auth + `confirm()` dialogs. `delete_concept()` and `delete_candidate()` cascade-delete helpers in `db.py`.
+
+### Current state
+
+- Full community platform live at `https://finapp-ws.duckdns.org/nahuatl/`
+- End-to-end: submit concept → SSE streaming generation with live counter → proposal page → voting → auto-ratification at 5 votes / 60% approval → dictionary
+- Regeneration available for any `voting` concept; appends new candidates, feeds prior forms + community alternatives as hints
+- Zero 'k' in generated forms: dual enforcement via prompt + `_classical_ortho()` post-processing
+- No hyphens in generated forms: dual enforcement via prompt + `.replace("-", "")`
+- Chinese calques restricted to real established terms only (or omitted)
+- Admin email (wilbertsmdo@gmail.com) can hard-delete proposals or individual candidates from the UI
+- 241 GAP terms in Google Sheet awaiting batch generation
+
+### Next steps
+
+1. **Verify zero-'k' in new generation**: submit a new term and confirm no 'k' appears in nahuatl_form output
+2. **Batch generation** (`batch_generate.py`): read `intake_results.json`, filter to GAP rows, call `generator.generate()` for each of the 241 terms, save to DB + mark in Sheet — this was deferred from last session
+3. **Review GAP terms Sheet**: open `https://docs.google.com/spreadsheets/d/1f9qxJRz7CYXIHNWl7HXpa62cQBGNT34MPPLqS-eCzqU` — mark any irrelevant terms as "skip" before batch run
+4. **Oracle Cloud login**: resolve password recovery for `wilbertsmdo@gmail.com` → add port 8001 ingress rule (nginx workaround works, but direct port would simplify deploy)
+5. **pos_abbr field**: template references `cand.pos_abbr` but DB stores raw `pos` codes (`tlat`, `tlap`, etc.) — add a display-name mapping in `api.py` before passing to template
+
+### Notes
+
+- SSH: `ssh -i ~/.ssh/finapp_oracle ubuntu@finapp-ws.duckdns.org`; VPS project path: `~/Macehualtlahtol/Nahuatl_Neologism_Creator/`
+- `ADMIN_EMAIL=wilbertsmdo@gmail.com` is set in `/etc/systemd/system/neologism.service` on VPS (not in git)
+- `_classical_ortho()` converts 'k' at every position — including inside morpheme boundaries — which is correct since IDIEZ uses 'k' but classical colonial and ACK-strict orthography uses c/qu
+- Sonnet 4.6 is noticeably better at native-compound strategy than Haiku was; calque strategy was already decent with either model
+
+---
+
+## Checkpoint — 2026-12-13 (session 6 — orthography, morpheme quality, calque grading)
+
+### Work completed this session
+
+- **Classical orthography — zero 'k'** (`generator.py`): added `_classical_ortho()` post-processing function; converts any residual 'k' → 'c' (before a/o/u) or 'qu' (before e/i). Prompt updated with explicit rule and examples. Deployed and verified.
+- **Saltillo ('h') preservation** (`generator.py`): prompt rule added — 'h' is phonemic, never drop it. Examples: `ilhuicatl` not `iluicatl`. Attestation rule added: every morpheme must appear verbatim in IDIEZ, Sullivan, Andrews, or Karttunen.
+- **Combining form rules** (`generator.py`): non-final elements drop absolutive only; final element keeps full suffix. Example: `tepoz- + ilhuica- + malacatl = tepozilhuicamalacatl` (not `tepozilhuicamalacat`). Consistency check: morpheme_quality must match nahuatl_form.
+- **Per-morpheme quality scoring — Option A+C** (`generator.py`, `db.py`, `proposal.html`, `style.css`): added `morpheme_quality[]` field (morpheme, component, tier 1/2/3, label, justification). Confidence now computed arithmetically: `sum(tiers)/(3×n)`. DB column `morpheme_quality TEXT` added + VPS migration. UI: `.mq-table` replaces morpheme pill list; tier badges green/amber/orange. Calque breakdown tiles now show `nahuatl_part` (Nahuatl morpheme mapped to each Chinese character).
+- **Calque construction order** (`generator.py`): mandatory step-by-step: read character → find best Nahuatl morpheme by tier → assemble compound. Never assign morphemes to characters after the fact. citlalin named as tier-3 direct for 星(star).
+- **Chinese calque restricted to calque-strategy candidates** (`proposal.html`, `entry.html`): section gated on `strategy == 'calque'`. Prevents misleading "each morpheme corresponds to a Chinese character" for native_compound candidates.
+- **Post-processing fix table `_TIER1_FIXES`** (`generator.py`): `_fix_tier1_violations()` table-driven substitution applied after generation. Fixed cases: `ilhuicatl`→`citlalin` (sky≠star), `tepoztli`→`matlatl` (metal≠net). Patches nahuatl_form combining form, calque tile nahuatl_part, and morpheme_quality entry. Tier gate removed so table applies to tier-1 AND tier-2 wrong mappings. Smoke-tested both substitutions.
+- **Fixed morpheme reference table** (`generator.py`): `citlalin`=STAR, `matlatl`=NET/MALLA/網, `ilhuicatl`=SKY (not star), `mecatl`=ROPE/CABLE/LINK, `tlanextli`=SIGNAL/LIGHT, `tepoztli`=METAL (not net). Critical mappings: 星→citlalin, 网→matlatl, 联/络→mecatl, 电→tlanextli, 脑→yōllōtl.
+- **Candidates increased 3→5** (`generator.py`): `MAX_TOKENS` 3000→5000. Prompt updated. Mandatory mix: at least 1 calque candidate among the 5.
+- **Chinese reference list expanded** (`generator.py`): added 网络, 社交网络, 经济, 通货膨胀, 气候变化, 民主, 软件, 硬件, 数据. Prevents all-native-compound output for concepts with known Chinese parallels.
+- **Derivation field cleaned** (`generator.py`): prompt rule — derivation must be clean final string only; no "REJECTED", no internal reasoning or self-correction annotations.
+- **Removed "Propuestas recientes"** from `index.html` — main page now shows only the submission form and sense picker.
+- **Admin delete** (prior session, carried forward): `ADMIN_EMAIL` env var; `_check_admin()`; delete-concept and delete-candidate routes; collapsed admin panel in proposal.html.
+- **Community alternatives surface** (`api.py`, `db.py`, `proposal.html`): `get_alternative_votes()` passes community-suggested forms to regeneration prompt as hints.
+- **`_add_expansions`** (`generator.py`): satellite/space/star → adds "star/circle/revolve" keywords to palette; network/social → adds "tie/weave" keywords.
+
+### Current state
+
+- Full platform live at `https://finapp-ws.duckdns.org/nahuatl/`
+- Generates 5 candidates per concept: at least 1 calque + native_compound mix
+- Calque candidates: Chinese character tiles show nahuatl_part mapping; Chinese section hidden for non-calque candidates
+- Morpheme quality table per candidate: tier badges (directo/funcional/dominio), arithmetic confidence score
+- Post-processing corrects known wrong mappings: ilhuicatl→citlalin (star), tepoztli→matlatl (net)
+- Orthography enforced: zero 'k', saltillo 'h' preserved, combining forms correct, final absolutive retained
+- Derivation field clean: no internal model reasoning leaks into output
+- 241 GAP terms in Google Sheet awaiting batch generation (long-deferred)
+
+### Next steps
+
+1. **Continue testing generated candidates** — verify morpheme_quality consistency, calque tile accuracy, and no further known-wrong-mapping patterns emerge. Add new entries to `_TIER1_FIXES` as discovered.
+2. **Batch generation** (`batch_generate.py`) — read `intake_results.json`, filter to GAP rows, call `generator.generate()` for 241 terms, write to DB + Sheet. This was deferred for two sessions.
+3. **Review GAP terms Sheet** — open `https://docs.google.com/spreadsheets/d/1f9qxJRz7CYXIHNWl7HXpa62cQBGNT34MPPLqS-eCzqU` — mark irrelevant terms "skip" before batch run.
+4. **`pos_abbr` display** — template references `cand.pos_abbr` but DB stores raw POS codes (`tlat`, `tlap`, etc.); add display-name mapping in `api.py`.
+5. **Expand `_TIER1_FIXES`** — as more wrong mappings are spotted (e.g., other characters/morpheme pairs), add them to the table with their combining forms.
+
+### Notes
+
+- SSH: `ssh -i ~/.ssh/finapp_oracle ubuntu@finapp-ws.duckdns.org`; VPS path: `~/Macehualtlahtol/Nahuatl_Neologism_Creator/`
+- `_fix_tier1_violations()` checks all morpheme_quality entries (any tier) against `_TIER1_FIXES` table — adding new wrong-mapping corrections is just appending a tuple: `(bad_morpheme, component_keyword, good_morpheme, good_tier, bad_combining, good_combining)`
+- `matlatl` combining form = `matlat-` (drops -tl); `citlalin` combining form = `citlali-` (drops -n); these are stored in the fix table
+- Generation now takes ~35–50s for 5 candidates with morpheme_quality; gunicorn timeout is 360s, nginx timeout 300s — no issues at current load
+- `ADMIN_EMAIL=wilbertsmdo@gmail.com` set in VPS systemd service (not in git)

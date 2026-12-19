@@ -298,3 +298,40 @@ All four P0–P2 layers are written and locally tested:
 - The neologisms.db file is gitignored — must be initialized on VPS with `python3 db.py` on first deploy
 - Subdomain in `neologism.nginx` is placeholder `cdn.nahuatl.tools` — update before deploying
 - Env vars go in the `[Service]` block of `neologism.service` — REPLACE_ME placeholders are there
+
+---
+
+## Checkpoint — 2026-12-14
+
+### Work completed this session
+
+- **Morpheme analysis — `manotza`**: confirmed as *ma-* (combining form of *maitl*, hand) + *notza* (to call/summon); meaning: **to beckon**; classified as CDN (not found as a compound in IDIEZ/Sullivan/Karttunen).
+- **Morpheme analysis — `motlancuatetonihtoc`**: parsed as *mo-* (reflexive) + *tlancua-* (< *tlantli* + *cua*, to bite) + *tetonia-* (to lean/press — plausible but unverified in IDIEZ) + *-ihtoc* (durative, < *onoc*); meaning: **to be gnawing / grinding teeth**.
+- **Morpheme analysis — `tlahtlacolmaca`**: corrected user's parse (user: *tlahtlaco* = middle; correct: *tlahtlacol-* = combining form of *tlahtlacolli*, sin/transgression) + *maca* (to give); meaning: **to cause to sin, to lead into temptation**. Cited Karttunen p. 274, Andrews p. 497, Molina f. 112v.
+- **Morpheme analysis — `quechquechoa`**: parsed as reduplicated *quech-* (< *quechtli*, neck) + *-oa* (verbalizer); reduplication marks iterative motion; meaning: **to crane the neck**.
+- **Sentence translation**: *Hueliz tlanecizza pampa cuapelechmeh moquechquechoah tlalchi* → "It can be seen because roosters crane their necks down to the ground." Identified all morphemes; *cuapelechmeh* was opaque until user confirmed *cuapelech* = rooster (IDIEZ, animate plural *-meh*).
+- **New vocabulary — `cuapelech`**: rooster (IDIEZ-attested); *cua-* (head) + *pelech-* (comb/crest feature) — standard Nahuatl animal-naming by physical feature.
+- **`/yancuic-add-word`**: added two entries to `Nahuatl: Notlahtolxitlauhcayotl` (Google Doc + local mirror):
+  - `manotza` — updated wrong-format existing entry (`to beacon` → full CDN format with Spanish gloss + derivation string); also inserted in local mirror (was absent).
+  - `tlahtlacolmaca` — new insertion after `Tlahtlachilia: investigar`, before `tlahtlacoltia`.
+
+### Current state
+
+- Vocabulary doc and local mirror are in sync for today's additions.
+- Two words from this session not yet added to vocabulary: **`quechquechoa`** and **`cuapelech`** (skipped — /yancuic-add-word not invoked for them).
+- `tetonia` (to lean/press) still unverified in IDIEZ/Sullivan — `motlancuatetonihtoc` analysis is pending confirmation of that component.
+- NNC platform (`https://finapp-ws.duckdns.org/nahuatl/`) unchanged this session; 241 GAP terms in Sheet still awaiting batch generation.
+
+### Next steps
+
+1. Add **`quechquechoa`** and **`cuapelech`** to vocabulary via `/yancuic-add-word`.
+2. Verify **`tetonia`** (to lean/press) in IDIEZ N1/N2 materials — confirm or correct the `motlancuatetonihtoc` analysis.
+3. Continue Q&A and translation sessions — bring class vocabulary and homework.
+4. Run **batch generation** (`batch_generate.py`) for 241 GAP terms — deferred for several sessions.
+5. Review GAP terms Sheet before batch run: `https://docs.google.com/spreadsheets/d/1f9qxJRz7CYXIHNWl7HXpa62cQBGNT34MPPLqS-eCzqU`.
+
+### Notes
+
+- *cuapelech* = rooster is in IDIEZ — should be caught by dictionary lookup in future sessions before resorting to morphological inference.
+- The sentence *Hueliz tlanecizza pampa cuapelechmeh moquechquechoah tlalchi* is a good example sentence for `quechquechoa` if a gloss example field is ever added to the vocabulary.
+- *tlahtlaco* (half/middle, no saltillo) ≠ *tlahtlacol-* (from *tlahtlacolli*, sin, with saltillo + reduplication) — a useful minimal pair to remember.
